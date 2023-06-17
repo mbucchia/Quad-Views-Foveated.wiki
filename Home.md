@@ -76,12 +76,18 @@ peripheral_multiplier=0.5
 focus_multiplier=1
 horizontal_focus_section=0.5
 vertical_focus_section=0.5
+vertical_focus_bias=0
 turbo_mode=1
-smoothing_area=0.03
 sharpen_focus_view=0.7
 ```
 
+- `peripheral_multiplier`
+- `focus_multiplier`
+- `horizontal_focus_section`
+- `vertical_focus_section`
+- `vertical_focus_bias` is a decimal value between -0.5 and 0.5 controlling the vertical offset added to the eye tracker data. This can be used if you prefer the foveated region to be slightly higher or slightly lower than your gaze.
 - `turbo_mode` is a value 0 or 1, where 1 enables [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/).
+- `sharpen_focus_view` is a decimal value between 0 and 1 controlling the sharpening of the foveated region, where 0 is no sharpening and 1 is maximum sharpening.
 
 # Troubleshooting
 
