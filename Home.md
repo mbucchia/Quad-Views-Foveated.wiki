@@ -29,6 +29,8 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - Foveated Rendering with Quad Views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
 
+- Meta chose to not expose the eye tracking features of the Quest Pro to end users at this time. As a result, **you must create a [developer account](https://developer.oculus.com/sign-up/)**.
+
 ### DCS World
 
 - DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded mode**.
