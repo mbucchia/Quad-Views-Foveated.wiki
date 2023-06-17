@@ -10,7 +10,7 @@ In technical terms:
 
 This software enables OpenXR apps developed with [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to be used on Meta Quest Pro. It translates each quad view projection layer into two separate stereo projection layers, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
 
-Read more about it: [What is Quad Views rendering?](../What-is-Quad-Views-rendering%3F).
+Read more about it: [What is Quad Views rendering?](wiki/What-is-Quad-Views-rendering%3F).
 
 DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
 
@@ -61,7 +61,7 @@ You can use 'Add or remove programs' (available from the Start Menu) and uninsta
 
 It is important to understand that the resolution settings in the configuration file are multipliers for the resolution configured in the Oculus software or Oculus Tray Tool. Changing the settings in the Oculus software or Oculus Tray Tool will alter the final resolutions used by the application.
 
-**Get familiar with how [quad views rendering works](../What-is-Quad-Views-rendering%3F).**
+**Get familiar with how [quad views rendering works](wiki/What-is-Quad-Views-rendering%3F).**
 
 ## Locations
 
