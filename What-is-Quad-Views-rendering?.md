@@ -33,7 +33,7 @@ Quad views is effective at reducing GPU workload. The workload on the CPU may in
 This technique has multiple advantages:
 - It does not need specific GPU support, it can work on any GPU.
 - The same application code used to render stereo views can be reused to implement quad views with very little changes.
-- It can typically reduce both the shading and rasterization cost by 65% of the total pixels count.
+- It can typically reduce both the shading and rasterization cost by 65% of the total pixels count. See [The case of Digital Combat Simulator (DCS)](#the-case-of-digital-combat-simulator-dcs) for some sample performance numbers!
 
 There are some limitations to this technique:
 
@@ -137,6 +137,8 @@ In addition to these required functionalities, the API layer also implement extr
 
 # The case of Digital Combat Simulator (DCS)
 
+## The story
+
 [Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) is a popular combat flight simulation game developed primarily by [Eagle Dynamics](https://en.wikipedia.org/wiki/Eagle_Dynamics).
 
 In early 2022, support for quad views rendering [was published](https://varjo.com/vr-lab/varjo-support-in-dcs/) and advertised to increase clarity on Varjo VR-3 and XR-3 headsets. These headsets are built with 2 panels for displaying content at different resolution. This effectively constitutes fixed foveated rendering.
@@ -150,6 +152,16 @@ In parallel to _Varjo-Foveated_, the author started developing `XR_VARJO_quad_vi
 One of the learning from both projects is that once an application implements the necessary logic for `XR_VARJO_quad_views`, enabling eye-tracked foveation via `XR_VARJO_foveated_rendering` is only a matter of setting a flag to the correct value. In fact, in both _PimaxXR_ and _Meta-Foveated_, the entire work done by the initial _Varjo-Foveated_ project is done in... a single line of code.
 
 Armed with the learnings from _Varjo-Foveated_ and _PimaxXR_ and a recurring demand from Quest Pro users, the _Meta-Foveated_ project was born.
+
+## The performance
+
+At the time of writing [June 2023], users of Varjo headsets have been enjoying _Varjo-Foveated_ for just under 3 months, and the response has been immensely positive.
+
+Here are some measurements captured with DCS and Varjo Aero on a high-end system, with many settings cranked all the way up:
+
+![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/bda1b088-c88a-4a30-aace-d168d0e2ade2)
+
+The top graph, labeled "DFR" corresponds to the use of quad views with foveated rendering, while the bottom graph corresponds to stereo views without foveated rendering.
 
 # References
 
