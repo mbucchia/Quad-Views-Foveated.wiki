@@ -123,4 +123,8 @@ In addition to these required functionalities, the API layer also implement extr
 
 # References
 
-- [Foveated Rendering](https://developer.varjo.com/docs/native/foveated-rendering-api) [on Varjo headsets]
+- [Foveated Rendering](https://developer.varjo.com/docs/native/foveated-rendering-api) [Varjo]
+- [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading) [Nvidia]
+- [Variable Rate Shading (VRS)](https://developer.nvidia.com/blog/vrs-wrapper/) [Nvidia]
+- [Advanced VR Rendering Performance](https://www.gdcvault.com/play/1023134/Advanced-VR-Rendering) [Alex Vlachos]
+- [The OpenXR Specification](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html) [Khronos]
