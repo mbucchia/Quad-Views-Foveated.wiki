@@ -33,12 +33,15 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - Foveated Rendering with Quad Views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
 
+  ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/3c484bff-7ef5-43e6-bff6-e56369081f51)
+
 - Meta chose to not expose the eye tracking features of the Quest Pro to end users at this time. As a result:
   - **You must create a [developer account](https://developer.oculus.com/sign-up/)**.
   - Open the Oculus application on your PC, then under 'Settings' -> 'Beta' make sure both 'Developer Runtime Features' and 'Eye tracking over Oculus Link' are toggled on.
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/173a70f9-e511-43a6-86d9-7ba0a101771a)
 
+- Using this mode currently prevents ASW (aka motion smoothing or motion reprojection). The application will not be able to use ASW.
 
 ### DCS World
 
