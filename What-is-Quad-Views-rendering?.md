@@ -89,7 +89,7 @@ Fortunately, OpenXR can provide the tools to address these challenges:
 - OpenXR can easily composite multiple views into a single frame.
 - OpenXR even defines some (optional) interfaces to do **all of the quad views heavy lifting**.
 
-Varjo has pioneered the quad views rendering front and supports out-of-the-box two OpenXR extensions, [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to aim at making quad views rendering seamless.
+Varjo has pioneered the quad views rendering front and supports out-of-the-box two OpenXR extensions, [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to aim at making quad views rendering seamless.
 
 With these OpenXR extensions, the application flow now becomes much simpler:
 1. Retrieve the current views (both for the full FOV and the foveated region);
@@ -116,9 +116,9 @@ Last but not least, the author really enjoys writing OpenXR support for features
 
 ## Implementation details
 
-_Meta-Foveated_ is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
+_Meta-Foveated_ is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
 
-The API layer is built on the customizable [OpenXR-Layer-Template](https://github.com/mbucchia/OpenXR-Layer-Template) template that accelerates development of experiments and features for OpenXR.
+The API layer is built on the customizable [_OpenXR-Layer-Template_](https://github.com/mbucchia/OpenXR-Layer-Template) template that accelerates development of experiments and features for OpenXR.
 
 The API layer then implements all functionalities needed by these extensions on top of what the Oculus OpenXR runtime offers. It effectively adds the [`XrViewConfigurationType`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#view_configurations) for quad views (`XR_VIEW_CONFIGURATION_TYPE_PRIMARY_QUAD_VARJO`) and implements all related features for that view configuration, notably:
 
