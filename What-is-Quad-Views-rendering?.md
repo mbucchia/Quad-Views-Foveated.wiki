@@ -1,6 +1,9 @@
 ##### Table of Contents
 
 1. [Overview](#overview)
+1. [Application support](#application-support)
+1. [This project](#this-project)
+1. [References](#references)
 
 # Overview
 
@@ -17,7 +20,31 @@ Reducing the resolution typically raises the performance, but lowers the image q
 
 With quad views rendering, the application may render the part of the viewable scene that is being directly looked at by the user at higher resolution (increasing quality in that area of the screen) while rendering the rest of the scene (that is in the peripheral view of the eye) at lower resolution (increasing performance by reducing the workload of the GPU).
 
+This totals 4 views instead of the typical 2 views, hence the name "quad views".
+
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/c68485ae-71df-423b-9df9-160d7bdfe51d)
 
-References:
+# Application support
+
+An application needs to be developed specifically for quad views rendering: it is not a style of programming that your platform (eg: Oculus) can simply "force" into any application.
+
+The most "raw" form of quad views foveated rendering can in theory be achieved with any OpenVR or OpenXR application. The developer of the application can do all the work themselves:
+
+1. Retrieve the current views (full FOV camera projections for each eye) based on the current headset tracking data;
+1. Render the outer views using the projections obtained in 1);
+1. Retrieve the eye gaze (eye tracking data) information;
+1. Compute the partial FOV camera projections for the inner views using the full FOV projections from 1) and the eye gaze data from 3);
+1. Render the inner views using the projections obtained in 4);
+1. Submit all 4 views to the platform.
+
+There has been several challenges in the past with the steps above.
+
+The main challenge has been retrieving the eye tracking data (step 3) has not been been possible universally across all devices. It typically involved using the software interface (SDK) specific to the headset being targeted by the application.
+
+Another challenge is the ease of integrating the 2 additional views (step 4 and 6).
+
+# This project
+
+# References
+
 - [Foveated Rendering](https://developer.varjo.com/docs/native/foveated-rendering-api) [on Varjo headsets]
