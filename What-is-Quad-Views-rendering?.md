@@ -1,6 +1,7 @@
 ##### Table of Contents
 
 1. [Overview](#overview)
+1. [Differences](#differences)
 1. [Application support](#application-support)
 1. [This project](#this-project)
 1. [References](#references)
@@ -23,6 +24,16 @@ With quad views rendering, the application may render the part of the viewable s
 This totals 4 views instead of the typical 2 views, hence the name "quad views".
 
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/c68485ae-71df-423b-9df9-160d7bdfe51d)
+
+# Differences
+
+Quad views rendering is not the only technology that can be used to implement foveated rendering. Other techniques can be be used, with different pros and cons:
+
+- [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading)
+
+- [Variable Rate Shading (VRS)](https://developer.nvidia.com/blog/vrs-wrapper/)
+
+- Radial Density Masking: this technique was presented by Alex Vlachos in his [GDC presentation](https://www.gdcvault.com/play/1023134/Advanced-VR-Rendering) (starting at slide 22).
 
 # Application support
 
