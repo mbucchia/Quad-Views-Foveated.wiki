@@ -104,6 +104,49 @@ sharpen_focus_view=0.7
 
 **Location of the log file:** `%LocalAppData%\XR_APILAYER_MBUCCHIA_meta_foveated\XR_APILAYER_MBUCCHIA_meta_foveated.log`
 
+Here are a few tips for reading the log file.
+
+```
+2023-06-18 00:53:06 +0100: Application: DCS World
+```
+
+The line above can be used to confirm that your application was started in the correct mode (OpenXR).
+
+```
+2023-06-18 00:53:06 +0100: Using OpenXR runtime: Oculus 1.87.0
+```
+
+The line above confirms that Oculus is set as your OpenXR runtime.
+
+```
+2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'C:\Users\<user>\AppData\Local\XR_APILAYER_MBUCCHIA_meta_foveated\settings.cfg'...
+2023-06-18 00:53:06 +0100: Not found
+2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'D:\VR\settings.cfg'...
+2023-06-18 00:53:06 +0100:   Found option 'peripheral_multiplier=0.4'
+2023-06-18 00:53:06 +0100:   Found option 'focus_multiplier=0.95'
+2023-06-18 00:53:06 +0100:   Found option 'horizontal_focus_section=0.5'
+2023-06-18 00:53:06 +0100:   Found option 'vertical_focus_section=0.5'
+2023-06-18 00:53:06 +0100:   Found option 'vertical_focus_bias=0'
+2023-06-18 00:53:06 +0100:   Found option 'turbo_mode=0'
+2023-06-18 00:53:06 +0100:   Found option 'sharpen_focus_view=0.7'
+```
+
+The blob above can be used to troubleshoot loading and parsing of your configuration file.
+
+```
+2023-06-18 00:53:06 +0100: Using OpenXR system: Meta Quest Pro
+2023-06-18 00:53:06 +0100: Eye tracking is supported
+```
+
+The lines above confirm that eye tracking can be used on your headset (Developer mode is correctly enabled).
+
+```
+2023-06-18 00:53:06 +0100: Recommended peripheral resolution: 1113x1145 (0.400x density)
+2023-06-18 00:53:06 +0100: Recommended focus resolution: 1322x1360 (0.950x density)
+```
+
+The lines above can be used to inspect the effective resolutions used for each region.
+
 # Special thanks
 
 Thanks to my beta testers for helping throughout development and release (in alphabetical order):
