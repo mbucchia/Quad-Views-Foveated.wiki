@@ -103,7 +103,7 @@ sharpen_focus_view=0.7
 - `vertical_focus_bias` is a decimal value between -0.5 and 0.5 controlling the vertical offset added to the eye tracker data. This can be used if you prefer the foveated region to be slightly higher or slightly lower than your gaze. Positive values move the foveated region up from your eye gaze. Default is 0.25.
 - `turbo_mode` is a value 0 or 1, where 1 enables [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/). Default is 0.
 - `smoothen_focus_view_edges` is a decimal value between 0 and 0.5 controlling the "thickness" of the transition from the foveated region to the peripheral region. A value of 0 means no transition. Default is 0.2.
-- `sharpen_focus_view` is a decimal value between 0 and 1 controlling the sharpening of the foveated region, where 0.0 is no sharpening and 1.0 is maximum sharpening. Default is 0.7.
+- `sharpen_focus_view` is a decimal value between 0.0 and 1.0 controlling the sharpening of the foveated region, where 0.0 is no sharpening and 1.0 is maximum sharpening. Default is 0.7.
 
 # Troubleshooting
 
