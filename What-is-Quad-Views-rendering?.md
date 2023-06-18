@@ -13,20 +13,20 @@ The target audience for this page ranges from end users with minimal experience/
 
 Quad Views rendering, sometimes referred to as "multi-projection", "dynamic projection" or "multi-viewport", is a rendering technique that an application may use to implement foveated rendering.
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/b61a19ce-4765-4566-bedd-f10082e82966)
+![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/e175a214-e01f-41cc-9760-a33963fb9653)
 
 With the typical stereo rendering, the application will render each eye at full resolution for the entire screen (or whichever render scale the user chose). The result is the application rendering all parts of the viewable scene with the same quality, regardless of where the user is looking at.
 
 Increasing the resolution typically raises the image quality, but lowers the performance.
 Reducing the resolution typically raises the performance, but lowers the image quality.
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/2cfac2fd-fe90-4f15-b7fc-30c2cfbf056d)
+![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/82ead9dc-5bfd-47dd-80b1-f5b3c880c9e3)
 
 With quad views rendering, the application may render the part of the viewable scene that is being directly looked at by the user at higher resolution (increasing quality in that area of the screen) while rendering the rest of the scene (that is in the peripheral view of the eye) at lower resolution (increasing performance by reducing the workload of the GPU).
 
 This totals 4 views instead of the typical 2 views, hence the name "quad views".
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/c68485ae-71df-423b-9df9-160d7bdfe51d)
+![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/ac62a170-07aa-4a15-8d7d-a512de754574)
 
 Quad views is effective at reducing GPU workload. The workload on the CPU may increase as the result of drawing the same geometry twice for the region overlapping the inner and outer views.
 
