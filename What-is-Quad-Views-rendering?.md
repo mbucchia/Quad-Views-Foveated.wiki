@@ -25,11 +25,20 @@ This totals 4 views instead of the typical 2 views, hence the name "quad views".
 
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/c68485ae-71df-423b-9df9-160d7bdfe51d)
 
+This technique as multiple advantages:
+- It does not need specific GPU support, it can work on any GPU.
+- The same application code used to render stereo views can be reused to implement quad views with very little changes.
+- It can typically reduce both the shading and rasterization cost by 65% of the total pixels count.
+
+There are some limitations to this technique:
+
+- It is incompatible with several visual effects. Varjo recommends disabling the following effects when doing multi-projection: Automatic/dynamic exposure, Bloom, Vignette, Chromatic aberration, Film grain, Depth of Field, Lens distortion, Motion blur, Panini projection, Screen Space Ambient Occlusion, Screen Space reflection.
+
 # Differences
 
 Quad views rendering is not the only technology that can be used to implement foveated rendering. Other techniques can be be used, with different pros and cons:
 
-- [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading): the application divides the screen into sparse rectangular regions (typically 9 regions to form a 3x3 grid), sets up a viewport for each region with a different resolution. Due to the complexity of this setup, this technical can only produce fixed foveated rendering (no use of the eye tracker).
+- [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading): the application divides the screen into sparse rectangular regions (typically 9 regions to form a 3x3 grid), sets up a viewport for each region with a different resolution. Due to the complexity of this setup, this technique can only produce fixed foveated rendering (no use of the eye tracker).
   - Pros: supported on earlier GPUs (GTX series).
   - Cons: quite complex to implement, necessitates reworking shaders in the application, cannot do dynamic foveated rendering.
 
