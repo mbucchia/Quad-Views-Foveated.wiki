@@ -133,6 +133,7 @@ In addition to these required functionalities, the API layer also implement extr
 
 - AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) is applied to the inner views in order to improve the sharpness and perceived quality of the foveated region.
 - The edges of the inner views are gradually alpha-blended with the outer views to create a smoother transition between the pixels densities of the foveated region and the peripheral region.
+- [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/), is integrated. It is not related to foveated rendering, but this tweak to the application frame timing is now very popular and usable with _Meta-Foveated_.
 
 # The case of Digital Combat Simulator (DCS)
 
