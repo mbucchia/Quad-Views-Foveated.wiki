@@ -68,7 +68,7 @@ You can use 'Add or remove programs' (available from the Start Menu) and uninsta
 
 It is important to understand that the resolution settings in the configuration file are multipliers for the resolution configured in the Oculus software or Oculus Tray Tool. Changing the settings in the Oculus software or Oculus Tray Tool will alter the final resolutions used by the application.
 
-**Get familiar with how [quad views rendering works](wiki/What-is-Quad-Views-rendering%3F).**
+**Get familiar with [how quad views rendering works](wiki/What-is-Quad-Views-rendering%3F).**
 
 ## Locations
 
