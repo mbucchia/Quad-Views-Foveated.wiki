@@ -118,7 +118,7 @@ Due to the lack of support for [`fovMutable`](https://registry.khronos.org/OpenX
 
 In addition to these required functionalities, the API layer also implement extra features to improve the experience:
 
-- AMD Contrast Adaptive Sharpening (CAS) is applied to the inner views in order to improve the sharpness and perceived quality of the foveated region.
+- AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) is applied to the inner views in order to improve the sharpness and perceived quality of the foveated region.
 - The edges of the inner views are gradually alpha-blended with the outer views to create a smoother transition between the pixels densities of the foveated region and the peripheral region.
 
 # References
