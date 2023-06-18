@@ -29,11 +29,18 @@ This totals 4 views instead of the typical 2 views, hence the name "quad views".
 
 Quad views rendering is not the only technology that can be used to implement foveated rendering. Other techniques can be be used, with different pros and cons:
 
-- [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading)
+- [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading): the application divides the screen into sparse rectangular regions (typically 9 regions to form a 3x3 grid), sets up a viewport for each region with a different resolution. Due to the complexity of this setup, this technical can only produce fixed foveated rendering (no use of the eye tracker).
+  - Pros: supported on earlier GPUs (GTX series).
+  - Cons: quite complex to implement, necessitates reworking shaders in the application, cannot do dynamic foveated rendering.
 
-- [Variable Rate Shading (VRS)](https://developer.nvidia.com/blog/vrs-wrapper/)
+- [Variable Rate Shading (VRS)](https://developer.nvidia.com/blog/vrs-wrapper/): the screen is divided in tiles of 16x16 pixels, and the application can specify a shading rate for each tile (how many pixels in a tile must be rendered), the so-called "shading mask" or "density mask". The application is responsible for generating such mask (using the eye gaze data from the headset and possibly user parameters such as "ring sizes") and inserting the appropriate commands during rendering to control when to use or not use variable rate shading.
+  - Pros: relatively easy to implement.
+  - Cons: not universally supported (eg: AMD does not support VRS with Direct3D 11, even with their newest GPU), gains are limited to applications limited by pixel shading only - the cost of rasterizing remains the same.
+  - Examples of application implementing VRS for foveated rendering: [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/), [vrperfkit](https://github.com/fholger/vrperfkit).
 
-- Radial Density Masking: this technique was presented by Alex Vlachos in his [GDC presentation](https://www.gdcvault.com/play/1023134/Advanced-VR-Rendering) (starting at slide 22).
+- Radial Density Masking: this technique was presented by Alex Vlachos in his [GDC presentation](https://www.gdcvault.com/play/1023134/Advanced-VR-Rendering) (starting at slide 22). Like VRS above, the application uses a mask to tell the pixel shaders to skip shading of every other pixel (discard the other ones), then uses a reconstruction filter in post-processing to recover the pixels that were skipped.
+  - Pros: relatively easy to implement.
+  - Cons: gains are limited, we can only reduce the shading rate by one half in the peripheral region.
 
 # Application support
 
