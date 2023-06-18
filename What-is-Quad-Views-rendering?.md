@@ -138,7 +138,7 @@ In addition to these required functionalities, the API layer also implement extr
 
 [Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) is a popular combat flight simulation game developed primarily by [Eagle Dynamics](https://en.wikipedia.org/wiki/Eagle_Dynamics).
 
-In early 2022, support for quad views rendering [was published](https://varjo.com/vr-lab/varjo-support-in-dcs/) and advertised it to increase clarity on Varjo VR-3 and XR-3 headsets. These headsets are built with 2 panels for display content at different resolution. This effectively constitutes fixed foveated rendering.
+In early 2022, support for quad views rendering [was published](https://varjo.com/vr-lab/varjo-support-in-dcs/) and advertised to increase clarity on Varjo VR-3 and XR-3 headsets. These headsets are built with 2 panels for displaying content at different resolution. This effectively constitutes fixed foveated rendering.
 
 In early 2023, Eagle Dynamics ported DCS to OpenXR, and with it the use of the `XR_VARJO_quad_views` extension. This however continued to provide only fixed foveated rendering, as the use of that extension without the `XR_VARJO_foveated_rendering` extension does not provide a dynamic projection that moves the inner views with the eye gaze.
 
