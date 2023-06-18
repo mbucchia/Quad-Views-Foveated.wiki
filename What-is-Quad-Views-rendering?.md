@@ -25,7 +25,7 @@ This totals 4 views instead of the typical 2 views, hence the name "quad views".
 
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/c68485ae-71df-423b-9df9-160d7bdfe51d)
 
-This technique as multiple advantages:
+This technique has multiple advantages:
 - It does not need specific GPU support, it can work on any GPU.
 - The same application code used to render stereo views can be reused to implement quad views with very little changes.
 - It can typically reduce both the shading and rasterization cost by 65% of the total pixels count.
@@ -68,7 +68,22 @@ There has been several challenges in the past with the steps above.
 
 The main challenge has been retrieving the eye tracking data (step 3) has not been been possible universally across all devices. It typically involved using the software interface (SDK) specific to the headset being targeted by the application.
 
-Another challenge is the ease of integrating the 2 additional views (step 4 and 6).
+Another challenge was the difficulty of integrating the 2 additional views (step 4 and 6). Computing the FOV for the inner projection may require a lot of tweaking and submitting the rendered views must account for the projection relative to the full screen (the offset and distortion of that view so that it "pastes" well on top of the stereo projections).
+
+Fortunately, OpenXR can provide the tools to address these challenges:
+
+- OpenXR defines a universal interface for retrieving eye tracking data.
+- OpenXR can easily composite multiple views into a single frame.
+- OpenXR even defines some (optional) interfaces to do **all of the quad views heavy lifting**.
+
+Varjo has pioneered the quad views rendering front and supports out-of-the-box two OpenXR extensions, [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to aim at making quad views rendering seamless.
+
+Unfortunately, Meta is very far behind:
+- The Oculus OpenXR runtime does not provide support for these OpenXR extensions;
+- Meta opted to not adopt the universal interface for eye tracking, and is instead using their own interface;
+- The Oculus compositor does not support compositing views with partial FOV ("fovMutable").
+
+This project extends the Oculus OpenXR runtime to expose the quad views and foveated rendering OpenXR extensions just like the Varjo and PimaxXR runtimes do out-of-the-box.
 
 # This project
 
