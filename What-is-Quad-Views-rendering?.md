@@ -6,6 +6,7 @@ The target audience for this page ranges from end users with minimal experience/
 1. [Differences](#differences)
 1. [Application support](#application-support)
 1. [This project](#this-project)
+1. [The case of Digital Combat Simulator (DCS)](#the-case-of-digital-combat-simulator-dcs)
 1. [References](#references)
 
 # Overview
@@ -107,7 +108,7 @@ This project extends the Oculus OpenXR runtime to expose the quad views and fove
 
 ## Motivation
 
-This project aims at providing a functional implementation of what is needed by an application to use quad views rendering with OpenXR. There are only two high-volume PC applications at the time of writing [June 2023] implementing support for quad views rendering: [Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) and [Pavlov VR](https://www.vankrupt.com/). Both are extremely successful games with a wide audience. However they can only benefit of quad views rendering on Varjo headsets (and soon Pimax Crystal with [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR)).
+This project aims at providing a functional implementation of what is needed by an application to use quad views rendering with OpenXR. There are only two high-volume PC applications at the time of writing [June 2023] implementing support for quad views rendering: [Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) and [Pavlov VR](https://www.vankrupt.com/). Both are extremely successful games with a wide audience. However they can only benefit of quad views rendering on Varjo headsets (and soon Pimax Crystal with [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR)).
 
 By bringing support for quad views rendering with OpenXR to Quest Pro headsets, the author hopes to demonstrate to application developers that implementing quad views rendering support produces a superior VR experience (through better performance allowing either or both a smoother experience or higher quality settings). The author also hopes to raise awareness with headset platform vendors of the importance of providing tools to assist with foveated rendering support for PC applications.
 
@@ -115,7 +116,7 @@ Last but not least, the author really enjoys writing OpenXR support for features
 
 ## Implementation details
 
-Meta-Foveated is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
+_Meta-Foveated_ is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
 
 The API layer is built on the customizable [OpenXR-Layer-Template](https://github.com/mbucchia/OpenXR-Layer-Template) template that accelerates development of experiments and features for OpenXR.
 
@@ -132,6 +133,22 @@ In addition to these required functionalities, the API layer also implement extr
 
 - AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) is applied to the inner views in order to improve the sharpness and perceived quality of the foveated region.
 - The edges of the inner views are gradually alpha-blended with the outer views to create a smoother transition between the pixels densities of the foveated region and the peripheral region.
+
+# The case of Digital Combat Simulator (DCS)
+
+[Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) is a popular combat flight simulation game developed primarily by [Eagle Dynamics](https://en.wikipedia.org/wiki/Eagle_Dynamics).
+
+In early 2022, support for quad views rendering [was published](https://varjo.com/vr-lab/varjo-support-in-dcs/) and advertised it to increase clarity on Varjo VR-3 and XR-3 headsets. These headsets are built with 2 panels for display content at different resolution. This effectively constitutes fixed foveated rendering.
+
+In early 2023, Eagle Dynamics ported DCS to OpenXR, and with it the use of the `XR_VARJO_quad_views` extension. This however continued to provide only fixed foveated rendering, as the use of that extension without the `XR_VARJO_foveated_rendering` extension does not provide a dynamic projection that moves the inner views with the eye gaze.
+
+The [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki) OpenXR API layer was quickly developed in March 2023 to force the game to request and setup `XR_VARJO_foveated_rendering`, effectively adding support for eye tracking to the quad views support. With this addition, users of Varjo Aero, VR-3 and XR-3 could now enjoy eye-tracked foveated rendering (or "DFR" for Dynamic Foveated Rendering, as the community quickly adopted to refer to this mode) and superior performance and quality.
+
+In parallel to _Varjo-Foveated_, the author started developing `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` into their OpenXR runtime for Pimax headsets, [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR). This implementation convinced the author that supporting quad views support in an OpenXR runtime is no more complex than leveraging stereo views support and multiple composition layers.
+
+One of the learning from both projects is that once an application implements the necessary logic for `XR_VARJO_quad_views`, enabling eye-tracked foveation via `XR_VARJO_foveated_rendering` is only a matter of setting a flag to the correct value. In fact, in both _PimaxXR_ and _Meta-Foveated_, the entire work done by the initial _Varjo-Foveated_ project is done in... a single line of code.
+
+Armed with the learnings from _Varjo-Foveated_ and _PimaxXR_ and a recurring demand from Quest Pro users, the _Meta-Foveated_ project was born.
 
 # References
 
