@@ -105,12 +105,21 @@ This project extends the Oculus OpenXR runtime to expose the quad views and fove
 
 Meta-Foveated is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
 
+The API layer is built on the customizable [OpenXR-Layer-Template](https://github.com/mbucchia/OpenXR-Layer-Template) template that accelerates development of experiments and features for OpenXR.
+
 The API layer then implements all functionalities needed by these extensions on top of what the Oculus OpenXR runtime offers. It effectively adds the [`XrViewConfigurationType`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#view_configurations) for quad views (`XR_VIEW_CONFIGURATION_TYPE_PRIMARY_QUAD_VARJO`) and implements all related features for that view configuration, notably:
 
 - It extends [`xrEnumerateViewConfigurationViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEnumerateViewConfigurationViews) to enumerate the desired resolutions for both sets of views. These resolutions are in turned used by the application to allocate swapchains for the rendering.
 - It sets up eye tracking through the [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) and adapts the "social eye tracking" data to be used to compute the projected eye gaze.
 - It extends [`xrLocateViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrLocateViews) to return the projection for all 4 views. It piggybacks on the poses and projections for the `XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO` view configuration, and creates the extra set of projections based on the eye gaze data and user parameters (such as the section of the FOV to render for the inner views).
+- Upon frame submission with [`xrEndFrame()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEndFrame), it splits out the projection layers with 4 views into 2 stereo projection layers, and submits the outer views below the inner views.
 
+Due to the lack of support for [`fovMutable`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#_xrviewconfigurationproperties) in the Oculus OpenXR runtime, the API layer must project the inner views into a backbuffer that spans the entire FOV, with the unused regions left transparent. This is done through a simple shader.
+
+In addition to these required functionalities, the API layer also implement extra features to improve the experience:
+
+- AMD Contrast Adaptive Sharpening (CAS) is applied to the inner views in order to improve the sharpness and perceived quality of the foveated region.
+- The edges of the inner views are gradually alpha-blended with the outer views to create a smoother transition between the pixels densities of the foveated region and the peripheral region.
 
 # References
 
