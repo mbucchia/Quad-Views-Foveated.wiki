@@ -105,6 +105,16 @@ This project extends the Oculus OpenXR runtime to expose the quad views and fove
 
 # This project
 
+## Motivation
+
+This project aims at providing a functional implementation of what is needed by an application to use quad views rendering with OpenXR. There are only two high-volume PC applications at the time of writing [June 2023] implementing support for quad views rendering: [Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) and [Pavlov VR](https://www.vankrupt.com/). Both are extremely successful games with a wide audience. However they can only benefit of quad views rendering on Varjo headsets (and soon Pimax Crystal with [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR)).
+
+By bringing support for quad views rendering with OpenXR to Quest Pro headsets, the author hopes to demonstrate to application developers that implementing quad views rendering support produces a superior VR experience (through better performance allowing either or both a smoother experience or higher quality settings). The author also hopes to raise awareness with headset platform vendors of the importance of providing tools to assist with foveated rendering support for PC applications.
+
+Last but not least, the author really enjoys writing OpenXR support for features that delight VR users on PC!
+
+## Implementation details
+
 Meta-Foveated is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
 
 The API layer is built on the customizable [OpenXR-Layer-Template](https://github.com/mbucchia/OpenXR-Layer-Template) template that accelerates development of experiments and features for OpenXR.
