@@ -4,11 +4,11 @@ In layperson's terms:
 
 This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Meta Quest Pro headset in Digital Combat Simulation (DCS) World when using OpenXR.
 
-If you are using a Varjo headset, do not use this software, but instead use [Varjo-Foveated](https://github.com/mbucchia/Varjo-Foveated/wiki).
+If you are using a Varjo headset, do not use this software, but instead use [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki).
 
 In technical terms:
 
-This software enables OpenXR apps developed with [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to be used on Meta Quest Pro. It translates each quad view projection layer into two separate stereo projection layers, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
+This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to be used on Meta Quest Pro. It translates each quad view projection layer into two separate stereo projection layers, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
 
 Read more about it: [What is Quad Views rendering?](wiki/What-is-Quad-Views-rendering%3F).
 
