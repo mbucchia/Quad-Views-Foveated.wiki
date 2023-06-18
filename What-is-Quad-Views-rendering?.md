@@ -94,7 +94,7 @@ With these OpenXR extensions, the application flow now becomes much simpler:
 1. Render the inner views using the projections obtained in 1);
 1. Submit all 4 views at once to the platform.
 
-Unfortunately, Meta is very far behind with these on the PCVR front:
+While Meta has been providing support for some foveated rendering techniques in standalone mode (application running Android on the headset) through the `XR_META_foveation_eye_tracked` extension, they are very far behind on the PCVR front:
 - The Oculus OpenXR runtime does not provide support for these OpenXR extensions;
 - Meta opted to not adopt the universal interface for eye tracking, and is instead using their own interface;
 - The Oculus compositor does not support compositing views with partial FOV ("fovMutable").
@@ -102,6 +102,15 @@ Unfortunately, Meta is very far behind with these on the PCVR front:
 This project extends the Oculus OpenXR runtime to expose the quad views and foveated rendering OpenXR extensions just like the Varjo and PimaxXR runtimes do out-of-the-box.
 
 # This project
+
+Meta-Foveated is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [XR_VARJO_quad_views](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [XR_VARJO_foveated_rendering](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
+
+The API layer then implements all functionalities needed by these extensions on top of what the Oculus OpenXR runtime offers. It effectively adds the [`XrViewConfigurationType`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#view_configurations) for quad views (`XR_VIEW_CONFIGURATION_TYPE_PRIMARY_QUAD_VARJO`) and implements all related features for that view configuration, notably:
+
+- It extends [`xrEnumerateViewConfigurationViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEnumerateViewConfigurationViews) to enumerate the desired resolutions for both sets of views. These resolutions are in turned used by the application to allocate swapchains for the rendering.
+- It sets up eye tracking through the [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) and adapts the "social eye tracking" data to be used to compute the projected eye gaze.
+- It extends [`xrLocateViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrLocateViews) to return the projection for all 4 views. It piggybacks on the poses and projections for the `XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO` view configuration, and creates the extra set of projections based on the eye gaze data and user parameters (such as the section of the FOV to render for the inner views).
+
 
 # References
 
