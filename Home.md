@@ -59,7 +59,9 @@ Run the installer and follow the instructions to complete the installation.
 
 ## Removal
 
-You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'Meta-Foveated' from there.
+You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Meta-Foveated' from there.
+
+![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/a230f80e-3629-4142-bfcd-f5356b51235f)
 
 # Configuration
 
