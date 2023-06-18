@@ -12,7 +12,7 @@ Quad Views rendering, sometimes referred to as "multi-projection", "dynamic proj
 
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/b61a19ce-4765-4566-bedd-f10082e82966)
 
-With the typical stereo rendering, the application will render each eye at full resolution for the entire screen (or whichever render scale the user chose). The result is the application rendering all parts of the viewable scene with the same quality, regardless of where the user is looking.
+With the typical stereo rendering, the application will render each eye at full resolution for the entire screen (or whichever render scale the user chose). The result is the application rendering all parts of the viewable scene with the same quality, regardless of where the user is looking at.
 
 Increasing the resolution typically raises the image quality, but lowers the performance.
 Reducing the resolution typically raises the performance, but lowers the image quality.
@@ -25,6 +25,8 @@ This totals 4 views instead of the typical 2 views, hence the name "quad views".
 
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/c68485ae-71df-423b-9df9-160d7bdfe51d)
 
+Quad views is effective at reducing GPU workload. The workload on the CPU may increase as the result of drawing the same geometry twice for the region overlapping the inner and outer views.
+
 This technique has multiple advantages:
 - It does not need specific GPU support, it can work on any GPU.
 - The same application code used to render stereo views can be reused to implement quad views with very little changes.
@@ -36,20 +38,28 @@ There are some limitations to this technique:
 
 # Differences
 
-Quad views rendering is not the only technology that can be used to implement foveated rendering. Other techniques can be be used, with different pros and cons:
+Quad views rendering is not the only technology that can be used to implement foveated rendering. Other techniques can be be used, with different pros and cons. Here area few of them:
 
-- [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading): the application divides the screen into sparse rectangular regions (typically 9 regions to form a 3x3 grid), sets up a viewport for each region with a different resolution. Due to the complexity of this setup, this technique can only produce fixed foveated rendering (no use of the eye tracker).
+- [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading): the application divides the screen into sparse rectangular regions (typically 9 regions to form a 3x3 grid) and sets up a viewport for each region with a different resolution. Due to the complexity of this setup, this technique can only produce fixed foveated rendering (no use of the eye tracker).
   - Pros: supported on earlier GPUs (GTX series).
   - Cons: quite complex to implement, necessitates reworking shaders in the application, cannot do dynamic foveated rendering.
+  - This technique is effective at reducing GPU workload.
 
-- [Variable Rate Shading (VRS)](https://developer.nvidia.com/blog/vrs-wrapper/): the screen is divided in tiles of 16x16 pixels, and the application can specify a shading rate for each tile (how many pixels in a tile must be rendered), the so-called "shading mask" or "density mask". The application is responsible for generating such mask (using the eye gaze data from the headset and possibly user parameters such as "ring sizes") and inserting the appropriate commands during rendering to control when to use or not use variable rate shading.
+- [Variable Rate Shading (VRS)](https://developer.nvidia.com/blog/vrs-wrapper/): the screen is divided in tiles of 16x16 pixels, and the application can specify a shading rate for each tile (how many pixels in a tile must be rendered) through the so-called "shading mask" or "density mask". The application is responsible for generating such mask (using the eye gaze data from the headset and possibly user parameters such as "ring sizes") and inserting the appropriate commands during rendering to control when to use or not use variable rate shading.
   - Pros: relatively easy to implement.
   - Cons: not universally supported (eg: AMD does not support VRS with Direct3D 11, even with their newest GPU), gains are limited to applications limited by pixel shading only - the cost of rasterizing remains the same.
+  - This technique is effective at reducing GPU workload.
   - Examples of application implementing VRS for foveated rendering: [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/), [vrperfkit](https://github.com/fholger/vrperfkit).
 
-- Radial Density Masking: this technique was presented by Alex Vlachos in his [GDC presentation](https://www.gdcvault.com/play/1023134/Advanced-VR-Rendering) (starting at slide 22). Like VRS above, the application uses a mask to tell the pixel shaders to skip shading of every other pixel (discard the other ones), then uses a reconstruction filter in post-processing to recover the pixels that were skipped.
+- Radial Density Masking: this technique was introduced by Alex Vlachos in his [GDC presentation](https://www.gdcvault.com/play/1023134/Advanced-VR-Rendering) (starting at slide 22). Like VRS above, the application uses a mask to tell the pixel shaders to skip shading of every other pixel (discard the other ones), then uses a reconstruction filter in post-processing to recover the pixels that were skipped.
   - Pros: relatively easy to implement.
   - Cons: gains are limited, we can only reduce the shading rate by one half in the peripheral region.
+  - This technique is effective at reducing GPU workload.
+
+- Level Of Detail (LOD) using eye gaze: this technique is a variation of the typical "geometry culling", where an engine would compute which geometry/objects are visible prior to rendering the scene and given the current view frustrum. Just like with quad views, the application would compute a second view frustrum corresponding to the eye gaze, and use it not for the purpose of culling, but for the purpose of reducing the level of detail for the geometry outside of this view frustrum.
+  - Pros: supported on any GPU.
+  - Cons: might require per-asset tuning of the LOD curve to avoid visible artifacts.
+  - This technique is effective at reducing CPU workload and GPU workload.
 
 # Application support
 
