@@ -1,3 +1,5 @@
+The target audience for this page ranges from end users with minimal experience/understanding of foveated rendering to application developers seeking guidance when implementing foveated rendering in their engine. The reader should familiarize themselves with the basic idea of foveated rendering prior to going through this document.
+
 ##### Table of Contents
 
 1. [Overview](#overview)
