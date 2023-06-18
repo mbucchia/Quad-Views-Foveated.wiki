@@ -55,6 +55,8 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 Download the latest version from the [Releases page](https://github.com/mbucchia/Meta-Foveated/releases). Find the installer program under **Assets**, file `Meta-Foveated-<version>.msi`.
 
+You might need to install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+
 Run the installer and follow the instructions to complete the installation.
 
 ## Removal
