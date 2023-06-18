@@ -93,7 +93,9 @@ smoothen_focus_view_edges=0.2
 sharpen_focus_view=0.7
 ```
 
+- Decimal values may have as many digits of precision as you wish. 
 - `peripheral_multiplier` and `focus_multiplier` are positive decimal values controlling the resolution of the peripheral and foveated regions. A value of 1 means full resolution. A value above 1 may be used for supersampling. Defaults are 0.4 for the peripheral region and 0.95 for the foveated region.
+  - Note: the ratio of the resolution is not expressed in number of pixels, but rather as a ratio of the dimensions. For example, a multiplier of 2 with a resolution of 1000x500 will result in a resolution of 2000x1000 (each dimension multiplied by 2).
 - `horizontal_focus_section` and `vertical_focus_section` are decimal values between 0.1 and 0.9 expressing the size of the foveated region, in fraction of the full FOV of the headset. A value of 0.1 means that the size of the foveated region will be 10% of the headset's FOV (very small). Default is 0.5 for both. 
 - `vertical_focus_bias` is a decimal value between -0.5 and 0.5 controlling the vertical offset added to the eye tracker data. This can be used if you prefer the foveated region to be slightly higher or slightly lower than your gaze. Positive values move the foveated region up from your eye gaze. Default is 0.2.
 - `turbo_mode` is a value 0 or 1, where 1 enables [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/). Default is 0.
