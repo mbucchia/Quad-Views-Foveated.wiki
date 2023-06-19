@@ -20,6 +20,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 1. [Configuration](#configuration)
 1. [Troubleshooting](#troubleshooting)
 1. [Special thanks](#special-thanks)
+1. [Donate](#donate)
 
 # Setup
 
@@ -160,3 +161,9 @@ Thanks to my beta testers for helping throughout development and release (in alp
 
 - BARRACUDAS
 - xMcCARYx
+
+# Donate
+
+Donations are welcome and totally optional. Please use [my GitHub sponsorship page](https://github.com/sponsors/mbucchia) to make one-time or recurring donations!
+
+Thank you!
