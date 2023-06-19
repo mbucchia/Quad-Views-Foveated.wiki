@@ -41,8 +41,6 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/173a70f9-e511-43a6-86d9-7ba0a101771a)
 
-- Using this mode currently prevents ASW (aka motion smoothing or motion reprojection). The application will not be able to use ASW.
-
 ### DCS World
 
 - DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded mode**.
