@@ -49,7 +49,7 @@ You may see some [performance measurements](#the-performance) captured will real
 There are some limitations to this technique:
 
 - The workload on the CPU may increase as the result of drawing the same geometry twice for the region overlapping the inner and outer views.
-- It is incompatible with several visual effects. Varjo recommends disabling the following effects when doing multi-projection: Automatic/dynamic exposure, Bloom, Vignette, Chromatic aberration, Film grain, Depth of Field, Lens distortion, Motion blur, Panini projection, Screen Space Ambient Occlusion, Screen Space reflection.
+- It is incompatible with several visual effects. Varjo recommends disabling the following effects when doing multi-projection: Automatic/dynamic exposure, Bloom, Vignette, Chromatic aberration, Film grain, Depth of Field, Lens distortion, Motion blur, Panini projection, Screen Space Ambient Occlusion, Screen Space reflection (see [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing)).
 
 # Differences
 
@@ -126,6 +126,8 @@ _Image courtesy of Varjo_
 This is the plugin and options that [Pavlov VR](https://www.vankrupt.com/) uses to ship foveated rendering to its users today.
 
 **While it may be counter-intuitive, this support is not specific to Varjo headsets.** Any platform may implement the `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` extensions in their OpenXR runtime or add them via 3rd party software (like [_Meta-Foveated_](https://github.com/mbucchia/Meta-Foveated/wiki)) and make applications developed with the Varjo OpenXR plugin work with foveated rendering.
+
+The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views.
 
 # This project
 
