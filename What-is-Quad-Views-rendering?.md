@@ -114,6 +114,15 @@ While Meta has been providing support for some foveated rendering techniques in 
 
 This project extends the Oculus OpenXR runtime to expose the quad views and foveated rendering OpenXR extensions just like the Varjo and PimaxXR runtimes do out-of-the-box.
 
+## Unreal Engine support
+
+The [Varjo Plugin for Unreal Engine](https://developer.varjo.com/docs/unreal/ue5/getting-started-with-unreal5) integrates quad views rendering and foveated rendering, making it very simple to integrate these functionalities in your project:
+
+![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/077bf804-096e-4aa6-8194-391c7ca83f53)<br>
+_Image courtesy of Varjo_
+
+This is the plugin and options the [Pavlov VR](https://www.vankrupt.com/) use to ship foveated rendering to its users today.
+
 # This project
 
 ## Motivation
@@ -148,6 +157,14 @@ In addition to these required functionalities, the API layer also implement extr
 - [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/), is integrated. It is not related to foveated rendering, but this tweak to the application frame timing is now very popular and usable with _Meta-Foveated_.
 
 **The end-to-end processing in the API layer to composite the views and apply the various effects is below 200 microseconds on both the CPU and the GPU.** This overhead is basically negligible in comparison to the gains from drawing much less pixels.
+
+## Extensibility
+
+This project targets the Quest Pro headsets, however there is very little specific code for this headset. The OpenXR extension logic, the projection computation and the views composition are all generic and may be used as-is with any OpenXR runtime.
+
+The only bit of device-specific code is to access the eye tracker via Meta's proprietary [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) extension. This code may be rewritten to support any eye tracker, the only API to expose to the rest of the API layer is the `getEyeGaze()`, that returns a unit vector representing the gaze in 3D space, relative to the center of the eyes.
+
+As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by replacing the initialization of the eye tracker and the implementation of `getEyeGaze()`.
 
 # The case of Digital Combat Simulator (DCS)
 
