@@ -11,7 +11,7 @@ The target audience for this page ranges from end users with minimal experience/
 
 # Overview
 
-Quad Views rendering, sometimes referred to as "multi-projection", "dynamic projection" or "multi-viewport", is a rendering technique that an application may use to implement foveated rendering.
+Quad Views rendering, sometimes referred to as "multi-projection" or "dynamic projection", is a rendering technique that an application may use to implement foveated rendering.
 
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/e175a214-e01f-41cc-9760-a33963fb9653)
 
@@ -28,15 +28,18 @@ This totals 4 views instead of the typical 2 views, hence the name "quad views".
 
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/ac62a170-07aa-4a15-8d7d-a512de754574)
 
-Quad views is effective at reducing GPU workload. The workload on the CPU may increase as the result of drawing the same geometry twice for the region overlapping the inner and outer views.
+Note that quad views **does not always imply eye-tracked foveated rendering.** If the inner views are not programmed to follow the eye gaze, only fixed foveated rendering will be achieved. Quad views needs to be used in conjunction with the eye tracker and additional logic that computes specific projections for the inner views in order to achieve eye-tracked foveated rendering.
 
 This technique has multiple advantages:
 - It does not need specific GPU support, it can work on any GPU.
 - The same application code used to render stereo views can be reused to implement quad views with very little changes.
-- It can typically reduce both the shading and rasterization cost by 65% of the total pixels count. See [The case of Digital Combat Simulator (DCS)](#the-case-of-digital-combat-simulator-dcs) for some sample performance numbers!
+- It can typically reduce both the shading and rasterization cost by 65% of the total pixels count.
+
+
 
 There are some limitations to this technique:
 
+- The workload on the CPU may increase as the result of drawing the same geometry twice for the region overlapping the inner and outer views.
 - It is incompatible with several visual effects. Varjo recommends disabling the following effects when doing multi-projection: Automatic/dynamic exposure, Bloom, Vignette, Chromatic aberration, Film grain, Depth of Field, Lens distortion, Motion blur, Panini projection, Screen Space Ambient Occlusion, Screen Space reflection.
 
 # Differences
@@ -125,15 +128,19 @@ The API layer then implements all functionalities needed by these extensions on 
 - It extends [`xrEnumerateViewConfigurationViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEnumerateViewConfigurationViews) to enumerate the desired resolutions for both sets of views. These resolutions are in turned used by the application to allocate swapchains for the rendering.
 - It sets up eye tracking through the [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) and adapts the "social eye tracking" data to be used to compute the projected eye gaze.
 - It extends [`xrLocateViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrLocateViews) to return the projection for all 4 views. It piggybacks on the poses and projections for the `XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO` view configuration, and creates the extra set of projections based on the eye gaze data and user parameters (such as the section of the FOV to render for the inner views).
-- Upon frame submission with [`xrEndFrame()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEndFrame), it splits out the projection layers with 4 views into 2 stereo projection layers, and submits the outer views below the inner views.
+- Upon frame submission with [`xrEndFrame()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEndFrame), it combines the 4 views into a single stereo projection layer, drawing the inner views om top of the outer views.
 
 Due to the lack of support for [`fovMutable`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#_xrviewconfigurationproperties) in the Oculus OpenXR runtime, the API layer must project the inner views into a backbuffer that spans the entire FOV, with the unused regions left transparent. This is done through a simple shader.
+
+Because multiple projection layers may dramatically increase the cost of motion reprojection (ASW) or even disable this capabilities, the API layer draws all views into a single stereo projection layer, rather than submitting two stereo projection layers with the proper alpha-blending configuration.
 
 In addition to these required functionalities, the API layer also implement extra features to improve the experience:
 
 - AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) is applied to the inner views in order to improve the sharpness and perceived quality of the foveated region.
 - The edges of the inner views are gradually alpha-blended with the outer views to create a smoother transition between the pixels densities of the foveated region and the peripheral region.
 - [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/), is integrated. It is not related to foveated rendering, but this tweak to the application frame timing is now very popular and usable with _Meta-Foveated_.
+
+**The end-to-end processing in the API layer to composite the views and apply the various effects is below 200 microseconds on both the CPU and the GPU.** This overhead is basically negligible in comparison to the gains from drawing much less pixels.
 
 # The case of Digital Combat Simulator (DCS)
 
