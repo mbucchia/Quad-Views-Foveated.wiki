@@ -131,7 +131,7 @@ sharpen_focus_view=0.7
 
 - Make sure to install/update the [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-- Make sure to meet **all the prerequisites listed earlier in this document**.
+- Make sure to meet **[all the prerequisites](#prerequisites) listed earlier in this document**.
 
 - Download [OpenXR Explorer](https://github.com/maluoi/openxr-explorer/releases) to confirm that the API layer is loading correctly:
 
