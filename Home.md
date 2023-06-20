@@ -28,6 +28,8 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - This software only works with Meta Quest Pro headsets.
 
+- This software may work with any GPU. Unlike the more traditional foveated rendering techniques based on Variable Rate Shading (VRS) and requiring Nvidia cards, the quad views method works with any GPU.
+
 - You must use the Oculus OpenXR support. SteamVR OpenXR (and therefore Virtual Desktop) is not supported, due to its lack of eye tracking support. To make sure you are using the Oculus OpenXR runtime, open the Oculus application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/f2b704c8-7915-413b-9398-1fa8f88faa8d)
