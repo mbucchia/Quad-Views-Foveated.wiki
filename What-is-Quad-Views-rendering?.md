@@ -33,9 +33,16 @@ Note that quad views **does not always imply eye-tracked foveated rendering.** I
 This technique has multiple advantages:
 - It does not need specific GPU support, it can work on any GPU.
 - The same application code used to render stereo views can be reused to implement quad views with very little changes.
-- It can typically reduce both the shading and rasterization cost by 65% of the total pixels count.
+- It can typically reduce both the shading and rasterization cost by ~65% of the total pixels count.
 
+**It may be challenging at first to really see the benefits of this approach.** But comparing the number of pixels drawn with this technique, while the assessment of the image quality remains the same (or is even reported to be superior), yields very convincing evidence:
 
+| Headset | Rendering | Peripheral view | Pixel count | Focus view | Pixel count | Total pixel count | Gains |
+| -- | -- | -- | -- | -- | -- | -- | -- |
+| Quest Pro | Stereo | 2816 x 2896 | 8,155,136 | - | - | 8,155,136 | - |
+| | Quad views | 1126 x 1158 | 1,303,908 | 1548 x 1592 | 2,464,416 | 3,768,324 | 46.21% of stereo |
+| Varjo Aero | Stereo | 4148 x 3556 | 14,750,288 | - | - | 14,750,288 | - |
+| | Quad views | 2192 x 1880 | 4,120,960 | 1200 x 1200 | 1,440,000 | 5,560,960 | 37.70% of stereo |
 
 There are some limitations to this technique:
 
@@ -155,8 +162,6 @@ In early 2023, Eagle Dynamics ported DCS to OpenXR, and with it the use of the `
 The [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki) OpenXR API layer was quickly developed in March 2023 to force the game to request and setup `XR_VARJO_foveated_rendering`, effectively adding support for eye tracking to the quad views support. With this addition, users of Varjo Aero, VR-3 and XR-3 could now enjoy eye-tracked foveated rendering (or "DFR" for Dynamic Foveated Rendering, as the community quickly adopted to refer to this mode) and superior performance and quality.
 
 In parallel to _Varjo-Foveated_, the author started developing `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` into their OpenXR runtime for Pimax headsets, [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR). This implementation convinced the author that supporting quad views support in an OpenXR runtime is no more complex than leveraging stereo views support and multiple composition layers.
-
-One of the learning from both projects is that once an application implements the necessary logic for `XR_VARJO_quad_views`, enabling eye-tracked foveation via `XR_VARJO_foveated_rendering` is only a matter of setting a flag to the correct value. In fact, in both _PimaxXR_ and _Meta-Foveated_, the entire work done by the initial _Varjo-Foveated_ project is done in... a single line of code.
 
 Armed with the learnings from _Varjo-Foveated_ and _PimaxXR_ and a recurring demand from Quest Pro users, the _Meta-Foveated_ project was born.
 
