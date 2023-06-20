@@ -121,7 +121,7 @@ The [Varjo Plugin for Unreal Engine](https://developer.varjo.com/docs/unreal/ue5
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/077bf804-096e-4aa6-8194-391c7ca83f53)<br>
 _Image courtesy of Varjo_
 
-This is the plugin and options the [Pavlov VR](https://www.vankrupt.com/) use to ship foveated rendering to its users today.
+This is the plugin and options that [Pavlov VR](https://www.vankrupt.com/) uses to ship foveated rendering to its users today.
 
 **While it may be counter-intuitive, this support is not specific to Varjo headsets.** Any platform may implement the `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` extensions in their OpenXR runtime or add them via 3rd party software (like [_Meta-Foveated_](https://github.com/mbucchia/Meta-Foveated/wiki)) and make applications developed with the Varjo OpenXR plugin work with foveated rendering.
 
