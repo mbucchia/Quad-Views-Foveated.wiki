@@ -123,6 +123,8 @@ _Image courtesy of Varjo_
 
 This is the plugin and options the [Pavlov VR](https://www.vankrupt.com/) use to ship foveated rendering to its users today.
 
+**While it may be counter-intuitive, this support is not specific to Varjo headsets.** Any platform may implement the `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` extensions in their OpenXR runtime or add them via 3rd party software (like [_Meta-Foveated_](https://github.com/mbucchia/Meta-Foveated/wiki)) and make applications developed with the Varjo OpenXR plugin work with foveated rendering.
+
 # This project
 
 ## Motivation
