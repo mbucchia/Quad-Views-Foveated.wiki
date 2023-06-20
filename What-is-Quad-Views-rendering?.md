@@ -168,6 +168,8 @@ The only bit of device-specific code is to access the eye tracker via Meta's pro
 
 This code, licensed under the very permissive MIT license, can be used to bring the quad views OpenXR extensions to any device that exposes the headset's eye tracking data on the PC. As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by replacing the initialization of the eye tracker and the implementation of `getEyeGaze()`, and it took less than 30 minutes to do so.
 
+Note that the API layer only supports Direct3D 11 applications today, but the author may add support for additional graphics API as necessary.
+
 # The case of Digital Combat Simulator (DCS)
 
 ## The story
@@ -188,11 +190,13 @@ Armed with the learnings from _Varjo-Foveated_ and _PimaxXR_ and a recurring dem
 
 At the time of writing [June 2023], users of Varjo headsets have been enjoying _Varjo-Foveated_ for just under 3 months, and the response has been immensely positive.
 
-Here are some measurements captured with DCS and Varjo Aero on a high-end system, with many settings cranked all the way up:
+Here are some measurements captured with DCS and Varjo Aero by two different users on high-end systems, with many settings cranked all the way up:
+
+![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/8e54d7b0-5c6b-433b-b7bb-2602fb08ccdc)
 
 ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/bda1b088-c88a-4a30-aace-d168d0e2ade2)
 
-The top graph, labeled "DFR" corresponds to the use of quad views with foveated rendering, while the bottom graph corresponds to stereo views without foveated rendering.
+In each chart, the top bar corresponds to the use of quad views with foveated rendering, while the bottom graph corresponds to stereo views without foveated rendering.
 
 # References
 
