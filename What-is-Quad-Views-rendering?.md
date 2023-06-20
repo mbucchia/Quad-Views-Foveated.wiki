@@ -164,9 +164,9 @@ In addition to these required functionalities, the API layer also implement extr
 
 This project targets the Quest Pro headsets, however there is very little specific code for this headset. The OpenXR extension logic, the projection computation and the views composition are all generic and may be used as-is with any OpenXR runtime.
 
-The only bit of device-specific code is to access the eye tracker via Meta's proprietary [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) extension. This code may be rewritten to support any eye tracker, the only API to expose to the rest of the API layer is the `getEyeGaze()`, that returns a unit vector representing the gaze in 3D space, relative to the center of the eyes.
+The only bit of device-specific code is to access the eye tracker via Meta's proprietary [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) extension. This code may be rewritten to support any eye tracker, the only API to expose to the rest of the API layer is the `getEyeGaze()` function, that returns a unit vector representing the gaze in 3D space, relative to the center of the eyes.
 
-As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by replacing the initialization of the eye tracker and the implementation of `getEyeGaze()`.
+This code, licensed under the very permissive MIT license, can be used to bring the quad views OpenXR extensions to any device that exposes the headset's eye tracking data on the PC. As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by replacing the initialization of the eye tracker and the implementation of `getEyeGaze()`, and it took less than 30 minutes to do so.
 
 # The case of Digital Combat Simulator (DCS)
 
