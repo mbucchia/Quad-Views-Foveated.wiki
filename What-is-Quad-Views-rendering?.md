@@ -44,6 +44,8 @@ This technique has multiple advantages:
 | Varjo Aero | Stereo | 4148 x 3556 | 14,750,288 | - | - | 14,750,288 | - |
 | | Quad views | 2192 x 1880 | 4,120,960 | 1200 x 1200 | 1,440,000 | 5,560,960 | 37.70% of stereo |
 
+You may see some [performance measurements](#the-performance) captured will real-world application later in this document.
+
 There are some limitations to this technique:
 
 - The workload on the CPU may increase as the result of drawing the same geometry twice for the region overlapping the inner and outer views.
