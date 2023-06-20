@@ -44,15 +44,23 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/173a70f9-e511-43a6-86d9-7ba0a101771a)
 
+## Compatibility
+
 ### DCS World
 
 - DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded mode**.
 
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
+### Pavlov VR
+
+_No known limitations at this time._
+
 ## Download & installation
 
-**Quick download link:** [Meta-Foveated-0.1.0.msi](https://github.com/mbucchia/Meta-Foveated/releases/download/0.1.0/Meta-Foveated-0.1.0.msi)
+**PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU**
+
+**Quick download link:** [Meta-Foveated-1.0.0.msi](https://github.com/mbucchia/Meta-Foveated/releases/download/1.0.0/Meta-Foveated-1.0.0.msi)
 
 Download the latest version from the [Releases page](https://github.com/mbucchia/Meta-Foveated/releases). Find the installer program under **Assets**, file `Meta-Foveated-<version>.msi`.
 
@@ -114,19 +122,31 @@ sharpen_focus_view=0.7
 
 **Location of the log file:** `%LocalAppData%\XR_APILAYER_MBUCCHIA_meta_foveated\XR_APILAYER_MBUCCHIA_meta_foveated.log`
 
+## No log file or stale log file
+
+- Make sure to install/update the [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+
+- Make sure to meet **all the prerequisites listed earlier in this document**.
+
+- Download [OpenXR Explorer](https://github.com/maluoi/openxr-explorer/releases) to confirm that the API layer is loading correctly:
+
+  ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/5b356f41-a2e0-4796-b22e-7470b8655f53)
+
+## Content of the log file.
+
 Here are a few tips for reading the log file.
 
 ```
 2023-06-18 00:53:06 +0100: Application: DCS World
 ```
 
-The line above can be used to confirm that your application was started in the correct mode (OpenXR).
+The line above can be used to confirm that your application was started in the correct mode (OpenXR). If you do not see that, make sure you are running the latest version of the application and that you configured it to use OpenXR.
 
 ```
 2023-06-18 00:53:06 +0100: Using OpenXR runtime: Oculus 1.87.0
 ```
 
-The line above confirms that Oculus is set as your OpenXR runtime.
+The line above confirms that Oculus is set as your OpenXR runtime. If you do not see that, please read the [Prerequisites section](#prerequisites) again.
 
 ```
 2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'C:\Users\<user>\AppData\Local\XR_APILAYER_MBUCCHIA_meta_foveated\settings.cfg'...
@@ -148,7 +168,7 @@ The blob above can be used to troubleshoot loading and parsing of your configura
 2023-06-18 00:53:06 +0100: Eye tracking is supported
 ```
 
-The lines above confirm that eye tracking can be used on your headset (Developer mode is correctly enabled).
+The lines above confirm that eye tracking can be used on your headset (Developer mode is correctly enabled). If you do not see that, please read the [Prerequisites section](#prerequisites) again.
 
 ```
 2023-06-18 00:53:06 +0100: Recommended peripheral resolution: 1113x1145 (0.400x density)
