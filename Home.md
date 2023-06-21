@@ -48,6 +48,9 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/f694691f-456c-418f-a722-377d8f6fb4a2)
 
+- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration.
+
+  ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
 
 ## Compatibility
 
@@ -137,7 +140,7 @@ sharpen_focus_view=0.7
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/5b356f41-a2e0-4796-b22e-7470b8655f53)
 
-## Content of the log file.
+## Content of the log file
 
 Here are a few tips for reading the log file.
 
@@ -181,6 +184,24 @@ The lines above confirm that eye tracking can be used on your headset (Developer
 ```
 
 The lines above can be used to inspect the effective resolutions used for each region.
+
+## Things that can go wrong
+
+### Foveated rendering is not following your eye gaze accurately
+
+Make sure you followed the [Prerequisites section](#prerequisites) and properly calibrated your eye tracker.
+
+### Developer mode is not working properly
+
+```
+2023-06-21 22:57:35 +0700: xrBeginSession: XrResult failure [XR_ERROR_RUNTIME_FAILURE]
+    Origin: OpenXrApi::xrCreateEyeTrackerFB(session, &createInfo, &m_eyeTrackerFB)
+    Source: D:\a\Meta-Foveated\Meta-Foveated\openxr-api-layer\layer.cpp:623
+```
+
+If you are seeing the above in your log file, you are victim of the Oculus Developer mode bug. Make sure you followed the [Prerequisites section](#prerequisites) and enabled Developer mode in both the PC application and the phone application.
+
+If the issue persist, please file a bug report to Meta. **It is their bug and it has plagued many users of their headsets for several months now.**.
 
 # Special thanks
 
