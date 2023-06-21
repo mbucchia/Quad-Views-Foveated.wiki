@@ -48,7 +48,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/f694691f-456c-418f-a722-377d8f6fb4a2)
 
-- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration.
+- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
 
