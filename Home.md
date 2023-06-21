@@ -199,7 +199,7 @@ Make sure you followed the [Prerequisites section](#prerequisites) and properly 
     Source: D:\a\Meta-Foveated\Meta-Foveated\openxr-api-layer\layer.cpp:623
 ```
 
-If you are seeing the above in your log file, you are victim of the Oculus Developer mode bug. Make sure you followed the [Prerequisites section](#prerequisites) and enabled Developer mode in both the PC application and the phone application.
+If you are seeing the above in your log file, you are victim of the Oculus Developer mode bug. Make sure you followed the [Prerequisites section](#prerequisites) and enabled Developer mode in both the PC application **and the phone application.**
 
 If the issue persist, please file a bug report to Meta. **It is their bug and it has plagued many users of their headsets for several months now.**.
 
