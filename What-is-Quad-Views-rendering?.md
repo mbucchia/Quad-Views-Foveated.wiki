@@ -129,6 +129,42 @@ This is the plugin and options that [Pavlov VR](https://www.vankrupt.com/) uses 
 
 The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views.
 
+# Unity support
+
+Unlike the Varjo plugin for Unreal Engine, the Varjo plugin for Unity does not support OpenXR and cannot leverage OpenXR support for quad views.
+
+However, the base [Unity OpenXR Plugin](https://docs.unity3d.com/Packages/com.unity.xr.openxr@latest/) can do quad views, but that feature is somehow a bit hidden.
+
+After setting up support for OpenXR in your Unity project, create a new project script which instantiates a blank OpenXR feature that requests support for `XR_VARJO_quad_views`. Here is an example of such script:
+
+```cs
+using System;
+using UnityEditor;
+
+#if UNITY_EDITOR
+using UnityEditor.XR.OpenXR.Features;
+#endif
+
+namespace UnityEngine.XR.OpenXR.Features.QuadViews
+{
+    #if UNITY_EDITOR
+    [OpenXRFeature(UiName = "Quad Views",
+        BuildTargetGroups = new []{BuildTargetGroup.Standalone, BuildTargetGroup.WSA},
+        Company = "Unity",
+        Desc = "Enables quad views rendering.",
+        DocumentationLink = "",
+        FeatureId = "com.unity.openxr.features.quadviews",
+        OpenxrExtensionStrings = "XR_VARJO_quad_views",
+        Version = "1")]
+    #endif
+    public class QuadViewsOpenXRFeature : OpenXRFeature
+    {
+    }
+}
+```
+
+You may now go to 'Project Settngs' -> 'XR Plug-in Management' -> 'OpenXR' then under the OpenXR plugin check the new 'Quad Views' feature that the script added.
+
 # This project
 
 ## Motivation
