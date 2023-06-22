@@ -104,7 +104,7 @@ In order of look-up:
 
 1) `%LocalAppData%\XR_APILAYER_MBUCCHIA_meta_foveated\settings.cfg` (you may have to create this folder and the file yourself, or copy from the fallback path below)
 
-2) `%ProgramFiles%\Meta-Foveated\settings.cfg`
+2) `%ProgramFiles%\OpenXR-Meta-Foveated\settings.cfg`
 
 First file that is found is used!
 
