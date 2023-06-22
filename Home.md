@@ -8,7 +8,7 @@ If you are using a Varjo headset, do not use this software, but instead use [_Va
 
 **THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.** This software can only be used with applications that implement [quad views rendering](https://github.com/mbucchia/Meta-Foveated/wiki/What-is-Quad-Views-rendering%3F).
 
-If you are looking for a universal injector, look into [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) or [vrperfkit](https://github.com/fholger/vrperfkit)(for OpenVR/SteamVR applications).
+If you are looking for a universal injector, look into [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) or [vrperfkit](https://github.com/fholger/vrperfkit) (for OpenVR/SteamVR applications).
 
 In technical terms:
 
