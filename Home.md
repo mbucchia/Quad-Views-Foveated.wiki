@@ -6,6 +6,10 @@ This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to
 
 If you are using a Varjo headset, do not use this software, but instead use [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki).
 
+**THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.** This software can only be used with applications that implement [quad views rendering](https://github.com/mbucchia/Meta-Foveated/wiki/What-is-Quad-Views-rendering%3F).
+
+If you are looking for a universal injector, look into [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) or [vrperfkit](https://github.com/fholger/vrperfkit)(for OpenVR/SteamVR applications).
+
 In technical terms:
 
 This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to be used on Meta Quest Pro. It translates each quad view projection layer into two separate stereo projection layers, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
