@@ -129,7 +129,7 @@ This is the plugin and options that [Pavlov VR](https://www.vankrupt.com/) uses 
 
 The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views.
 
-# Unity support
+## Unity support
 
 Unlike the Varjo plugin for Unreal Engine, the Varjo plugin for Unity does not support OpenXR and cannot leverage OpenXR support for quad views.
 
