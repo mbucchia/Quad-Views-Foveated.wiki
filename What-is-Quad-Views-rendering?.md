@@ -165,6 +165,8 @@ namespace UnityEngine.XR.OpenXR.Features.QuadViews
 
 You may now go to 'Project Settngs' -> 'XR Plug-in Management' -> 'OpenXR' then under the OpenXR plugin check the new 'Quad Views' feature that the script added.
 
+The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views.
+
 # This project
 
 ## Motivation
