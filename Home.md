@@ -27,7 +27,7 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 # Compatibility
 
-Before installing, check the compatibility tables below for both headset and game support:
+Before installing, check the compatibility tables below for both headset and application support:
 
 | Headset | Supported? | Requirements | Notes |
 | --- | --- | --- | --- |
@@ -43,7 +43,7 @@ Before installing, check the compatibility tables below for both headset and gam
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
-| DCS World | Yes | Must use OpenXR |
+| DCS World | Yes | Must use OpenXR; See [Application notes](#dcs-world) for quirks |
 | Pavlov VR | Yes | |
 | Wandering in Space | Yes | |
 
@@ -51,17 +51,17 @@ Before installing, check the compatibility tables below for both headset and gam
 
 ## Prerequisites
 
-- This software only works with Meta Quest Pro headsets.
-
 - This software may work with any GPU. Unlike the more traditional foveated rendering techniques based on Variable Rate Shading (VRS) and requiring Nvidia cards, the quad views method works with any GPU.
-
-- You must use the Oculus OpenXR support. SteamVR OpenXR (and therefore Virtual Desktop) is not supported, due to its lack of eye tracking support. To make sure you are using the Oculus OpenXR runtime, open the Oculus application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
-
-  ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/f2b704c8-7915-413b-9398-1fa8f88faa8d)
 
 - Foveated Rendering with Quad Views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/3c484bff-7ef5-43e6-bff6-e56369081f51)
+
+### Meta Quest Pro
+
+- You must use the Oculus OpenXR support. SteamVR OpenXR (and therefore Virtual Desktop) is not supported, due to its lack of eye tracking support. To make sure you are using the Oculus OpenXR runtime, open the Oculus application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
+
+  ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/f2b704c8-7915-413b-9398-1fa8f88faa8d)
 
 - Meta chose to not expose the eye tracking features of the Quest Pro to end users at this time. As a result:
   - **You must create a [developer account](https://developer.oculus.com/sign-up/)**.
@@ -77,7 +77,15 @@ Before installing, check the compatibility tables below for both headset and gam
 
   ![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
 
-## Compatibility
+### Pimax Crystal and Pimax 5K/8K w/ Droolon Pi1
+
+Coming soon!
+
+### Varjo Aero/VR-3/XR-3
+
+Coming soon!
+
+## Application notes
 
 ### DCS World
 
@@ -86,10 +94,6 @@ Before installing, check the compatibility tables below for both headset and gam
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
 - A bug in DCS World causes bothersome visual glitches when using NVG. You may use [Tacca's NVG mod](https://www.digitalcombatsimulator.com/en/files/3321955/) for a more usable experience.
-
-### Pavlov VR
-
-_No known limitations at this time._
 
 ## Download & installation
 
