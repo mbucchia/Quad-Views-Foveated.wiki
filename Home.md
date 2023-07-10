@@ -1,10 +1,8 @@
-# Meta Foveated Rendering via Quad Views
+# Foveated Rendering via Quad Views
 
 In layperson's terms:
 
 This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Meta Quest Pro headset in games using the [quad views rendering](https://github.com/mbucchia/Meta-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR.
-
-If you are using a Varjo headset, do not use this software, but instead use [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki).
 
 **THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.** This software can only be used with applications that implement [quad views rendering](https://github.com/mbucchia/Meta-Foveated/wiki/What-is-Quad-Views-rendering%3F).
 
@@ -12,7 +10,7 @@ If you are looking for a universal injector, look into [OpenXR Toolkit](https://
 
 In technical terms:
 
-This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to be used on Meta Quest Pro. It translates each quad view projection layer into two separate stereo projection layers, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
+This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to be used on platforms that do not typically support those extensions. It composes each quad view projection layer into a stereo projection layer, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
 
 Read more about it: [What is Quad Views rendering?](wiki/What-is-Quad-Views-rendering%3F).
 
@@ -20,11 +18,33 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 ##### Table of Contents
 
+1. [Compatibility](#compatibility)
 1. [Setup](#setup)
 1. [Configuration](#configuration)
 1. [Troubleshooting](#troubleshooting)
 1. [Special thanks](#special-thanks)
 1. [Donate](#donate)
+
+# Compatibility
+
+Before installing, check the compatibility tables below for both headset and game support:
+
+| Headset | Supported? | Requirements | Notes |
+| --- | --- | --- | --- |
+| Meta Quest Pro | Yes | Oculus OpenXR (not SteamVR/Virtual Desktop) | |
+| Pimax Crystal | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR) (not SteamVR) | |
+| Pimax 5K/8K (w/ Droolon Pi1) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR) (not SteamVR) | |
+| Varjo Aero | Coming soon | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) |
+| Varjo VR-3/XR-3 | Coming soon | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) |
+| Vive Pro Eye | Yes | | Not tested, but should work according to [Vive developer's resources](https://developer.vive.com/resources/openxr/openxr-pcvr/overview/) |
+| Pico Neo Pro 3/4 | No | | |
+| HP G2 Omnicept Edition | No | | |
+| Somnium VR-1 | TBD | | |
+
+| Application | Supported? | Notes |
+| DCS World | Yes | Must use OpenXR |
+| Pavlov VR | Yes | |
+| Wandering in Space | Yes | |
 
 # Setup
 
@@ -64,6 +84,8 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
+- A bug in DCS World causes bothersome visual glitches when using NVG. You may use [Tacca's NVG mod](https://www.digitalcombatsimulator.com/en/files/3321955/) for a more usable experience.
+
 ### Pavlov VR
 
 _No known limitations at this time._
@@ -72,9 +94,9 @@ _No known limitations at this time._
 
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU**
 
-**Quick download link:** [Meta-Foveated-1.0.0.msi](https://github.com/mbucchia/Meta-Foveated/releases/download/1.0.0/Meta-Foveated-1.0.0.msi)
+**Quick download link:** [Meta-Foveated-1.0.0.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.0/Meta-Foveated-1.0.0.msi)
 
-Download the latest version from the [Releases page](https://github.com/mbucchia/Meta-Foveated/releases). Find the installer program under **Assets**, file `Meta-Foveated-<version>.msi`.
+Download the latest version from the [Releases page](https://github.com/mbucchia/Quad-Views-Foveated/releases). Find the installer program under **Assets**, file `Meta-Foveated-<version>.msi`.
 
 You might need to install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
