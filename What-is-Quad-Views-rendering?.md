@@ -13,20 +13,20 @@ The target audience for this page ranges from end users with minimal experience/
 
 Quad Views rendering, sometimes referred to as "multi-projection" or "dynamic projection", is a rendering technique that an application may use to implement foveated rendering.
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/e175a214-e01f-41cc-9760-a33963fb9653)
+![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/e175a214-e01f-41cc-9760-a33963fb9653)
 
 With the typical stereo rendering, the application will render each eye at full resolution for the entire screen (or whichever render scale the user chose). The result is the application rendering all parts of the viewable scene with the same quality, regardless of where the user is looking at.
 
 Increasing the resolution typically raises the image quality, but lowers the performance.
 Reducing the resolution typically raises the performance, but lowers the image quality.
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/82ead9dc-5bfd-47dd-80b1-f5b3c880c9e3)
+![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/82ead9dc-5bfd-47dd-80b1-f5b3c880c9e3)
 
 With quad views rendering, the application may render the part of the viewable scene that is being directly looked at by the user at higher resolution (increasing quality in that area of the screen) while rendering the rest of the scene (that is in the peripheral view of the eye) at lower resolution (increasing performance by reducing the workload of the GPU).
 
 This totals 4 views instead of the typical 2 views, hence the name "quad views".
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/ac62a170-07aa-4a15-8d7d-a512de754574)
+![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/ac62a170-07aa-4a15-8d7d-a512de754574)
 
 Note that quad views **does not always imply eye-tracked foveated rendering.** If the inner views are not programmed to follow the eye gaze, only fixed foveated rendering will be achieved. Quad views needs to be used in conjunction with the eye tracker and additional logic that computes specific projections for the inner views in order to achieve eye-tracked foveated rendering.
 
@@ -114,18 +114,18 @@ While Meta has been providing support for some foveated rendering techniques in 
 - Meta opted to not adopt the universal interface for eye tracking, and is instead using their own interface;
 - The Oculus compositor does not support compositing views with partial FOV ("fovMutable").
 
-This project extends the Oculus OpenXR runtime to expose the quad views and foveated rendering OpenXR extensions just like the Varjo and PimaxXR runtimes do out-of-the-box.
+This project extends the Oculus OpenXR runtime to expose the quad views and foveated rendering OpenXR extensions just like the Varjo runtime does out-of-the-box.
 
 ## Unreal Engine support
 
 The [Varjo Plugin for Unreal Engine](https://developer.varjo.com/docs/unreal/ue5/getting-started-with-unreal5) integrates quad views rendering and foveated rendering, making it very simple to integrate these functionalities in your project:
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/077bf804-096e-4aa6-8194-391c7ca83f53)<br>
+![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/077bf804-096e-4aa6-8194-391c7ca83f53)<br>
 _Image courtesy of Varjo_
 
 This is the plugin and options that [Pavlov VR](https://www.vankrupt.com/) uses to ship foveated rendering to its users today.
 
-**While it may be counter-intuitive, this support is not specific to Varjo headsets.** Any platform may implement the `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` extensions in their OpenXR runtime or add them via 3rd party software (like [_Meta-Foveated_](https://github.com/mbucchia/Meta-Foveated/wiki)) and make applications developed with the Varjo OpenXR plugin work with foveated rendering.
+**While it may be counter-intuitive, this support is not specific to Varjo headsets.** Any platform may implement the `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` extensions in their OpenXR runtime or add them via 3rd party software (like [_Quad-Views-Foveated_](https://github.com/mbucchia/Quad-Views-Foveated/wiki)) and make applications developed with the Varjo OpenXR plugin work with foveated rendering.
 
 The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views.
 
@@ -179,7 +179,7 @@ Last but not least, the author really enjoys writing OpenXR support for features
 
 ## Implementation details
 
-_Meta-Foveated_ is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
+_Quad-Views-Foveated_ is an [OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#api-layers) that is loaded between the application and the Oculus OpenXR runtime. It advertises support for the [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) extensions that the Oculus OpenXR runtime otherwise lacks of.
 
 The API layer is built on the customizable [_OpenXR-Layer-Template_](https://github.com/mbucchia/OpenXR-Layer-Template) template that accelerates development of experiments and features for OpenXR.
 
@@ -198,7 +198,7 @@ In addition to these required functionalities, the API layer also implement extr
 
 - AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) is applied to the inner views in order to improve the sharpness and perceived quality of the foveated region.
 - The edges of the inner views are gradually alpha-blended with the outer views to create a smoother transition between the pixels densities of the foveated region and the peripheral region.
-- [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/), is integrated. It is not related to foveated rendering, but this tweak to the application frame timing is now very popular and usable with _Meta-Foveated_.
+- [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/), is integrated. It is not related to foveated rendering, but this tweak to the application frame timing is now very popular and usable with _Quad-Views-Foveated_.
 
 **The end-to-end processing in the API layer to composite the views and apply the various effects is below 200 microseconds on both the CPU and the GPU.** This overhead is basically negligible in comparison to the gains from drawing much less pixels.
 
@@ -226,7 +226,7 @@ The [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki) OpenXR A
 
 In parallel to _Varjo-Foveated_, the author started developing `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` into their OpenXR runtime for Pimax headsets, [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR). This implementation convinced the author that supporting quad views support in an OpenXR runtime is no more complex than leveraging stereo views support and multiple composition layers.
 
-Armed with the learnings from _Varjo-Foveated_ and _PimaxXR_ and a recurring demand from Quest Pro users, the _Meta-Foveated_ project was born.
+Armed with the learnings from _Varjo-Foveated_ and _PimaxXR_ and a recurring demand from Quest Pro users, the _Quad-Views-Foveated_ project was born.
 
 ## The performance
 
@@ -234,9 +234,9 @@ At the time of writing [June 2023], users of Varjo headsets have been enjoying _
 
 Here are some measurements captured with DCS and Varjo Aero by two different users on high-end systems, with many settings cranked all the way up:
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/8e54d7b0-5c6b-433b-b7bb-2602fb08ccdc)
+![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/8e54d7b0-5c6b-433b-b7bb-2602fb08ccdc)
 
-![image](https://github.com/mbucchia/Meta-Foveated/assets/69611560/bda1b088-c88a-4a30-aace-d168d0e2ade2)
+![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/bda1b088-c88a-4a30-aace-d168d0e2ade2)
 
 In each chart, the top bar corresponds to the use of quad views with foveated rendering, while the bottom graph corresponds to stereo views without foveated rendering.
 
