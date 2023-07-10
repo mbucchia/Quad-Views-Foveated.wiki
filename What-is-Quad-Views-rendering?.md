@@ -173,7 +173,7 @@ The developer must be careful with the features and visual effects they use once
 
 This project aims at providing a functional implementation of what is needed by an application to use quad views rendering with OpenXR. There are only two high-volume PC applications at the time of writing [June 2023] implementing support for quad views rendering: [Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) and [Pavlov VR](https://www.vankrupt.com/). Both are extremely successful games with a wide audience. However they can only benefit of quad views rendering on Varjo headsets (and soon Pimax Crystal with [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR)).
 
-By bringing support for quad views rendering with OpenXR to Quest Pro headsets, the author hopes to demonstrate to application developers that implementing quad views rendering support produces a superior VR experience (through better performance allowing either or both a smoother experience or higher quality settings). The author also hopes to raise awareness with headset platform vendors of the importance of providing tools to assist with foveated rendering support for PC applications.
+By bringing support for quad views rendering with OpenXR to many headsets including the Meta Quest Pro, the author hopes to demonstrate to application developers that implementing quad views rendering support produces a superior VR experience (through better performance allowing either or both a smoother experience or higher quality settings). The author also hopes to raise awareness with headset platform vendors of the importance of providing tools to assist with foveated rendering support for PC applications.
 
 Last but not least, the author really enjoys writing OpenXR support for features that delight VR users on PC!
 
@@ -204,9 +204,11 @@ In addition to these required functionalities, the API layer also implement extr
 
 ## Extensibility
 
-This project targets the Quest Pro headsets, however there is very little specific code for this headset. The OpenXR extension logic, the projection computation and the views composition are all generic and may be used as-is with any OpenXR runtime.
+This project currently targets the Quest Pro headsets, however there is very little specific code for this headset. The OpenXR extension logic, the projection computation and the views composition are all generic and may be used as-is with any OpenXR runtime.
 
 The only bit of device-specific code is to access the eye tracker via Meta's proprietary [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) extension. This code may be rewritten to support any eye tracker, the only API to expose to the rest of the API layer is the `getEyeGaze()` function, that returns a unit vector representing the gaze in 3D space, relative to the center of the eyes.
+
+UPDATE 06/25/23: The author is working on adding support for `XR_EXT_eye_gaze_interaction`, the cross-vendor OpenXR extension that will bring support for Pimax, Varjo and Vive Pro Eye headsets.
 
 This code, licensed under the very permissive MIT license, can be used to bring the quad views OpenXR extensions to any device that exposes the headset's eye tracking data on the PC. As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by replacing the initialization of the eye tracker and the implementation of `getEyeGaze()`, and it took less than 30 minutes to do so.
 
@@ -225,6 +227,8 @@ In early 2023, Eagle Dynamics ported DCS to OpenXR, and with it the use of the `
 The [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki) OpenXR API layer was quickly developed in March 2023 to force the game to request and setup `XR_VARJO_foveated_rendering`, effectively adding support for eye tracking to the quad views support. With this addition, users of Varjo Aero, VR-3 and XR-3 could now enjoy eye-tracked foveated rendering (or "DFR" for Dynamic Foveated Rendering, as the community quickly adopted to refer to this mode) and superior performance and quality.
 
 In parallel to _Varjo-Foveated_, the author started developing `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` into their OpenXR runtime for Pimax headsets, [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR). This implementation convinced the author that supporting quad views support in an OpenXR runtime is no more complex than leveraging stereo views support and multiple composition layers.
+
+UPDATE 07/10/23: The support for quad views in PimaxXR is being reworked to rely on the _Quad-Views-Foveated_ code.
 
 Armed with the learnings from _Varjo-Foveated_ and _PimaxXR_ and a recurring demand from Quest Pro users, the _Quad-Views-Foveated_ project was born.
 
