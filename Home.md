@@ -42,6 +42,7 @@ Before installing, check the compatibility tables below for both headset and gam
 | Somnium VR-1 | TBD | | |
 
 | Application | Supported? | Notes |
+| --- | --- | --- |
 | DCS World | Yes | Must use OpenXR |
 | Pavlov VR | Yes | |
 | Wandering in Space | Yes | |
