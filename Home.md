@@ -45,7 +45,6 @@ Before installing, check the compatibility tables below for both headset and app
 | --- | --- | --- |
 | DCS World | Yes | Must use OpenXR; See [Application notes](#dcs-world) for quirks |
 | Pavlov VR | Yes | |
-| Wandering in Space | Yes | |
 
 # Setup
 
