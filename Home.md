@@ -36,7 +36,7 @@ Before installing, check the compatibility tables below for both headset and app
 | Pimax 5K/8K (w/ Droolon Pi1) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
 | Varjo Aero | Coming soon | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) |
 | Varjo VR-3/XR-3 | Coming soon | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) |
-| Vive Pro Eye | Coming soon | | |
+| Vive Pro Eye | Coming soon | [Vive Console](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
 | Pico Neo Pro 3/4 | No | | |
 | HP G2 Omnicept Edition | No | | |
 | Somnium VR-1 | Coming | | Somnium will also provide their own implementation (like Varjo) |
