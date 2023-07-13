@@ -39,7 +39,6 @@ Before installing, check the compatibility tables below for both headset and app
 | Vive Pro Eye | Coming soon | | |
 | Pico Neo Pro 3/4 | No | | |
 | HP G2 Omnicept Edition | No | | |
-| Somnium VR-1 | TBD | | |
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
