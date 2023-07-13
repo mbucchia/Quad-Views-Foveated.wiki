@@ -251,6 +251,7 @@ If the issue persist, please file a bug report to Meta. **It is their bug and it
 Thanks to my beta testers for helping throughout development and release (in alphabetical order):
 
 - BARRACUDAS
+- Omniwhatever
 - xMcCARYx
 
 # Donate
