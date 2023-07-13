@@ -39,11 +39,21 @@ Before installing, check the compatibility tables below for both headset and app
 | Vive Pro Eye | Coming soon | | |
 | Pico Neo Pro 3/4 | No | | |
 | HP G2 Omnicept Edition | No | | |
+| Somnium VR-1 | Coming | | Somnium will also provide their own implementation (like Varjo) |
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
 | DCS World | Yes | Must use OpenXR; See [Application notes](#dcs-world) for quirks |
 | Pavlov VR | Yes | |
+
+**Why using Quad-Views-Foveated (this project) instead of Varjo's own implementation in Varjo Base?**
+
+Both Quad-Views-Foveated and Varjo Base provide similar functionality, however Quad-Views-Foveated has advantages over Varjo's implementation:
+- It allows the peripheral/focus resolutions to be fully customized; 
+- It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [Varjo-Foveated](https://github.com/mbucchia/Varjo-Foveated/wiki);
+- It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
+- It provides customizable transition (alpha-blending) from the focus region to the peripheral region;
+- (Future) It is compatible with [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit).
 
 # Setup
 
@@ -82,6 +92,10 @@ Coming soon!
 ### Varjo Aero/VR-3/XR-3
 
 Coming soon!
+
+### Vive Pro Eye
+
+Looking for testers will to share setup steps and settings.
 
 ## Application notes
 
