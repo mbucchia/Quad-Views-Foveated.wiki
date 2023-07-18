@@ -6,7 +6,7 @@
 
 - Make sure to install/update the [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
-- Make sure to meet **[all the prerequisites](#prerequisites) listed earlier in this document**.
+- Make sure to meet **[all the prerequisites](../wiki/#download--installation) listed in the setup instructions and specific to your headset**.
 
 - Download [OpenXR Explorer](https://github.com/maluoi/openxr-explorer/releases) to confirm that the API layer is loading correctly:
 
@@ -23,32 +23,42 @@ Here are a few tips for reading the log file.
 The line above can be used to confirm that your application was started in the correct mode (OpenXR). If you do not see that, make sure you are running the latest version of the application and that you configured it to use OpenXR.
 
 ```
-2023-06-18 00:53:06 +0100: Using OpenXR runtime: Oculus 1.87.0
+2023-06-18 00:53:06 +0100: Using OpenXR runtime: [...]
 ```
 
-The line above confirms that Oculus is set as your OpenXR runtime. If you do not see that, please read the [Prerequisites section](#prerequisites) again.
+The line above shows which OpenXR runtime is set up as active on your system. Depending on your headset, you want to see one of the following values:
+
+- [Meta Quest Pro](../wiki/Meta-Quest-Pro): `Oculus <version>`
+- [Pimax Crystal](../wiki/Pimax-Crystal): `PimaxXR (Unofficial) <version>`
+- [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1): `PimaxXR (Unofficial) <version>`
+- [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903): `Varjo OpenXR Runtime <version>`
+- [Vive Pro Eye](../wiki/Vive-Pro-Eye): `SteamVR/openxr`
+
+If you are not seeing the expected value for your headset, click the link above corresponding to your headset for instructions.
 
 ```
-2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'C:\Users\<user>\AppData\Local\XR_APILAYER_MBUCCHIA_meta_foveated\settings.cfg'...
-2023-06-18 00:53:06 +0100: Not found
-2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'D:\VR\settings.cfg'...
+2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'C:\Program Files\OpenXR-Quad-Views-Foveated\settings.cfg'...
 2023-06-18 00:53:06 +0100:   Found option 'peripheral_multiplier=0.4'
 2023-06-18 00:53:06 +0100:   Found option 'focus_multiplier=0.95'
 2023-06-18 00:53:06 +0100:   Found option 'horizontal_focus_section=0.5'
 2023-06-18 00:53:06 +0100:   Found option 'vertical_focus_section=0.5'
-2023-06-18 00:53:06 +0100:   Found option 'vertical_focus_bias=0'
+2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'C:\Users\<user>\AppData\Local\Quad-Views-Foveated\settings.cfg'...
 2023-06-18 00:53:06 +0100:   Found option 'turbo_mode=0'
-2023-06-18 00:53:06 +0100:   Found option 'sharpen_focus_view=0.7'
 ```
 
 The blob above can be used to troubleshoot loading and parsing of your configuration file.
 
 ```
-2023-06-18 00:53:06 +0100: Using OpenXR system: Meta Quest Pro
 2023-06-18 00:53:06 +0100: Eye tracking is supported
 ```
 
-The lines above confirm that eye tracking can be used on your headset (Developer mode is correctly enabled). If you do not see that, please read the [Prerequisites section](#prerequisites) again.
+The lines above confirm that eye tracking can be used on your headset. If you do not see that, click the link below corresponding to your headset for instructions.
+
+- [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [Pimax Crystal](../wiki/Pimax-Crystal)
+- [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
+- [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
+- [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 
 ```
 2023-06-18 00:53:06 +0100: Recommended peripheral resolution: 1113x1145 (0.400x density)
@@ -61,9 +71,15 @@ The lines above can be used to inspect the effective resolutions used for each r
 
 ### Foveated rendering is not following your eye gaze accurately
 
-Make sure you followed the [Prerequisites section](#prerequisites) and properly calibrated your eye tracker.
+Make sure your eye tracker is calibrated. Try the calibration procedure again. Click the link below corresponding to your headset for instructions.
 
-### Developer mode is not working properly
+- [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [Pimax Crystal](../wiki/Pimax-Crystal)
+- [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
+- [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
+- [Vive Pro Eye](../wiki/Vive-Pro-Eye)
+
+### (Meta Quest Pro) Developer mode is not working properly
 
 ```
 2023-06-21 22:57:35 +0700: xrBeginSession: XrResult failure [XR_ERROR_RUNTIME_FAILURE]
