@@ -45,7 +45,7 @@ vertical_focus_offset=0.1
 
 - Decimal values may have as many digits of precision as you wish. 
 - When the same setting is specified in several sections of the configuration file, the last value (nearest to the bottom of the file) is used.
-- Use the log file (see [Troubleshooting](../wiki/Troubleshooting) to see the settings being parsed from the configuration files.
+- Use the log file (see [Troubleshooting](../wiki/Troubleshooting)) to see the settings being parsed from the configuration files.
 
 - `peripheral_multiplier` and `focus_multiplier` are positive decimal values controlling the resolution of the peripheral and foveated regions. A value of 1.0 means full resolution. A value above 1.0 may be used for supersampling. Defaults are 0.5 for the peripheral region and 1.0 for the foveated region.
   - Note: the ratio of the resolution is not expressed in number of pixels, but rather as a ratio of the dimensions. For example, a multiplier of 2.0 with a resolution of 1000x500 will result in a resolution of 2000x1000 (each dimension multiplied by 2).
