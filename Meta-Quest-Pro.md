@@ -4,19 +4,19 @@
 
 ## On the PC
 
-- You must use the Oculus OpenXR support. SteamVR OpenXR (and therefore Virtual Desktop) is not supported, due to its lack of eye tracking support. To make sure you are using the Oculus OpenXR runtime, open the Oculus application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
+- You must use the Oculus OpenXR support. SteamVR OpenXR (and therefore Virtual Desktop) is not supported, due to its lack of eye tracking support. To make sure you are using the Oculus OpenXR runtime, open the _Oculus_ application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/f2b704c8-7915-413b-9398-1fa8f88faa8d)
 
 - Meta chose to not expose the eye tracking features of the Quest Pro to end users at this time. As a result:
   - **You must create a [developer account](https://developer.oculus.com/sign-up/)**.
-  - Open the Oculus application on your PC, then under 'Settings' -> 'Beta' make sure both 'Developer Runtime Features' and 'Eye tracking over Oculus Link' are toggled on.
+  - Open the _Oculus_ application on your PC, then under 'Settings' -> 'Beta' make sure both 'Developer Runtime Features' and 'Eye tracking over Oculus Link' are toggled on.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/173a70f9-e511-43a6-86d9-7ba0a101771a)
 
 ## On the phone
 
-- Open the Meta Quest app on your phone, then under 'Headset Settings' -> 'Developer Mode' make sure to 'Developer Mode' is toggled on.
+- Open the _Meta Quest_ app on your phone, then under 'Headset Settings' -> 'Developer Mode' make sure to 'Developer Mode' is toggled on.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/f694691f-456c-418f-a722-377d8f6fb4a2)
 
