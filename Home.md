@@ -124,6 +124,7 @@ Take a look at [additional notes](#application-compatibility) **specific to your
 
 You can temporarily disable (without uninstalling) the software. Open _SteamVR_, then in the 'SteamVR Settings', go to the 'OpenXR' tab, then click 'Manage OpenXR API Layers'. Find the 'Emulate quad views foveation support' entry and toggle it off. You may re-enable it at any point by toggling it back on from the same menu.
 
+![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/902a77ac-ce21-40c7-8481-39beb6f64297)
 ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/23a09a9b-47f5-4cc6-ae3d-29c9de5fb118)
 
 ## Removal
