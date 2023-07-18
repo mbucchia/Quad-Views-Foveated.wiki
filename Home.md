@@ -129,7 +129,7 @@ You can temporarily disable (without uninstalling) the software. Open _SteamVR_,
 
 ## Removal
 
-You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Meta-Foveated' from there.
+You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Quad-Views-Foveated' from there.
 
 ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/70e971ca-5d28-4876-aa92-2abf390270d6)
 
