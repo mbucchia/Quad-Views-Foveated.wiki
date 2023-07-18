@@ -36,14 +36,14 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Meta Quest Pro](wiki/Meta-Quest-Pro) | Yes | Oculus OpenXR (not SteamVR/Virtual Desktop) | |
 | [Pimax Crystal](wiki/Pimax-Crystal) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
 | [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
-| Varjo Aero | Coming soon | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) |
-| Varjo VR-3/XR-3 | Coming soon | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) |
+| Varjo Aero | Coming soon | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
+| Varjo VR-3/XR-3 | Coming soon | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
 | [Vive Pro Eye](wiki/Vive-Pro-Eye) | Coming soon | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
 | Pico Neo Pro 3/4 | No | | |
 | HP G2 Omnicept Edition | No | | |
-| Somnium VR-1 | Coming | | Somnium will also provide their own implementation (like Varjo) |
+| Somnium VR-1 | Coming | | Somnium will also provide their own implementation [1] |
 
-**Why using Quad-Views-Foveated (this project) instead of Varjo/Somnium's own implementation?**
+**[1] Why using Quad-Views-Foveated (this project) instead of Varjo/Somnium's own implementation?**
 
 Both _Quad-Views-Foveated_ and the platform software for Varjo and Somnium provide similar functionality, however _Quad-Views-Foveated_ has advantages over the other implementations:
 - It allows the peripheral/focus resolutions to be fully customized; 
@@ -93,6 +93,8 @@ Follow the additional steps **specific to your headset.**
 - Varjo Aero/Varjo VR-3/XR-3
 - [Vive Pro Eye](wiki/Vive-Pro-Eye)
 
+Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
+
 ## Removal
 
 You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Meta-Foveated' from there.
@@ -101,130 +103,22 @@ You can use 'Add or remove programs' (available from the Start Menu) and uninsta
 
 # Configuration
 
-## Before you start
-
 **The default configuration should be sufficient for most users.** You probably do not need to modify the configuration file.
 
-**Read carefully the instructions below.**
-
-It is important to understand that the resolution settings in the configuration file are multipliers for the resolution configured in the Oculus software or Oculus Tray Tool. Changing the settings in the Oculus software or Oculus Tray Tool will alter the final resolutions used by the application.
-
-**Get familiar with [how quad views rendering works](wiki/What-is-Quad-Views-rendering%3F).**
-
-## Locations
-
-In order of look-up:
-
-1) `%LocalAppData%\XR_APILAYER_MBUCCHIA_meta_foveated\settings.cfg` (you may have to create this folder and the file yourself, or copy from the fallback path below)
-
-2) `%ProgramFiles%\OpenXR-Meta-Foveated\settings.cfg`
-
-First file that is found is used!
-
-## Syntax
-
-```
-peripheral_multiplier=0.4
-focus_multiplier=1.1
-horizontal_focus_section=0.5
-vertical_focus_section=0.5
-vertical_focus_bias=0.25
-turbo_mode=1
-smoothen_focus_view_edges=0.2
-sharpen_focus_view=0.7
-```
-
-- Decimal values may have as many digits of precision as you wish. 
-- `peripheral_multiplier` and `focus_multiplier` are positive decimal values controlling the resolution of the peripheral and foveated regions. A value of 1.0 means full resolution. A value above 1.0 may be used for supersampling. Defaults are 0.4 for the peripheral region and 1.1 for the foveated region.
-  - Note: the ratio of the resolution is not expressed in number of pixels, but rather as a ratio of the dimensions. For example, a multiplier of 2.0 with a resolution of 1000x500 will result in a resolution of 2000x1000 (each dimension multiplied by 2).
-- `horizontal_focus_section` and `vertical_focus_section` are decimal values between 0.1 and 0.9 expressing the size of the foveated region, in fraction of the full FOV of the headset. A value of 0.1 means that the size of the foveated region will be 10% of the headset's FOV (very small). Default is 0.5 for both. 
-- `vertical_focus_bias` is a decimal value between -0.5 and 0.5 controlling the vertical offset added to the eye tracker data. This can be used if you prefer the foveated region to be slightly higher or slightly lower than your gaze. Positive values move the foveated region up from your eye gaze. Default is 0.25.
-- `turbo_mode` is a value 0 or 1, where 1 enables [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/). Default is 1.
-- `smoothen_focus_view_edges` is a decimal value between 0 and 0.5 controlling the "thickness" of the transition from the foveated region to the peripheral region. A value of 0 means no transition. Default is 0.2.
-- `sharpen_focus_view` is a decimal value between 0.0 and 1.0 controlling the sharpening of the foveated region, where 0 is no sharpening and 1.0 is maximum sharpening. Default is 0.7.
+Please refer to [this page](../wiki/Advanced-Configuration) for advanced configuration.
 
 # Troubleshooting
 
-**Location of the log file:** `%LocalAppData%\XR_APILAYER_MBUCCHIA_meta_foveated\XR_APILAYER_MBUCCHIA_meta_foveated.log`
-
-## No log file or stale log file
-
-- Make sure to install/update the [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
-
-- Make sure to meet **[all the prerequisites](#prerequisites) listed earlier in this document**.
-
-- Download [OpenXR Explorer](https://github.com/maluoi/openxr-explorer/releases) to confirm that the API layer is loading correctly:
-
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/5b356f41-a2e0-4796-b22e-7470b8655f53)
-
-## Content of the log file
-
-Here are a few tips for reading the log file.
-
-```
-2023-06-18 00:53:06 +0100: Application: DCS World
-```
-
-The line above can be used to confirm that your application was started in the correct mode (OpenXR). If you do not see that, make sure you are running the latest version of the application and that you configured it to use OpenXR.
-
-```
-2023-06-18 00:53:06 +0100: Using OpenXR runtime: Oculus 1.87.0
-```
-
-The line above confirms that Oculus is set as your OpenXR runtime. If you do not see that, please read the [Prerequisites section](#prerequisites) again.
-
-```
-2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'C:\Users\<user>\AppData\Local\XR_APILAYER_MBUCCHIA_meta_foveated\settings.cfg'...
-2023-06-18 00:53:06 +0100: Not found
-2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'D:\VR\settings.cfg'...
-2023-06-18 00:53:06 +0100:   Found option 'peripheral_multiplier=0.4'
-2023-06-18 00:53:06 +0100:   Found option 'focus_multiplier=0.95'
-2023-06-18 00:53:06 +0100:   Found option 'horizontal_focus_section=0.5'
-2023-06-18 00:53:06 +0100:   Found option 'vertical_focus_section=0.5'
-2023-06-18 00:53:06 +0100:   Found option 'vertical_focus_bias=0'
-2023-06-18 00:53:06 +0100:   Found option 'turbo_mode=0'
-2023-06-18 00:53:06 +0100:   Found option 'sharpen_focus_view=0.7'
-```
-
-The blob above can be used to troubleshoot loading and parsing of your configuration file.
-
-```
-2023-06-18 00:53:06 +0100: Using OpenXR system: Meta Quest Pro
-2023-06-18 00:53:06 +0100: Eye tracking is supported
-```
-
-The lines above confirm that eye tracking can be used on your headset (Developer mode is correctly enabled). If you do not see that, please read the [Prerequisites section](#prerequisites) again.
-
-```
-2023-06-18 00:53:06 +0100: Recommended peripheral resolution: 1113x1145 (0.400x density)
-2023-06-18 00:53:06 +0100: Recommended focus resolution: 1322x1360 (0.950x density)
-```
-
-The lines above can be used to inspect the effective resolutions used for each region.
-
-## Things that can go wrong
-
-### Foveated rendering is not following your eye gaze accurately
-
-Make sure you followed the [Prerequisites section](#prerequisites) and properly calibrated your eye tracker.
-
-### Developer mode is not working properly
-
-```
-2023-06-21 22:57:35 +0700: xrBeginSession: XrResult failure [XR_ERROR_RUNTIME_FAILURE]
-    Origin: OpenXrApi::xrCreateEyeTrackerFB(session, &createInfo, &m_eyeTrackerFB)
-    Source: D:\a\Meta-Foveated\Meta-Foveated\openxr-api-layer\layer.cpp:623
-```
-
-If you are seeing the above in your log file, you are victim of the Oculus Developer mode bug. Make sure you followed the [Prerequisites section](#prerequisites) and enabled Developer mode in both the PC application **and the phone application.**
-
-If the issue persist, please file a bug report to Meta. **It is their bug and it has plagued many users of their headsets for several months now.**.
+Please refer to [this page](../wiki/Troubleshooting) for troubleshooting issues.
 
 # Special thanks
 
 Thanks to my beta testers for helping throughout development and release (in alphabetical order):
 
 - BARRACUDAS
+- edmuss
+- MastahFR
+- mfrisby
 - Omniwhatever
 - xMcCARYx
 
