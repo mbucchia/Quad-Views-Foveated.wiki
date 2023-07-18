@@ -36,8 +36,8 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Meta Quest Pro](wiki/Meta-Quest-Pro) | Yes | Oculus OpenXR (not SteamVR/Virtual Desktop) | |
 | [Pimax Crystal](wiki/Pimax-Crystal) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
 | [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
-| [Varjo Aero](wiki/Varjo-Aero-VR-%E2%80%903-XR%E2%80%903) | Coming soon | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
-| [Varjo VR-3/XR-3](wiki/Varjo-Aero-VR-%E2%80%903-XR%E2%80%903)) | Coming soon | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
+| [Varjo Aero](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Coming soon | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
+| [Varjo VR-3/XR-3](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Coming soon | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
 | [Vive Pro Eye](wiki/Vive-Pro-Eye) | Coming soon | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
 | Pico Neo Pro 3/4 | No | | |
 | HP G2 Omnicept Edition | No | | |
@@ -90,7 +90,7 @@ Follow the additional steps **specific to your headset.**
 - [Meta Quest Pro](wiki/Meta-Quest-Pro)
 - [Pimax Crystal](wiki/Pimax-Crystal)
 - [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1)
-- [Varjo Aero/Varjo VR-3/XR-3](wiki/Varjo-Aero-VR-%E2%80%903-XR%E2%80%903)
+- [Varjo Aero/Varjo VR-3/XR-3](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](wiki/Vive-Pro-Eye)
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
