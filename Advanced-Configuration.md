@@ -27,17 +27,26 @@ There are 2 configuration files that are loaded, in the following order:
 ## Syntax
 
 ```
+# These settings are for all headsets and applications
+smoothen_focus_view_edges=0.2
+sharpen_focus_view=0.7
+
+[Oculus]
+# These settings are specific to Oculus devices.
 peripheral_multiplier=0.4
 focus_multiplier=1.1
 horizontal_focus_section=0.5
 vertical_focus_section=0.5
-vertical_focus_bias=0.25
-turbo_mode=1
-smoothen_focus_view_edges=0.2
-sharpen_focus_view=0.7
+
+[app:DCS World]
+# The settings are specific to the app "DCS World".
+vertical_focus_offset=0.1
 ```
 
 - Decimal values may have as many digits of precision as you wish. 
+- When the same setting is specified in several sections of the configuration file, the last value (nearest to the bottom of the file) is used.
+- Use the log file (see [Troubleshooting](../wiki/Troubleshooting) to see the settings being parsed from the configuration files.
+
 - `peripheral_multiplier` and `focus_multiplier` are positive decimal values controlling the resolution of the peripheral and foveated regions. A value of 1.0 means full resolution. A value above 1.0 may be used for supersampling. Defaults are 0.5 for the peripheral region and 1.0 for the foveated region.
   - Note: the ratio of the resolution is not expressed in number of pixels, but rather as a ratio of the dimensions. For example, a multiplier of 2.0 with a resolution of 1000x500 will result in a resolution of 2000x1000 (each dimension multiplied by 2).
 - `horizontal_focus_section` and `vertical_focus_section` are decimal values between 0.1 and 0.9 expressing the size of the foveated region, in fraction of the full FOV of the headset. A value of 0.1 means that the size of the foveated region will be 10% of the headset's FOV (very small). Default is 0.5 for both. 
