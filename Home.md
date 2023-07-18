@@ -33,12 +33,12 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 | Headset | Supported? | Requirements | Notes |
 | --- | --- | --- | --- |
-| [Meta Quest Pro](wiki/Meta-Quest-Pro) | Yes | Oculus OpenXR (not SteamVR/Virtual Desktop) | |
-| [Pimax Crystal](wiki/Pimax-Crystal) | Yes | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
-| [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1) | Yes | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
-| [Varjo Aero](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
-| [Varjo VR-3/XR-3](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
-| [Vive Pro Eye](wiki/Vive-Pro-Eye) | Yes | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Yes | Oculus OpenXR (not SteamVR/Virtual Desktop) | |
+| [Pimax Crystal](../wiki/Pimax-Crystal) | Yes | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
+| [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | Yes | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
+| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
+| [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
+| [Vive Pro Eye](../wiki/Vive-Pro-Eye) | Yes | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
 | Pico Neo Pro 3/4 | No | | |
 | HP G2 Omnicept Edition | No | | |
 | Somnium VR-1 | Coming | | Somnium will also provide their own implementation [1] |
@@ -50,7 +50,7 @@ Both _Quad-Views-Foveated_ and the platform software for Varjo and Somnium provi
 - It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki);
 - It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
 - It provides customizable transition (alpha-blending) from the focus region to the peripheral region;
-- It is compatible with [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit).
+- It is compatible with [_OpenXR Toolkit_](https://mbucchia.github.io/OpenXR-Toolkit).
 
 ## GPU compatibility
 
@@ -112,11 +112,11 @@ Run the installer and follow the instructions to complete the installation.
 
 Follow the additional steps **specific to your headset.**
 
-- [Meta Quest Pro](wiki/Meta-Quest-Pro)
-- [Pimax Crystal](wiki/Pimax-Crystal)
-- [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1)
-- [Varjo Aero/Varjo VR-3/XR-3](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
-- [Vive Pro Eye](wiki/Vive-Pro-Eye)
+- [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [Pimax Crystal](../wiki/Pimax-Crystal)
+- [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
+- [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
+- [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
 
