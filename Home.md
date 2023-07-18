@@ -90,6 +90,12 @@ This program is compatible with _OpenXR Toolkit_, however with the current versi
 
   - In the 'OpenXR Toolkit Compation app' (launched from the desktop or the 'Start Menu'), untick the 'Enable safe mode' option.
 
+- Be mindful of the settings you enable in _OpenXR Toolkit_! Several settings are incompatible and should not be used:
+
+  - 'Foveated Rendering' - You are already doing this through _Quad-Views-Foveated_, and better!.
+  - 'Field of view' override and 'Zoom'.
+  - 'Turbo mode' may only be used if it is not already enabled through _Quad-Views-Foveated_'s configuration.
+
 # Setup
 
 ## Download & installation
