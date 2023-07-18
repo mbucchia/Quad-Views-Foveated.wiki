@@ -1,6 +1,6 @@
 # Instructions for Meta Quest Pro
 
-**You must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
+**In addition to [downloading and installing](../#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
 
 ## On the PC
 
