@@ -34,11 +34,11 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Headset | Supported? | Requirements | Notes |
 | --- | --- | --- | --- |
 | [Meta Quest Pro](wiki/Meta-Quest-Pro) | Yes | Oculus OpenXR (not SteamVR/Virtual Desktop) | |
-| [Pimax Crystal](wiki/Pimax-Crystal) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
-| [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
-| [Varjo Aero](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Coming soon | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
-| [Varjo VR-3/XR-3](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Coming soon | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
-| [Vive Pro Eye](wiki/Vive-Pro-Eye) | Coming soon | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
+| [Pimax Crystal](wiki/Pimax-Crystal) | Yes | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
+| [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1) | Yes | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
+| [Varjo Aero](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
+| [Varjo VR-3/XR-3](wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
+| [Vive Pro Eye](wiki/Vive-Pro-Eye) | Yes | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
 | Pico Neo Pro 3/4 | No | | |
 | HP G2 Omnicept Edition | No | | |
 | Somnium VR-1 | Coming | | Somnium will also provide their own implementation [1] |
@@ -62,6 +62,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 | --- | --- | --- |
 | DCS World | Yes | Must use OpenXR; See [application notes](#dcs-world) below for quirks |
 | Pavlov VR | Yes | |
+| OpenXR Toolkit | Yes | See [application notes](#openxr-toolkit) below for quirks |
 
 ### DCS World
 
@@ -71,15 +72,33 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 
 - A bug in DCS World causes bothersome visual glitches when using NVG. You may use [Tacca's NVG mod](https://www.digitalcombatsimulator.com/en/files/3321955/) for a more usable experience.
 
+### OpenXR Toolkit
+
+This program is compatible with _OpenXR Toolkit_, however with the current version of _OpenXR Toolkit_ (1.3.2), certain precautions must be taken:
+
+- _Quad-View-Foveated_ must be installed after _OpenXR Toolkit_. This is because the installer program for _OpenXR Toolkit_ has not been updated to recognize _Quad-View-Foveated_. The installer for _Quad-View-Foveated_ will ensure that _Quad-View-Foveated_ and _OpenXR Tookkit_ are loaded in the correct order. **If unsure, uninstall then reinstall _Quad-View-Foveated_ in order to establish the correct loading order.**
+
+- If you previously used _OpenXR Toolkit_, certain settings that you may have enabled can be incompatible with _Quad-View-Foveated_. You must clear the _OpenXR Toolkit_ settings for your application prior to using it with _Quad-View-Foveated_. 
+
+  - In the 'OpenXR Toolkit Compation app' (launched from the desktop or the 'Start Menu'), tick the 'Enable safe mode' option.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/984641fe-f5c8-409a-a4dd-2bbcd12055d7)
+
+  - Run your application with _OpenXR Toolkit_ in safe mode. Once the application enters VR, open the _OpenXR Toolkit_ menu, then navigate to the 'Menu' tab, then to 'Restore defaults'. Use the left or right action to trigger the restore, and the left or right action once more to 'Confirm' at the prompt.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/d7361a2d-8060-4e10-b925-19402ef39889)
+
+  - In the 'OpenXR Toolkit Compation app' (launched from the desktop or the 'Start Menu'), untick the 'Enable safe mode' option.
+
 # Setup
 
 ## Download & installation
 
 **PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU**
 
-**Quick download link:** [Meta-Foveated-1.0.0.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.0/Meta-Foveated-1.0.0.msi)
+**Quick download link:** [Quad-Views-Foveated-1.0.1.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.1/Quad-Views-Foveated-1.0.1.msi)
 
-Download the latest version from the [Releases page](https://github.com/mbucchia/Quad-Views-Foveated/releases). Find the installer program under **Assets**, file `Meta-Foveated-<version>.msi`.
+Download the latest version from the [Releases page](https://github.com/mbucchia/Quad-Views-Foveated/releases). Find the installer program under **Assets**, file `Quad-Views-Foveated-<version>.msi`.
 
 You might need to install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
@@ -94,6 +113,12 @@ Follow the additional steps **specific to your headset.**
 - [Vive Pro Eye](wiki/Vive-Pro-Eye)
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
+
+## Temporarily disabling
+
+You can temporarily disable (without uninstalling) the software. Open _SteamVR_, then in the 'SteamVR Settings', go to the 'OpenXR' tab, then click 'Manage OpenXR API Layers'. Find the 'Emulate quad views foveation support' entry and toggle it off. You may re-enable it at any point by toggling it back on from the same menu.
+
+![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/23a09a9b-47f5-4cc6-ae3d-29c9de5fb118)
 
 ## Removal
 
