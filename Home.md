@@ -27,45 +27,41 @@ DISCLAIMER: This software is distributed as-is, without any warranties or condit
 
 # Compatibility
 
-Before installing, check the compatibility tables below for both headset and application support:
+Before installing, check the compatibility tables below for both hardware and application support.
+
+## Headset compatibility
 
 | Headset | Supported? | Requirements | Notes |
 | --- | --- | --- | --- |
 | [Meta Quest Pro](wiki/Meta-Quest-Pro) | Yes | Oculus OpenXR (not SteamVR/Virtual Desktop) | |
-| Pimax Crystal | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
-| Pimax 5K/8K (w/ Droolon Pi1) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
+| [Pimax Crystal](wiki/Pimax-Crystal) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
+| [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1) | Coming soon | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
 | Varjo Aero | Coming soon | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) |
 | Varjo VR-3/XR-3 | Coming soon | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) |
-| Vive Pro Eye | Coming soon | [Vive Console](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
+| [Vive Pro Eye](wiki/Vive-Pro-Eye) | Coming soon | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
 | Pico Neo Pro 3/4 | No | | |
 | HP G2 Omnicept Edition | No | | |
 | Somnium VR-1 | Coming | | Somnium will also provide their own implementation (like Varjo) |
 
-| Application | Supported? | Notes |
-| --- | --- | --- |
-| DCS World | Yes | Must use OpenXR; See [Application notes](#dcs-world) for quirks |
-| Pavlov VR | Yes | |
+**Why using Quad-Views-Foveated (this project) instead of Varjo/Somnium's own implementation?**
 
-**Why using Quad-Views-Foveated (this project) instead of Varjo's own implementation in Varjo Base?**
-
-Both Quad-Views-Foveated and Varjo Base provide similar functionality, however Quad-Views-Foveated has advantages over Varjo's implementation:
+Both _Quad-Views-Foveated_ and the platform software for Varjo and Somnium provide similar functionality, however _Quad-Views-Foveated_ has advantages over the other implementations:
 - It allows the peripheral/focus resolutions to be fully customized; 
-- It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [Varjo-Foveated](https://github.com/mbucchia/Varjo-Foveated/wiki);
+- It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki);
 - It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
 - It provides customizable transition (alpha-blending) from the focus region to the peripheral region;
-- (Future) It is compatible with [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit).
+- It is compatible with [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit).
 
-# Setup
+## GPU compatibility
 
-## Prerequisites
+This software works with any GPU. Unlike the more traditional foveated rendering techniques based on Variable Rate Shading (VRS) and requiring Nvidia cards, the quad views method works with any GPU.
 
-- This software may work with any GPU. Unlike the more traditional foveated rendering techniques based on Variable Rate Shading (VRS) and requiring Nvidia cards, the quad views method works with any GPU.
+## Application compatibility
 
-- Foveated Rendering with Quad Views is **incompatible** with OpenXR Toolkit. You must disable OpenXR Toolkit first. You can use the 'OpenXR Toolkit Companion app' (available from your Desktop or the Start Menu) to either disable it specifically for 'DCS World - dcs.exe' or disable it for the whole system.
-
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/3c484bff-7ef5-43e6-bff6-e56369081f51)
-
-## Application notes
+| Application | Supported? | Notes |
+| --- | --- | --- |
+| DCS World | Yes | Must use OpenXR; See [application notes](#dcs-world) below for quirks |
+| Pavlov VR | Yes | |
 
 ### DCS World
 
@@ -74,6 +70,8 @@ Both Quad-Views-Foveated and Varjo Base provide similar functionality, however Q
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
 - A bug in DCS World causes bothersome visual glitches when using NVG. You may use [Tacca's NVG mod](https://www.digitalcombatsimulator.com/en/files/3321955/) for a more usable experience.
+
+# Setup
 
 ## Download & installation
 
@@ -86,6 +84,14 @@ Download the latest version from the [Releases page](https://github.com/mbucchia
 You might need to install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
 
 Run the installer and follow the instructions to complete the installation.
+
+Follow the additional steps **specific to your headset.**
+
+- [Meta Quest Pro](wiki/Meta-Quest-Pro)
+- [Pimax Crystal](wiki/Pimax-Crystal)
+- [Pimax 5K/8K (w/ Droolon Pi1)](wiki/Pimax-5K-8K-with-Droolon-Pi1)
+- Varjo Aero/Varjo VR-3/XR-3
+- [Vive Pro Eye](wiki/Vive-Pro-Eye)
 
 ## Removal
 
