@@ -7,9 +7,10 @@
 **Read carefully the instructions below.**
 
   It is important to understand that the resolution settings in the configuration file are multipliers for the resolution configured through your platform, for example:
-  - Oculus software or Oculus Tray Tool
-  - Pimax Client
-  - Varjo Base
+  - Meta Quest Pro: Oculus software or Oculus Tray Tool
+  - Pimax Crystal/5K/8K: Pimax Client
+  - Varjo Aero/VR-3/XR-3: Varjo Base
+  - Vive Pro Eye: SteamVR
 
   Changing the settings in these tools will alter the final resolutions used by the application.
 
