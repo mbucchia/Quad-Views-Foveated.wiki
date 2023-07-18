@@ -14,7 +14,7 @@
 
   Changing the settings in these tools will alter the final resolutions used by the application.
 
-**Get familiar with [how quad views rendering works](wiki/What-is-Quad-Views-rendering%3F).**
+**Get familiar with [how quad views rendering works](../wiki/What-is-Quad-Views-rendering%3F).**
 
 ## Locations
 
