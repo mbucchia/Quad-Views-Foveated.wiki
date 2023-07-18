@@ -15,3 +15,13 @@
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/0d2c773d-8d74-4a8d-a730-aec49b2fdf4b)
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/ea45b22b-f052-4c1c-a816-d75f5c99ae7d)
 
+- Ensure that your eye tracker is calibrated.
+
+  - First head to the 'SteamVR Settings', under 'Startup / Shutdown', click 'Choose Startup Overlay Apps', then make sure that 'Vive Pro Eye Calibration Dashboard' is set to 'On'.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/e0335425-6876-4a63-a136-2c1a6f4b5d75)
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/56cb6921-5896-476c-bbfc-b469decf2b83)
+
+  - Open the SteamVR dashboard, click the 'Vive Pro Eye' menu, toggle 'Use Eye Tracking' on, then follow the instructions to perform the calibration.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/f0bda26c-aa12-4900-959a-9f378905149b)
