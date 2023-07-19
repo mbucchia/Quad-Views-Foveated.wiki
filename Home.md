@@ -39,9 +39,9 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
 | [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
 | [Vive Pro Eye](../wiki/Vive-Pro-Eye) | Yes | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
-| Pico Neo Pro 3/4 | No | | |
-| HP G2 Omnicept Edition | No | | |
+| HP G2 Omnicept Edition | Coming | | |
 | Somnium VR-1 | Coming | | Somnium will also provide their own implementation [1] |
+| Pico Neo Pro 3/4 | No | | |
 
 **[1] Why using Quad-Views-Foveated (this project) instead of Varjo/Somnium's own implementation?**
 
