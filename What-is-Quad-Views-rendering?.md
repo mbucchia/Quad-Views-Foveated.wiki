@@ -53,7 +53,7 @@ There are some limitations to this technique:
 
 # Differences
 
-Quad views rendering is not the only technology that can be used to implement foveated rendering. Other techniques can be be used, with different pros and cons. Here area few of them:
+Quad views rendering is not the only technology that can be used to implement foveated rendering. Other techniques can be used, with different pros and cons. Here area few of them:
 
 - [Multi-Res Shading (MRS)](https://developer.nvidia.com/vrworks/graphics/multiresshading): the application divides the screen into sparse rectangular regions (typically 9 regions to form a 3x3 grid) and sets up a viewport for each region with a different resolution. Due to the complexity of this setup, this technique can only produce fixed foveated rendering (no use of the eye tracker).
   - Pros: supported on earlier GPUs (GTX series).
