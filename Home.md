@@ -63,6 +63,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 | DCS World | Yes | Must use OpenXR; See [application notes](#dcs-world) below for quirks |
 | Pavlov VR | Yes | |
 | OpenXR Toolkit | Yes | See [application notes](#openxr-toolkit) below for quirks |
+| OpenXR OBSMirror | Currently broken | |
 
 ### DCS World
 
