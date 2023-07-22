@@ -101,7 +101,7 @@ Fortunately, OpenXR can provide the tools to address these challenges:
 - OpenXR can easily composite multiple views into a single frame.
 - OpenXR even defines some (optional) interfaces to do **all of the quad views foveated rendering heavy lifting**.
 
-Varjo has pioneered the quad views rendering front and supports out-of-the-box two OpenXR extensions, [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to aim at making quad views rendering seamless.
+Varjo has pioneered the quad views rendering front and supports out-of-the-box two OpenXR extensions, [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to aim at making quad views foveated rendering seamless.
 
 With these OpenXR extensions, the application flow now becomes much simpler:
 1. Retrieve the current views (both for the full FOV and the foveated region);
