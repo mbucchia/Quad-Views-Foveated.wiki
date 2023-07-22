@@ -24,15 +24,15 @@ Reducing the resolution typically raises the performance, but lowers the image q
 
 With quad views rendering, the application may render the part of the viewable scene that is being directly looked at by the user at higher resolution (increasing quality in that area of the screen) while rendering the rest of the scene (that is in the peripheral view of the eye) at lower resolution (increasing performance by reducing the workload of the GPU).
 
-This totals 4 views instead of the typical 2 views, hence the name "quad views".
+This totals 4 views instead of the typical 2 views, hence the name "quad views" rendering.
 
 ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/ac62a170-07aa-4a15-8d7d-a512de754574)
 
-Note that quad views **does not always imply eye-tracked foveated rendering.** If the inner views are not programmed to follow the eye gaze, only fixed foveated rendering will be achieved. Quad views needs to be used in conjunction with the eye tracker and additional logic that computes specific projections for the inner views in order to achieve eye-tracked foveated rendering.
+Note that quad views rendering **does not always imply eye-tracked foveated rendering.** If the inner views are not programmed to follow the eye gaze, only fixed foveated rendering will be achieved. Quad views rendering needs to be used in conjunction with the eye tracker and additional logic that computes specific projections for the inner views in order to achieve eye-tracked foveated rendering.
 
 This technique has multiple advantages:
 - It does not need specific GPU support, it can work on any GPU.
-- The same application code used to render stereo views can be reused to implement quad views with very little changes.
+- The same application code used to render stereo views can be reused to implement quad views rendering with very little changes.
 - It can typically reduce both the shading and rasterization cost by ~65% of the total pixels count.
 
 **It may be challenging at first to really see the benefits of this approach.** But comparing the number of pixels drawn with this technique, while the assessment of the image quality remains the same (or is even reported to be superior), yields very convincing evidence:
@@ -71,7 +71,7 @@ Quad views rendering is not the only technology that can be used to implement fo
   - Cons: gains are limited, we can only reduce the shading rate by one half in the peripheral region.
   - This technique is effective at reducing GPU workload.
 
-- Level Of Detail (LOD) using eye gaze: this technique is a variation of the typical "geometry culling", where an engine would compute which geometry/objects are visible prior to rendering the scene and given the current view frustrum. Just like with quad views, the application would compute a second view frustrum corresponding to the eye gaze, and use it not for the purpose of culling, but for the purpose of reducing the level of detail for the geometry outside of this view frustrum.
+- Level Of Detail (LOD) using eye gaze: this technique is a variation of the typical "geometry culling", where an engine would compute which geometry/objects are visible prior to rendering the scene and given the current view frustrum. Just like with quad views rendering, the application would compute a second view frustrum corresponding to the eye gaze, and use it not for the purpose of culling, but for the purpose of reducing the level of detail for the geometry outside of this view frustrum.
   - Pros: supported on any GPU.
   - Cons: might require per-asset tuning of the LOD curve to avoid visible artifacts.
   - This technique is effective at reducing CPU workload and GPU workload.
@@ -99,7 +99,7 @@ Fortunately, OpenXR can provide the tools to address these challenges:
 
 - OpenXR defines a universal interface for retrieving eye tracking data.
 - OpenXR can easily composite multiple views into a single frame.
-- OpenXR even defines some (optional) interfaces to do **all of the quad views heavy lifting**.
+- OpenXR even defines some (optional) interfaces to do **all of the quad views foveated rendering heavy lifting**.
 
 Varjo has pioneered the quad views rendering front and supports out-of-the-box two OpenXR extensions, [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to aim at making quad views rendering seamless.
 
@@ -127,13 +127,13 @@ This is the plugin and options that [Pavlov VR](https://www.vankrupt.com/) uses 
 
 **While it may be counter-intuitive, this support is not specific to Varjo headsets.** Any platform may implement the `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` extensions in their OpenXR runtime or add them via 3rd party software (like [_Quad-Views-Foveated_](https://github.com/mbucchia/Quad-Views-Foveated/wiki)) and make applications developed with the Varjo OpenXR plugin work with foveated rendering.
 
-The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views.
+The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views foveated rendering.
 
 ## Unity support
 
-Unlike the Varjo plugin for Unreal Engine, the Varjo plugin for Unity does not support OpenXR and cannot leverage OpenXR support for quad views.
+Unlike the Varjo plugin for Unreal Engine, the Varjo plugin for Unity does not support OpenXR and cannot leverage OpenXR support for quad views rendering.
 
-However, the base [Unity OpenXR Plugin](https://docs.unity3d.com/Packages/com.unity.xr.openxr@latest/) can do quad views, but that feature is somehow a bit hidden.
+However, the base [Unity OpenXR Plugin](https://docs.unity3d.com/Packages/com.unity.xr.openxr@latest/) can do quad views rendering, but that feature is somehow a bit hidden.
 
 After setting up support for OpenXR in your Unity project, create a new project script which instantiates a blank OpenXR feature that requests support for `XR_VARJO_quad_views`. Here is an example of such script:
 
@@ -165,15 +165,15 @@ namespace UnityEngine.XR.OpenXR.Features.QuadViews
 
 You may now go to 'Project Settngs' -> 'XR Plug-in Management' -> 'OpenXR' then under the OpenXR plugin check the new 'Quad Views' feature that the script added.
 
-The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views.
+The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views foveated rendering.
 
 # This project
 
 ## Motivation
 
-This project aims at providing a functional implementation of what is needed by an application to use quad views rendering with OpenXR. There are only two high-volume PC applications at the time of writing [June 2023] implementing support for quad views rendering: [Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) and [Pavlov VR](https://www.vankrupt.com/). Both are extremely successful games with a wide audience. However they can only benefit of quad views rendering on Varjo headsets (and soon Pimax Crystal with [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR)).
+This project aims at providing a functional implementation of what is needed by an application to use quad views foveated rendering with OpenXR. There are only two high-volume PC applications at the time of writing [June 2023] implementing support for quad views rendering: [Digital Combat Simulator (DCS)](https://www.digitalcombatsimulator.com/) and [Pavlov VR](https://www.vankrupt.com/). Both are extremely successful games with a wide audience. However they can only benefit of quad views foveated rendering on Varjo headsets (and soon Pimax Crystal with [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR)).
 
-By bringing support for quad views rendering with OpenXR to many headsets including the Meta Quest Pro, the author hopes to demonstrate to application developers that implementing quad views rendering support produces a superior VR experience (through better performance allowing either or both a smoother experience or higher quality settings). The author also hopes to raise awareness with headset platform vendors of the importance of providing tools to assist with foveated rendering support for PC applications.
+By bringing support for quad views foveated rendering with OpenXR to many headsets including the Meta Quest Pro, the author hopes to demonstrate to application developers that implementing quad views rendering support produces a superior VR experience (through better performance allowing either or both a smoother experience or higher quality settings). The author also hopes to raise awareness with headset platform vendors of the importance of providing tools to assist with foveated rendering support for PC applications.
 
 Last but not least, the author really enjoys writing OpenXR support for features that delight VR users on PC!
 
@@ -183,7 +183,7 @@ _Quad-Views-Foveated_ is an [OpenXR API layer](https://registry.khronos.org/Open
 
 The API layer is built on the customizable [_OpenXR-Layer-Template_](https://github.com/mbucchia/OpenXR-Layer-Template) template that accelerates development of experiments and features for OpenXR.
 
-The API layer then implements all functionalities needed by these extensions on top of what the Oculus OpenXR runtime offers. It effectively adds the [`XrViewConfigurationType`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#view_configurations) for quad views (`XR_VIEW_CONFIGURATION_TYPE_PRIMARY_QUAD_VARJO`) and implements all related features for that view configuration, notably:
+The API layer then implements all functionalities needed by these extensions on top of what the Oculus OpenXR runtime offers. It effectively adds the [`XrViewConfigurationType`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#view_configurations) for quad views rendering (`XR_VIEW_CONFIGURATION_TYPE_PRIMARY_QUAD_VARJO`) and implements all related features for that view configuration, notably:
 
 - It extends [`xrEnumerateViewConfigurationViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEnumerateViewConfigurationViews) to enumerate the desired resolutions for both sets of views. These resolutions are in turned used by the application to allocate swapchains for the rendering.
 - It sets up eye tracking through the [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) and adapts the "social eye tracking" data to be used to compute the projected eye gaze.
@@ -208,7 +208,7 @@ This project currently targets headsets with eye-tracking support via OpenXR, ei
 
 The code to access the eye tracker may be rewritten to support any other eye tracker, the only API to expose to the rest of the API layer is through the `getEyeGaze()` function that returns a unit vector representing the gaze in 3D space, relative to the center of the eyes.
 
-This code, licensed under the very permissive MIT license, can be used to bring the quad views OpenXR extensions to any device that exposes the headset's eye tracking data on the PC. As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by extending the initialization of the eye tracker and the implementation of `getEyeGaze()`, and it took less than 30 minutes to do so.
+This code, licensed under the very permissive MIT license, can be used to bring the quad views/foveated OpenXR extensions to any device that exposes the headset's eye tracking data on the PC. As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by extending the initialization of the eye tracker and the implementation of `getEyeGaze()`, and it took less than 30 minutes to do so.
 
 Note that the API layer only supports Direct3D 11 applications today, but the author may add support for additional graphics API as necessary.
 
@@ -222,11 +222,11 @@ In early 2022, support for quad views rendering [was published](https://varjo.co
 
 In early 2023, Eagle Dynamics ported DCS to OpenXR, and with it the use of the `XR_VARJO_quad_views` extension. This however continued to provide only fixed foveated rendering, as the use of that extension without the `XR_VARJO_foveated_rendering` extension does not provide a dynamic projection that moves the inner views with the eye gaze.
 
-The [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki) OpenXR API layer was quickly developed in March 2023 to force the game to request and setup `XR_VARJO_foveated_rendering`, effectively adding support for eye tracking to the quad views support. With this addition, users of Varjo Aero, VR-3 and XR-3 could now enjoy eye-tracked foveated rendering (or "DFR" for Dynamic Foveated Rendering, as the community quickly adopted to refer to this mode) and superior performance and quality.
+The [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki) OpenXR API layer was quickly developed in March 2023 to force the game to request and setup `XR_VARJO_foveated_rendering`, effectively adding support for eye tracking to the quad views (non-foveated) rendering support. With this addition, users of Varjo Aero, VR-3 and XR-3 could now enjoy eye-tracked foveated rendering (or "DFR" for Dynamic Foveated Rendering, as the community quickly adopted to refer to this mode) and superior performance and quality.
 
-In parallel to _Varjo-Foveated_, the author started developing `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` into their OpenXR runtime for Pimax headsets, [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR). This implementation convinced the author that supporting quad views support in an OpenXR runtime is no more complex than leveraging stereo views support and multiple composition layers.
+In parallel to _Varjo-Foveated_, the author started developing `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` support into their OpenXR runtime for Pimax headsets, [_PimaxXR_](https://github.com/mbucchia/Pimax-OpenXR). This implementation convinced the author that supporting quad views rendering in an OpenXR runtime is no more complex than leveraging stereo views support and multiple composition layers.
 
-UPDATE 07/10/23: The support for quad views in PimaxXR is being reworked to rely on the _Quad-Views-Foveated_ code.
+UPDATE 07/10/23: The support for quad views foveated rendering in PimaxXR is being reworked to rely on the _Quad-Views-Foveated_ code.
 
 Armed with the learnings from _Varjo-Foveated_ and _PimaxXR_ and a recurring demand from Quest Pro users, the _Quad-Views-Foveated_ project was born.
 
