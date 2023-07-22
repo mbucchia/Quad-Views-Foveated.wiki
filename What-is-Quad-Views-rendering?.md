@@ -204,13 +204,11 @@ In addition to these required functionalities, the API layer also implement extr
 
 ## Extensibility
 
-This project currently targets the Quest Pro headsets, however there is very little specific code for this headset. The OpenXR extension logic, the projection computation and the views composition are all generic and may be used as-is with any OpenXR runtime.
+This project currently targets headsets with eye-tracking support via OpenXR, either through the [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction) extension (cross-vendor generalist eye gaze API, supported on Varjo, Pimax and Vive headsets) or the [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) extension (Meta's proprietary extension for social eye tracking, supported on Quest Pro). However the OpenXR quad views/foveated extensions logic, the projection computation and the views composition are all generic and may be used as-is with any OpenXR runtime.
 
-The only bit of device-specific code is to access the eye tracker via Meta's proprietary [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) extension. This code may be rewritten to support any eye tracker, the only API to expose to the rest of the API layer is the `getEyeGaze()` function, that returns a unit vector representing the gaze in 3D space, relative to the center of the eyes.
+The code to access the eye tracker may be rewritten to support any other eye tracker, the only API to expose to the rest of the API layer is through the `getEyeGaze()` function that returns a unit vector representing the gaze in 3D space, relative to the center of the eyes.
 
-UPDATE 06/25/23: The author is working on adding support for `XR_EXT_eye_gaze_interaction`, the cross-vendor OpenXR extension that will bring support for Pimax, Varjo and Vive Pro Eye headsets.
-
-This code, licensed under the very permissive MIT license, can be used to bring the quad views OpenXR extensions to any device that exposes the headset's eye tracking data on the PC. As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by replacing the initialization of the eye tracker and the implementation of `getEyeGaze()`, and it took less than 30 minutes to do so.
+This code, licensed under the very permissive MIT license, can be used to bring the quad views OpenXR extensions to any device that exposes the headset's eye tracking data on the PC. As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by extending the initialization of the eye tracker and the implementation of `getEyeGaze()`, and it took less than 30 minutes to do so.
 
 Note that the API layer only supports Direct3D 11 applications today, but the author may add support for additional graphics API as necessary.
 
