@@ -2,7 +2,7 @@
 
 In layperson's terms:
 
-This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Pimax Crystal, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR.
+This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Pimax Crystal, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR. If your headset does not embed an eye tracking device, you will be getting Fixed Foveated Rendering instead.
 
 **THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.** This software can only be used with applications that implement [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F).
 
@@ -31,17 +31,19 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 ## Headset compatibility
 
+### Headsets with Eye Tracking
+
 | Headset | Supported? | Requirements | Notes |
 | --- | --- | --- | --- |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Yes | Oculus OpenXR (not SteamVR/Virtual Desktop) | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | Yes | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
 | [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | Yes | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) (not SteamVR) | |
-| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) [1] |
-| [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Yes | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [1] |
+| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) [1]  | Yes | Varjo OpenXR (not SteamVR) | You may also use Varjo's own implementation of quad views (included in Varjo Base) |
+| [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) [1]  | Yes | Varjo OpenXR (not SteamVR) | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) |
 | [Vive Pro Eye](../wiki/Vive-Pro-Eye) | Yes | [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) | |
-| HP G2 Omnicept Edition | Coming | | |
-| Somnium VR-1 | Coming | | Somnium will also provide their own implementation [1] |
-| Pico Neo Pro 3/4 | No | | |
+| HP Reverb G2 Omnicept Edition | Coming | | |
+| Somnium VR-1 [1] | Coming | | Somnium will also provide their own implementation |
+| Pico Neo Pro 3/4 | No | | Can use in Fixed Foveated Rendering mode |
 
 **[1] Why using Quad-Views-Foveated (this project) instead of Varjo/Somnium's own implementation?**
 
@@ -51,6 +53,23 @@ Both _Quad-Views-Foveated_ and the platform software for Varjo and Somnium provi
 - It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
 - It provides customizable transition (alpha-blending) from the focus region to the peripheral region;
 - It is compatible with [_OpenXR Toolkit_](https://mbucchia.github.io/OpenXR-Toolkit).
+
+### Headsets without Eye Tracking
+
+The program will operate **in Fixed Foveated Rendering mode**.
+
+| Headset | Tested? | Notes |
+| --- | --- | --- |
+| HP Reverb G2 | Yes | |
+| Oculus Quest 2 | Yes | |
+| Oculus Rift | No | Likely working |
+| Pimax 4K/5K/8K | Yes | |
+| HTC Vive | No | Likely working |
+| HTC Vive Pro | Yes | |
+| HTC Vive Cosmos | Yes | |
+| HTC Vive Focus | No | Likely working |
+| Valve Index | No | Likely working |
+| Pico Neo 3/4 | No | Likely working |
 
 ## GPU compatibility
 
@@ -70,6 +89,8 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | OpenXR Toolkit | Yes | See [application notes](#openxr-toolkit) below for quirks |
 | OpenKneeboard | Yes | |
 | OpenXR OBSMirror | Currently broken | |
+| XRNeckSafer | Not tested | |
+| OpenXR-MotionCompensation | No tested | |
 
 ### DCS World
 
