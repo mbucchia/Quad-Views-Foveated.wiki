@@ -88,9 +88,10 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | --- | --- | --- |
 | OpenXR Toolkit | Yes | See [application notes](#openxr-toolkit) below for quirks |
 | OpenKneeboard | Yes | |
-| OpenXR OBSMirror | Currently broken | |
+| Hand Tracking Cockpit Clicking | Yes | |
+| OpenXR OBSMirror | Yes | Current experiencing poor performance, will be fixed in upcoming version |
 | XRNeckSafer | Not tested | |
-| OpenXR-MotionCompensation | No tested | |
+| OpenXR-MotionCompensation | Not tested | |
 
 ### DCS World
 
