@@ -11,3 +11,7 @@
 - Ensure that your eye tracker is calibrated. In the 'Headset' tab, under 'Foveated Rendering', make sure to select a method for using calibration.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/86b86d4c-1646-4ab5-861b-39ae899db0bc)
+
+# Important note about settings
+
+If you have been referring to Varjo's [Getting the perfect image quality](https://varjo.com/use-center/get-to-know-your-headset/getting-the-perfect-image-quality/#resolution-quality) page in order to understand the various resolution settings in Varjo Base, please beware that the values from table 1), 2), 4) and 5) "running a Varjo native application with foveated rendering" and "running a Varjo native application in quad view mode (fixed foveation)" **are not applicable.** When using _Quad-Views-Foveated_'s implementation of quad views rendering, Varjo Base will "see" your application running in Stereo mode, and therefore use the resolution settings from table 3).
