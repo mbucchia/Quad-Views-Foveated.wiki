@@ -32,7 +32,7 @@ The line above shows which OpenXR runtime is set up as active on your system. De
 - [Pimax Crystal](../wiki/Pimax-Crystal): `PimaxXR (Unofficial) <version>`
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1): `PimaxXR (Unofficial) <version>`
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903): `Varjo OpenXR Runtime <version>`
-- [Vive Pro Eye](../wiki/Vive-Pro-Eye): `SteamVR/openxr`
+- [Vive Pro Eye](../wiki/Vive-Pro-Eye): `SteamVR/OpenXR <version>`
 
 If you are not seeing the expected value for your headset, click the link above corresponding to your headset for instructions.
 
