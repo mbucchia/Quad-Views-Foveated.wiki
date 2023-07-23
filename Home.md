@@ -70,6 +70,7 @@ The program will operate **in Fixed Foveated Rendering mode**.
 | HTC Vive Focus | No | Likely working |
 | Valve Index | No | Likely working |
 | Pico Neo 3/4 | No | Likely working |
+| Bigscreen Beyond | No | |
 
 ## GPU compatibility
 
