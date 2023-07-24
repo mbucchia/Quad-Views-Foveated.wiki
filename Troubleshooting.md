@@ -26,7 +26,9 @@ The line above can be used to confirm that your application was started in the c
 2023-06-18 00:53:06 +0100: Using OpenXR runtime: [...]
 ```
 
-The line above shows which OpenXR runtime is set up as active on your system. Depending on your headset, you want to see one of the following values:
+The line above shows which OpenXR runtime is set up as active on your system.
+
+If you are trying to use eye tracking, you want to see one of the following values depending on your headset:
 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro): `Oculus <version>`
 - [Pimax Crystal](../wiki/Pimax-Crystal): `PimaxXR (Unofficial) <version>`
@@ -34,7 +36,7 @@ The line above shows which OpenXR runtime is set up as active on your system. De
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903): `Varjo OpenXR Runtime <version>`
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye): `SteamVR/OpenXR <version>`
 
-If you are not seeing the expected value for your headset, click the link above corresponding to your headset for instructions.
+If you are not seeing the expected value for your headset, click the link above corresponding to your headset for instructions on using eye tracking.
 
 ```
 2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'C:\Program Files\OpenXR-Quad-Views-Foveated\settings.cfg'...
@@ -52,7 +54,7 @@ The blob above can be used to troubleshoot loading and parsing of your configura
 2023-06-18 00:53:06 +0100: Eye tracking is supported
 ```
 
-The lines above confirm that eye tracking can be used on your headset. If you do not see that, click the link below corresponding to your headset for instructions.
+The lines above confirm that eye tracking can be used on your headset. If you do not see that, click the link below corresponding to your headset for instructions on using eye tracking.
 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
@@ -69,7 +71,7 @@ The lines above can be used to inspect the effective resolutions used for each r
 
 ## Things that can go wrong
 
-### Foveated rendering is not following your eye gaze accurately
+### Foveated rendering is not following your eye gaze accurately / Resolution is very low in the eye-tracked region
 
 Make sure your eye tracker is calibrated. Try the calibration procedure again. Click the link below corresponding to your headset for instructions.
 
@@ -90,3 +92,7 @@ Make sure your eye tracker is calibrated. Try the calibration procedure again. C
 If you are seeing the above in your log file, you are victim of the Oculus Developer mode bug. Make sure you followed the [Prerequisites section](#prerequisites) and enabled Developer mode in both the PC application **and the phone application.**
 
 If the issue persist, please file a bug report to Meta. **It is their bug and it has plagued many users of their headsets for several months now.**.
+
+### (Meta Quest Pro) Application crashes upon taking off my headset
+
+This is a known issue that seems to affect only certain users. Please try disabling the Turbo Mode (in the [Advanced Configuration](../wiki/Advanced-Configuration) to mitigate the issue.
