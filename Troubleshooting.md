@@ -93,6 +93,6 @@ If you are seeing the above in your log file, you are victim of the Oculus Devel
 
 If the issue persist, please file a bug report to Meta. **It is their bug and it has plagued many users of their headsets for several months now.**.
 
-### (Meta Quest Pro) Application crashes upon taking off my headset
+### (Meta Quest Pro) Application crashes upon taking off your headset
 
 This is a known issue that seems to affect only certain users. Please try disabling the Turbo Mode (in the [Advanced Configuration](../wiki/Advanced-Configuration) to mitigate the issue.
