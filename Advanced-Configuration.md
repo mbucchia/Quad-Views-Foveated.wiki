@@ -71,3 +71,8 @@ vertical_focus_offset=0.1
 
 - `horizontal_fixed_section` and `vertical_fixed_section` are decimal values between 0.1 and 0.9 expressing the size of the fixed foveated region, in fraction of the full FOV of the headset. A value of 0.1 means that the size of the fixed foveated region will be 10% of the headset's FOV (very small). Default is 0.5 and 0.45 respectively. 
 - `vertical_fixed_offset` is a decimal value between -0.5 and 0.5 controlling the vertical offset of the fixed foveated region. This can be used if you prefer the foveated region to be slightly higher or slightly lower. Positive values move the foveated region up. Default is 0.
+
+### Options for advanced debugging
+
+- `debug_eye_gaze` is a value either 0 or 1 to enable a visual indicator to follow your gaze. Useful to check the accuracy of your eye tracker!
+- `debug_focus_view` is a value either 0 or 1 to enable composition of the foveated region only. Useful to see how the `horizontal_focus_section` and `vertical_focus_section` settings affect the foveated rendering. Note that this option does not affect the rendering of the application, therefore compositing only the foveated region will not increase performance.
