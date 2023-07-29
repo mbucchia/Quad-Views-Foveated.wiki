@@ -96,3 +96,7 @@ If the issue persist, please file a bug report to Meta. **It is their bug and it
 ### (Meta Quest Pro) Application crashes upon taking off your headset
 
 This is a known issue that seems to affect only certain users. Please try disabling the Turbo Mode (in the [Advanced Configuration](../wiki/Advanced-Configuration) to mitigate the issue.
+
+# Still need help?
+
+You can join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, in the `#foveated-rendering` channel.
