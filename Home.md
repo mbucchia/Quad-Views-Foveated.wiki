@@ -177,6 +177,8 @@ Please refer to [this page](../wiki/Troubleshooting) for troubleshooting issues.
 
 You can also join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, specifically the `#foveated-rendering` channel.
 
+**IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
+
 # Special thanks
 
 Thanks to my beta testers for helping throughout development and release (in alphabetical order):
