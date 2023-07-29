@@ -100,3 +100,5 @@ This is a known issue that seems to affect only certain users. Please try disabl
 # Still need help?
 
 You can join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, in the `#foveated-rendering` channel.
+
+**IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
