@@ -90,7 +90,7 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | OpenXR Toolkit | Yes | See [application notes](#openxr-toolkit) below for quirks |
 | OpenKneeboard | Yes | |
 | Hand Tracking Cockpit Clicking | Yes | |
-| OpenXR OBSMirror | Yes | Yes |
+| OpenXR OBSMirror | Yes | |
 | XRNeckSafer | Not tested | |
 | OpenXR-MotionCompensation | Not tested | |
 
