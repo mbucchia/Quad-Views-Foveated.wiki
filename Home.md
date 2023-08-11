@@ -58,19 +58,19 @@ Both _Quad-Views-Foveated_ and the platform software for Varjo and Somnium provi
 
 The program will operate **in Fixed Foveated Rendering mode**.
 
-| Headset | Tested? | Notes |
+| Headset | Tested? |
 | --- | --- | --- |
-| HP Reverb G2 | Yes | |
-| Oculus Quest 2 | Yes | |
-| Oculus Rift | No | Likely working |
-| Pimax 4K/5K/8K | Yes | |
-| HTC Vive | No | Likely working |
-| HTC Vive Pro | Yes | |
-| HTC Vive Cosmos | Yes | |
-| HTC Vive Focus | No | Likely working |
-| Valve Index | No | Likely working |
-| Pico Neo 3/4 | No | Likely working |
-| Bigscreen Beyond | No | |
+| HP Reverb G2 | Yes |
+| Oculus Quest 2 | Yes |
+| Oculus Rift | Yes |
+| Pimax 4K/5K/8K | Yes |
+| HTC Vive | No |
+| HTC Vive Pro | Yes |
+| HTC Vive Cosmos | Yes |
+| HTC Vive Focus | No |
+| Valve Index | Yes | |
+| Pico Neo 3/4 | Yes |
+| Bigscreen Beyond | No |
 
 ## GPU compatibility
 
@@ -90,7 +90,7 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | OpenXR Toolkit | Yes | See [application notes](#openxr-toolkit) below for quirks |
 | OpenKneeboard | Yes | |
 | Hand Tracking Cockpit Clicking | Yes | |
-| OpenXR OBSMirror | Yes | Current experiencing poor performance, will be fixed in upcoming version |
+| OpenXR OBSMirror | Yes | Yes |
 | XRNeckSafer | Not tested | |
 | OpenXR-MotionCompensation | Not tested | |
 
@@ -134,7 +134,7 @@ This program is compatible with _OpenXR Toolkit_, however with the current versi
 
 **YOU MUST COMPLETE ALL THE STEPS BELOW - IN ADDITION TO INSTALLING THE TOOL, YOU MUST FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR HEADSET AND SPECIFIC TO YOUR APPLICATION (IF ANY)**
 
-**Quick download link:** [Quad-Views-Foveated-1.0.1.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.0.1/Quad-Views-Foveated-1.0.1.msi)
+**Quick download link:** [Quad-Views-Foveated-1.1.0.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.1.0/Quad-Views-Foveated-1.1.0.msi)
 
 Download the latest version from the [Releases page](https://github.com/mbucchia/Quad-Views-Foveated/releases). Find the installer program under **Assets**, file `Quad-Views-Foveated-<version>.msi`.
 
@@ -142,7 +142,7 @@ You might need to install the latest [Visual C++ Redistributable](https://aka.ms
 
 Run the installer and follow the instructions to complete the installation.
 
-Follow the additional steps **specific to your headset.**
+Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
