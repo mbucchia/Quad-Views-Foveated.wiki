@@ -59,7 +59,7 @@ Both _Quad-Views-Foveated_ and the platform software for Varjo and Somnium provi
 The program will operate **in Fixed Foveated Rendering mode**.
 
 | Headset | Tested? |
-| --- | --- | --- |
+| --- | --- |
 | HP Reverb G2 | Yes |
 | Oculus Quest 2 | Yes |
 | Oculus Rift | Yes |
