@@ -152,6 +152,10 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
 
+- You may watch [Str\]\[kerTV](https://www.youtube.com/@StrIIker-TV)'s tutorial video for a visual walkthrough:
+
+  [![Watch the video](https://img.youtube.com/vi/NZVp7Ya1GZM/hqdefault.jpg)](https://youtu.be/NZVp7Ya1GZM)
+
 ## Temporarily disabling
 
 You can temporarily disable (without uninstalling) the software. Open _SteamVR_, then in the 'SteamVR Settings', go to the 'OpenXR' tab, then click 'Manage OpenXR API Layers'. Find the 'Emulate quad views foveation support' entry and toggle it off. You may re-enable it at any point by toggling it back on from the same menu.
