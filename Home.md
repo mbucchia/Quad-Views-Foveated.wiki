@@ -152,7 +152,7 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
 
-- You may watch [Str\]\[kerTV](https://www.youtube.com/@StrIIker-TV)'s tutorial video for a visual walkthrough:
+You may watch [Str\]\[kerTV](https://www.youtube.com/@StrIIker-TV)'s tutorial video for a visual walkthrough for Digital Combat Simulator:
 
   [![Watch the video](https://img.youtube.com/vi/NZVp7Ya1GZM/hqdefault.jpg)](https://youtu.be/NZVp7Ya1GZM)
 
