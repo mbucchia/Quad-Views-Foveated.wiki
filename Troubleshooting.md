@@ -35,7 +35,7 @@ If you are trying to use eye tracking, you want to see one of the following valu
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1): `PimaxXR (Unofficial) <version>`
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903): `Varjo OpenXR Runtime <version>`
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye): `SteamVR/OpenXR <version>`
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition): `Windows Mixed Reality runtime <version>` or `SteamVR/holographic`
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition): `Windows Mixed Reality runtime <version>` or `SteamVR/OpenXR`
 
 If you are not seeing the expected value for your headset, click the link above corresponding to your headset for instructions on using eye tracking.
 
