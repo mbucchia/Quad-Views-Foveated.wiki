@@ -36,7 +36,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Headset | I use... | Supported? | Notes |
 | --- | --- | --- | --- |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus OpenXR | Yes | |
-| Meta Quest Pro | SteamVR / Virtual Desktop | No | |
+| Meta Quest Pro | SteamVR OpenXR / Virtual Desktop | No | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
@@ -48,7 +48,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Vive Pro Eye](../wiki/Vive-Pro-Eye) | SteamVR OpenXR | Yes | Requires [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) |
 | HP Reverb G2 Omnicept Edition | WMR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | HP Reverb G2 Omnicept Edition | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
-| Pico Neo Pro 3/4 | No | | Can use in Fixed Foveated Rendering mode |
+| Pico Neo Pro 3/4 | SteamVR OpenXR | No | Can use in Fixed Foveated Rendering mode |
 
 **[1] Why using Quad-Views-Foveated (this project) instead of Varjo/Somnium's own implementation?**
 
