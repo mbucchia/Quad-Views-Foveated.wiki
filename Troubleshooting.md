@@ -35,6 +35,7 @@ If you are trying to use eye tracking, you want to see one of the following valu
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1): `PimaxXR (Unofficial) <version>`
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903): `Varjo OpenXR Runtime <version>`
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye): `SteamVR/OpenXR <version>`
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition): `Windows Mixed Reality runtime <version>` or `SteamVR/holographic`
 
 If you are not seeing the expected value for your headset, click the link above corresponding to your headset for instructions on using eye tracking.
 
@@ -61,6 +62,7 @@ The lines above confirm that eye tracking can be used on your headset. If you do
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 
 ```
 2023-06-18 00:53:06 +0100: Recommended peripheral resolution: 1113x1145 (0.400x density)
@@ -80,6 +82,7 @@ Make sure your eye tracker is calibrated. Try the calibration procedure again. C
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 
 ### (Meta Quest Pro) Developer mode is not working properly
 
