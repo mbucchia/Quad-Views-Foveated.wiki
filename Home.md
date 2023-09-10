@@ -97,7 +97,7 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 | Hand Tracking Cockpit Clicking | Yes | |
 | OpenXR OBSMirror | Yes | |
 | XRNeckSafer | Not tested | |
-| OpenXR-MotionCompensation | Not tested | |
+| OpenXR-MotionCompensation | Yes | |
 
 ### DCS World
 
