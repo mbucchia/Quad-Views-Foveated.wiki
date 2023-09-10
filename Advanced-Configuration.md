@@ -51,6 +51,7 @@ vertical_focus_offset=0.1
 - Decimal values may have as many digits of precision as you wish.
 - Sections with the syntax `[<string>]` are matched against the OpenXR runtime name. Use the log file (see [Troubleshooting](../wiki/Troubleshooting)) and search for string `Using OpenXR runtime:` to find the name of your runtime. Only matching one word is sufficient, for example if your OpenXR runtime is "Varjo OpenXR Runtime 3.10.1" then using the section name `[Varjo]` is sufficient.
 - Sections with the syntax `[app:<string>]` are matched against the OpenXR application name. Use the log file (see [Troubleshooting](../wiki/Troubleshooting)) and search for string `Application:` to find the name of your application. Only matching one word is sufficient, however being exhaustive can avoid conflicts in the future.
+- Sections with the syntax `[exe:<string>]` are matched against the application's executable name. Only matching one word is sufficient, however being exhaustive can avoid conflicts in the future.
 - If a section does not match against the runtime or application name, the section is ignored.
 - When the same setting is specified in several sections of the configuration file, the last value (nearest to the bottom of the file) is used. Use the log file (see [Troubleshooting](../wiki/Troubleshooting)) to see the settings being parsed from the configuration files.
 
@@ -61,6 +62,7 @@ vertical_focus_offset=0.1
 - `turbo_mode` is a value 0 or 1, where 1 enables [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/). Default is 1 for most headsets.
 - `smoothen_focus_view_edges` is a decimal value between 0 and 0.5 controlling the "thickness" of the transition from the foveated region to the peripheral region. A value of 0 means no transition. Default is 0.2.
 - `sharpen_focus_view` is a decimal value between 0.0 and 1.0 controlling the sharpening of the foveated region, where 0 is no sharpening and 1.0 is maximum sharpening. Default is 0.7.
+- `unadvertise` is a value 0 or 1, where 1 will disable quad views. This option is meant to be used within an `[app:]` or `[exe:]` section. Note that this option does not work with DCS World.
 
 ### Settings specific to dynamic foveated rendering
 
