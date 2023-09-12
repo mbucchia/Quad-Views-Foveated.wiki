@@ -19,6 +19,8 @@ For eye tracking support, **you must follow the additional steps specific to you
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 
+If you are using OpenXR Toolkit, **you must follow these additional steps to clear previous settings:** [Clear settings in OpenXR Toolkit](https://github.com/mbucchia/Quad-Views-Foveated/wiki#openxr-toolkit).
+
 Whether you are using eye tracking or fixed foveated rendering mode, **you must follow the additional steps specific to DCS:**
 
 - DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded (MT) mode**.
