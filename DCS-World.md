@@ -1,4 +1,4 @@
-# DCS World
+# Instructions for DCS World
 
 **In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below.**
 
