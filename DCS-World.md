@@ -1,3 +1,11 @@
+# When to use in DCS World
+
+**Foveated Rendering only helps with GPU performance. If your game is limited by CPU performance, using Foveated Rendering will not help, and will only make things worse.**
+
+In certain situations, if you are limited by GPU performance but you do not have sufficient CPU headroom (meaning enough margin to use more CPU), using Foveated Rendering via Quad Views may also result in loss of performance.
+
+Try And See!
+
 # Instructions for DCS World
 
 **In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below.**
