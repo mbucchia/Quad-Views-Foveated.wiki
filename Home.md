@@ -86,7 +86,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 | Application | Supported? | Notes |
 | --- | --- | --- |
 | DCS World | Yes | Must use OpenXR; See [application notes](#dcs-world) below for quirks |
-| Pavlov VR | Yes | |
+| Pavlov VR | Yes | Nothing special - works out-of-the-box |
 
 Other OpenXR tools are supported as well. List of what is known to work or not work so far:
 
@@ -101,7 +101,17 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 
 ### DCS World
 
-- DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded mode**.
+- DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded (MT) mode**.
+
+  - If you are using DCS OpenBeta, create a shortcut to the `dcs.exe` file under the `bim-mt` folder where DCS is installed.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/0d3b71d9-4905-46f5-bd92-84eaebff389d)
+
+  - If you are using DCS Steam Edition - running the executable from the `bin-mt` folder **does not work**, instead you must go to DCS World 'Properties' in Steam, then under 'General', make sure 'Launch options' is set to 'Play MT Preview'. You must then run the game from within your Steam library.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/2316c62e-b3f0-4d9b-a8cf-3997549d3e9d)
+
+- Contrary to popular beliefs, you do not need the `--force_OpenXR` launch parameter when using DCS MT.
 
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
