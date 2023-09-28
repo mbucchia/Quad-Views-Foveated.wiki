@@ -1,8 +1,15 @@
-# Instructions for Varjo Aero/VR-3/XR-3
-
 **In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Varjo Aero/VR-3/XR-3!**
 
-## If you use Varjo OpenXR...
+**THE INSTRUCTIONS BELOW ARE DIFFERENT FOR VARJO OPENXR AND STEAMVR - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
+
+- [With Varjo OpenXR](#if-you-use-varjo-openxr)
+- [With SteamVR](#if-you-use-steamvr-openxr)
+
+# Important note about settings
+
+If you have been referring to Varjo's [Getting the perfect image quality](https://varjo.com/use-center/get-to-know-your-headset/getting-the-perfect-image-quality/#resolution-quality) page in order to understand the various resolution settings in Varjo Base, please beware that the values from table 1), 2), 4) and 5) "running a Varjo native application with foveated rendering" and "running a Varjo native application in quad view mode (fixed foveation)" **are not applicable.** When using _Quad-Views-Foveated_'s implementation of quad views rendering, Varjo Base will "see" your application running in Stereo mode, and therefore use the resolution settings from table 3).
+
+# If you use Varjo OpenXR...
 
 - To make sure you are using the Varjo OpenXR runtime, open the _Varjo Base_ application on your PC, then in the 'System tab', under 'Compatibility' toggle 'OpenXR' to on.
 
@@ -14,10 +21,6 @@
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/86b86d4c-1646-4ab5-861b-39ae899db0bc)
 
-## If you use SteamVR OpenXR...
+# If you use SteamVR OpenXR...
 
 - Follow the instructions to install [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki).
-
-# Important note about settings
-
-If you have been referring to Varjo's [Getting the perfect image quality](https://varjo.com/use-center/get-to-know-your-headset/getting-the-perfect-image-quality/#resolution-quality) page in order to understand the various resolution settings in Varjo Base, please beware that the values from table 1), 2), 4) and 5) "running a Varjo native application with foveated rendering" and "running a Varjo native application in quad view mode (fixed foveation)" **are not applicable.** When using _Quad-Views-Foveated_'s implementation of quad views rendering, Varjo Base will "see" your application running in Stereo mode, and therefore use the resolution settings from table 3).
