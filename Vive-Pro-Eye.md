@@ -1,5 +1,3 @@
-# Instructions for Vive Pro Eye
-
 **In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Vive Pro Eye!**
 
 - Download and install the [_Vive Console for SteamVR_](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/).
