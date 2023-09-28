@@ -33,4 +33,14 @@
 
 # If you use Virtual Desktop...
 
+**YOU MUST USE VIRTUAL DESKTOP 1.29.0 OR HIGHER**
+
 - Follow the instructions to install [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki).
+
+- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
+
+- Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward face/eye tracking to PC'.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/24df3029-dfd9-4ac1-a4cd-899aa2bcfd02)
