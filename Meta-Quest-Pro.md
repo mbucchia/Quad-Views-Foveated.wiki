@@ -1,10 +1,15 @@
-# Instructions for Meta Quest Pro
-
 **In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
+
+**THE INSTRUCTIONS BELOW ARE DIFFERENT FOR OCULUS LINK AND VIRTUAL DESKTOP - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
+
+- [With Link Cable or Air Link](#if-you-use-link-cable-or-air-link)
+- [With Virtual Desktop](#if-you-use-virtual-desktop)
+
+# If you use Link Cable or Air Link...
 
 ## On the PC
 
-- You must use the Oculus OpenXR support. SteamVR OpenXR (and therefore Virtual Desktop) is not supported, due to its lack of eye tracking support. To make sure you are using the Oculus OpenXR runtime, open the _Oculus_ application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
+- You must use the Oculus OpenXR support. To make sure you are using the Oculus OpenXR runtime, open the _Oculus_ application on your PC, then under 'Settings' -> 'General' click 'Set Oculus as active'. The option may be greyed out/not visible if you are already using the Oculus OpenXR runtime.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/f2b704c8-7915-413b-9398-1fa8f88faa8d)
 
@@ -25,3 +30,7 @@
 - Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
+
+# If you use Virtual Desktop...
+
+- Follow the instructions to install [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki).
