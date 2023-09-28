@@ -36,7 +36,8 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Headset | I use... | Supported? | Notes |
 | --- | --- | --- | --- |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus OpenXR | Yes | |
-| Meta Quest Pro | SteamVR OpenXR / Virtual Desktop | No | |
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| Meta Quest Pro | SteamVR OpenXR | No | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
