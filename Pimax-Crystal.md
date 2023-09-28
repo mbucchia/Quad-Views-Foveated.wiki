@@ -3,7 +3,7 @@
 **THE INSTRUCTIONS BELOW ARE DIFFERENT FOR STEAMVR AND PIMAXXR - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
 
 - [With PimaxXR](#if-you-use-pimaxxr)
-- [With SteamVR](#if-you-use-steamvr)
+- [With SteamVR](#if-you-use-steamvr-openxr)
 
 # In Pimax Client
 
