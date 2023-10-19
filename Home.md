@@ -150,7 +150,7 @@ This program is compatible with _OpenXR Toolkit_, however with the current versi
 
 **YOU MUST COMPLETE ALL THE STEPS BELOW - IN ADDITION TO INSTALLING THE TOOL, YOU MUST FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR HEADSET AND SPECIFIC TO YOUR APPLICATION (IF ANY)**
 
-**Quick download link:** [Quad-Views-Foveated-1.1.1.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.1.1/Quad-Views-Foveated-1.1.1.msi)
+**Quick download link:** [Quad-Views-Foveated-1.1.2.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.1.2/Quad-Views-Foveated-1.1.2.msi)
 
 Download the latest version from the [Releases page](https://github.com/mbucchia/Quad-Views-Foveated/releases). Find the installer program under **Assets**, file `Quad-Views-Foveated-<version>.msi`.
 
