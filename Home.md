@@ -116,8 +116,6 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
 
-- A bug in DCS World causes bothersome visual glitches when using NVG. You may use [Tacca's NVG mod](https://www.digitalcombatsimulator.com/en/files/3321955/) for a more usable experience.
-
 ### OpenXR Toolkit
 
 This program is compatible with _OpenXR Toolkit_, however with the current version of _OpenXR Toolkit_ (1.3.2), certain precautions must be taken:
