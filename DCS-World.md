@@ -36,5 +36,3 @@ Whether you are using eye tracking or fixed foveated rendering mode, **you must 
 - Contrary to popular beliefs, you do not need the `--force_OpenXR` launch parameter when using DCS MT.
 
 - In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
-
-- A bug in DCS World causes bothersome visual glitches when using NVG. You may use [Tacca's NVG mod](https://www.digitalcombatsimulator.com/en/files/3321955/) for a more usable experience.
