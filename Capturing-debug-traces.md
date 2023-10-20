@@ -8,7 +8,7 @@ PRIVACY WARNING: The trace may contain some personal information such as your Wi
 
 ---
 
-3) Right click on `Cepture-ETL.bat` and select 'Run as Administrator'.
+3) Right click on `Capture-ETL.bat` and select 'Run as Administrator'.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/be5382d6-5f7a-404e-bf2c-7ccb70c0f633)
 
