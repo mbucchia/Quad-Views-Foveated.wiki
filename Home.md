@@ -38,7 +38,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus OpenXR | Yes | |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
-| Meta Quest Pro | Steam Link | No | _Coming soon_ |
+| Meta Quest Pro | Steam Link | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | Meta Quest Pro | SteamVR with Oculus Link | No [1] | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
