@@ -36,7 +36,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Headset | I use... | Supported? | Notes |
 | --- | --- | --- | --- |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus OpenXR | Yes | |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | VirtualDesktopXR (VDXR) | Yes | |
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | Meta Quest Pro | Steam Link | No | _Coming soon_ |
 | Meta Quest Pro | SteamVR with Oculus Link | No | |
