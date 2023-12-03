@@ -1,9 +1,10 @@
 **In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
 
-**THE INSTRUCTIONS BELOW ARE DIFFERENT FOR OCULUS LINK AND VIRTUAL DESKTOP - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
+**THE INSTRUCTIONS BELOW ARE DIFFERENT FOR OCULUS LINK, VIRTUAL DESKTOP and STEAM LINK - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
 
 - [With Link Cable or Air Link](#if-you-use-link-cable-or-air-link)
 - [With Virtual Desktop](#if-you-use-virtual-desktop)
+- [With Steam Link](#if-you-use-steam-link)
 
 # If you use Link Cable or Air Link...
 
@@ -44,3 +45,7 @@
 - Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward face/eye tracking to PC'.
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/24df3029-dfd9-4ac1-a4cd-899aa2bcfd02)
+
+# If you use Steam Link
+
+Coming Soon!
