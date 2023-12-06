@@ -134,7 +134,7 @@ This program is compatible with _OpenXR Toolkit_, however with the current versi
 
   - Run your application with _OpenXR Toolkit_ in safe mode. Once the application enters VR, open the _OpenXR Toolkit_ menu, then navigate to the 'Menu' tab, then to 'Restore defaults'. Use the left or right action to trigger the restore, and the left or right action once more to 'Confirm' at the prompt.
 
-  ![image](https://private-user-images.githubusercontent.com/69611560/254186420-d7361a2d-8060-4e10-b925-19402ef39889.png)
+  ![image](https://user-images.githubusercontent.com/69611560/254186420-d7361a2d-8060-4e10-b925-19402ef39889.png)
 
   - In the 'OpenXR Toolkit Compation app' (launched from the desktop or the 'Start Menu'), untick the 'Enable safe mode' option.
 
