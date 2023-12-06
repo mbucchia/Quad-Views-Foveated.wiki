@@ -110,11 +110,11 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 
   - If you are using DCS OpenBeta, create a shortcut to the `dcs.exe` file under the `bim-mt` folder where DCS is installed.
 
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/0d3b71d9-4905-46f5-bd92-84eaebff389d)
+  ![image](https://user-images.githubusercontent.com/69611560/267233829-0d3b71d9-4905-46f5-bd92-84eaebff389d.png)
 
   - If you are using DCS Steam Edition - running the executable from the `bin-mt` folder **does not work**, instead you must go to DCS World 'Properties' in Steam, then under 'General', make sure 'Launch options' is set to 'Play MT Preview'. You must then run the game from within your Steam library.
 
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/2316c62e-b3f0-4d9b-a8cf-3997549d3e9d)
+  ![image](https://user-images.githubusercontent.com/69611560/267233300-2316c62e-b3f0-4d9b-a8cf-3997549d3e9d.png)
 
 - Contrary to popular beliefs, you do not need the `--force_OpenXR` launch parameter when using DCS MT.
 
@@ -130,11 +130,11 @@ This program is compatible with _OpenXR Toolkit_, however with the current versi
 
   - In the 'OpenXR Toolkit Compation app' (launched from the desktop or the 'Start Menu'), tick the 'Enable safe mode' option.
 
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/984641fe-f5c8-409a-a4dd-2bbcd12055d7)
+  ![image](https://user-images.githubusercontent.com/69611560/254185837-984641fe-f5c8-409a-a4dd-2bbcd12055d7.png)
 
   - Run your application with _OpenXR Toolkit_ in safe mode. Once the application enters VR, open the _OpenXR Toolkit_ menu, then navigate to the 'Menu' tab, then to 'Restore defaults'. Use the left or right action to trigger the restore, and the left or right action once more to 'Confirm' at the prompt.
 
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/d7361a2d-8060-4e10-b925-19402ef39889)
+  ![image](https://private-user-images.githubusercontent.com/69611560/254186420-d7361a2d-8060-4e10-b925-19402ef39889.png)
 
   - In the 'OpenXR Toolkit Compation app' (launched from the desktop or the 'Start Menu'), untick the 'Enable safe mode' option.
 
@@ -181,14 +181,14 @@ You may watch [Str\]\[kerTV](https://www.youtube.com/@StrIIker-TV)'s tutorial vi
 
 You can temporarily disable (without uninstalling) the software. Open _SteamVR_, then in the 'SteamVR Settings', go to the 'OpenXR' tab, then click 'Manage OpenXR API Layers'. Find the 'Emulate quad views foveation support' entry and toggle it off. You may re-enable it at any point by toggling it back on from the same menu.
 
-![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/902a77ac-ce21-40c7-8481-39beb6f64297)
-![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/23a09a9b-47f5-4cc6-ae3d-29c9de5fb118)
+![image](https://user-images.githubusercontent.com/69611560/254195867-902a77ac-ce21-40c7-8481-39beb6f64297.png)
+![image](https://user-images.githubusercontent.com/69611560/254179855-23a09a9b-47f5-4cc6-ae3d-29c9de5fb118.png)
 
 ## Removal
 
 You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Quad-Views-Foveated' from there.
 
-![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/70e971ca-5d28-4876-aa92-2abf390270d6)
+![image](https://user-images.githubusercontent.com/69611560/254175053-70e971ca-5d28-4876-aa92-2abf390270d6.png)
 
 # Configuration
 
