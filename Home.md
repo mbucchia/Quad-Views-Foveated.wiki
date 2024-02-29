@@ -92,6 +92,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 | --- | --- | --- |
 | DCS World | Yes | Must use OpenXR; See [application notes](#dcs-world) below for quirks |
 | Pavlov VR | Yes | Nothing special - works out-of-the-box |
+| The 7th Guest VR | Yes | Must run with Direct3D 11, add the following command-line argument: `-d3d11` |
 | VAIL | Yes | Must run with Direct3D 11 when prompted in Steam ("Launch VAIL DX11 in OpenXR Mode") |
 
 Other OpenXR tools are supported as well. List of what is known to work or not work so far:
