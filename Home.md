@@ -71,13 +71,14 @@ The program will operate **in Fixed Foveated Rendering mode**.
 | Headset | Tested? |
 | --- | --- |
 | HP Reverb G2 | Yes |
-| Oculus Quest 2 | Yes |
+| Oculus Quest 2/3 | Yes |
 | Oculus Rift | Yes |
 | Pimax 4K/5K/8K | Yes |
-| HTC Vive | No |
+| Pimax Crystal Light | Yes |
+| HTC Vive | Yes |
 | HTC Vive Pro | Yes |
 | HTC Vive Cosmos | Yes |
-| HTC Vive Focus | No |
+| HTC Vive Focus | Yes |
 | Valve Index | Yes | |
 | Pico Neo 3/4 | Yes |
 | Bigscreen Beyond | Yes |
