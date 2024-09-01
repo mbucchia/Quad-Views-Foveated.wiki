@@ -41,8 +41,8 @@ focus_multiplier=1.1
 horizontal_focus_section=0.5
 vertical_focus_section=0.5
 
-[app:DCS World]
-# The settings are specific to the app "DCS World".
+[app:DCS]
+# The settings are specific to the app "DCS".
 vertical_focus_offset=0.1
 ```
 
