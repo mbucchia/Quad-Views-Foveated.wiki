@@ -59,7 +59,7 @@ Quad views rendering is not the only technology that can be used to implement fo
   - Pros: supported on earlier GPUs (GTX series).
   - Cons: quite complex to implement, necessitates reworking shaders in the application, cannot do dynamic foveated rendering.
   - This technique is effective at reducing GPU workload.
-  - Examples of application implementing VRS for foveated rendering: Batman Arkham VR.
+  - Examples of application implementing MRS for foveated rendering: Batman Arkham VR.
 
 - [Variable Rate Shading (VRS)](https://developer.nvidia.com/blog/vrs-wrapper/): the screen is divided in tiles of 16x16 pixels, and the application can specify a shading rate for each tile (how many pixels in a tile must be rendered) through the so-called "shading mask" or "density mask". The application is responsible for generating such mask (using the eye gaze data from the headset and possibly user parameters such as "ring sizes") and inserting the appropriate commands during rendering to control when to use or not use variable rate shading.
   - Pros: relatively easy to implement, allows a fully customizable density mask (eg: oval pattern) with gradient shading rates.
