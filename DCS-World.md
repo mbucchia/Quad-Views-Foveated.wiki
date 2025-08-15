@@ -18,6 +18,7 @@ For eye tracking support, **you must follow the additional steps specific to you
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
 
 If you are using OpenXR Toolkit, **you must follow these additional steps to clear previous settings:** [Clear settings in OpenXR Toolkit](https://github.com/mbucchia/Quad-Views-Foveated/wiki#openxr-toolkit).
 
