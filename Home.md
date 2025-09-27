@@ -33,7 +33,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 ### Headsets with Eye Tracking
 
-| Headset | I use... | Supported? | Notes |
+| Headset | I use... | Support eye tracking? | Notes |
 | --- | --- | --- | --- |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus OpenXR | Yes | |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
@@ -53,7 +53,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | WMR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | SteamVR with WMR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [Vive Pro Eye](../wiki/Vive-Pro-Eye) | SteamVR OpenXR | Yes | Requires [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) |
-| Pico Neo Pro 3/4 | SteamVR OpenXR | No | Can use in Fixed Foveated Rendering mode |
+| Pico Neo Pro 3/4 | SteamVR OpenXR | No | |
 | [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR OpenXR | Yes | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) |
 | Bigscreen Beyond 2e | SteamVR OpenXR | Yes | |
 
