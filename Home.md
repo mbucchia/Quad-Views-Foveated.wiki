@@ -40,9 +40,16 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Steam Link | Yes | |
 | Meta Quest Pro | SteamVR with Oculus Link | No [1] | |
-| [Pimax Crystal](../wiki/Pimax-Crystal) | Pimax Play OpenXR | Yes | |
+| [Play For Dream MR](../wiki/Play-For-Dream-MR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
+| [Play For Dream MR](../wiki/Play-For-Dream-MR) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| Play For Dream MR | SteamLink | Yes | |
+| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
+| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| Samsung Galaxy XR | Galaxy Link | No | |
+| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal) | Pimax Play OpenXR | Yes | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
-| [Pimax Crystal](../wiki/Pimax-Crystal) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| Pimax Crystal Super | PimaxXR | No | PimaxXR is too old and lacks Crystal Super support |
+| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | Pimax 5K/8K (w/ Droolon Pi1) | SteamVR OpenXR | No | |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
@@ -170,6 +177,8 @@ Run the installer and follow the instructions to complete the installation.
 Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [Play For Dream MR](../wiki/Play-For-Dream-MR)
+- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
