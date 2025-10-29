@@ -42,9 +42,9 @@
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
 
-- Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward face/eye tracking to PC'.
+- Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward tracking data'.
 
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/24df3029-dfd9-4ac1-a4cd-899aa2bcfd02)
+  ![image](https://github.com/user-attachments/assets/f3391dc8-9b20-4698-9d0e-58b6cef0e0ec)
 
 # If you use Steam Link
 
