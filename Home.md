@@ -43,6 +43,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | Play For Dream MR | SteamLink | Yes | |
+| Play For Dream MR | PCVR Stream | No | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | Samsung Galaxy XR | Galaxy Link | No | |
