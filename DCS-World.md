@@ -13,6 +13,8 @@ Try And See!
 For eye tracking support, **you must follow the additional steps specific to your headset:**
 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [Play For Dream MR](../wiki/Play-For-Dream-MR)
+- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
