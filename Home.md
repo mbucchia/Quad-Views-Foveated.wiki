@@ -1,5 +1,16 @@
 # Foveated Rendering via Quad Views
 
+> [!WARNING]
+> IF YOU ARE READING THIS IN 2025 OR AFTER - THIS TOOL IS CAUSING ISSUE WITH MODERN UNREAL ENGINE D3D12 GAMES.
+> 
+> There are versions of Unreal Engine that **incorrectly** enable Quad Views without game developer's knowledge. Without the ability to QA their games with Quad Views (because most developers are not aware of what OpenXR Quad Views is), these developers will release games that completely break with Quad-Views-Foveated.
+> 
+> This will manifest with a hang or a black screen, with the log reading (see [[Troubleshooting]]):<br>
+>   ```2025-12-06 12:31:32 -0800: Session is using an unsupported graphics API```<br>
+>   ```2025-12-06 12:31:32 -0800: xrBeginSession failed with XR_ERROR_VIEW_CONFIGURATION_TYPE_UNSUPPORTED```
+> 
+> Avoid this problems by disabling Quad-Views-Foveated or using the configuration file to `unadvertise` with certain apps (see [[Advanced Configuration]]).
+
 In layperson's terms:
 
 This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Pimax Crystal, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR. If your headset does not embed an eye tracking device, you will be getting Fixed Foveated Rendering instead.
