@@ -7,8 +7,6 @@
 
 # If you use Virtual Desktop...
 
-- If you are NOT using [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki), you must follow the instructions to install [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki).
-
 - Ensure that eye tracking is enabled on your Play For Dream, and you have performed calibration. Go to 'Settings' -> 'Interaction' -> 'Eye Control'. Toggle 'Eye Tracking' on. Return to 'Interaction' and select 'Calibrate Eye & Hand Tracking'.
 
   ![image](https://github.com/user-attachments/assets/dd6ffa40-4951-4d37-98d0-8474ab6a965c)
