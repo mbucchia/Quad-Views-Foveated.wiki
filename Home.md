@@ -48,15 +48,15 @@ Before installing, check the compatibility tables below for both hardware and ap
 | --- | --- | --- | --- |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus OpenXR | Yes | |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR with Virtual Desktop | Yes | |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Steam Link | Yes | |
 | Meta Quest Pro | SteamVR with Oculus Link | No [1] | |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
-| [Play For Dream MR](../wiki/Play-For-Dream-MR) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| [Play For Dream MR](../wiki/Play-For-Dream-MR) | SteamVR with Virtual Desktop | Yes | |
 | Play For Dream MR | SteamLink | Yes | |
 | Play For Dream MR | PCVR Stream | No | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
-| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | |
 | Samsung Galaxy XR | Galaxy Link | No | |
 | [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal) | Pimax Play OpenXR | Yes | |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
