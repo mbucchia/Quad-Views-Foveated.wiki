@@ -12,15 +12,16 @@ Try And See!
 
 For eye tracking support, **you must follow the additional steps specific to your headset:**
 
+- [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e)
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
-- [Play For Dream MR](../wiki/Play-For-Dream-MR)
-- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
+- [Play For Dream MR](../wiki/Play-For-Dream-MR)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
+- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
-- [PlayStation VR2](../wiki/PlayStation-VR2)
 
 If you are using OpenXR Toolkit, **you must follow these additional steps to clear previous settings:** [Clear settings in OpenXR Toolkit](https://github.com/mbucchia/Quad-Views-Foveated/wiki#openxr-toolkit).
 
