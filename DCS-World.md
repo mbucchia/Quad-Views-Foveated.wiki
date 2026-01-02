@@ -29,8 +29,16 @@ Whether you are using eye tracking or fixed foveated rendering mode, **you must 
 
 ## Enabling Quad Views (and Eye tracking) in the game's launcher
 
-- In the DCS World Launcher, under System Options, toggle 'Use Quad Views', and if applicable, 'Eye tracking'.
+- In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.
+
+  ![image](https://github.com/user-attachments/assets/ffdd78f5-9d65-4b79-b7cc-173c28405457)
+
+- NOTE: The 'Eye Tracking' toggle has no effect when using Quad-Views-Foveated.
 
 ## Turning off settings that create bad visuals
 
-- In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
+- In the DCS World settings, you must disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering.
+
+  ![image](https://github.com/user-attachments/assets/d160ad67-98d5-4811-b390-6bc934ca3ff0)
+
+  ![image](https://github.com/user-attachments/assets/7885b0a3-9ad5-47c4-8456-75a0587ac361)
