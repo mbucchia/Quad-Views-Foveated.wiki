@@ -26,18 +26,7 @@ The line above can be used to confirm that your application was started in the c
 2023-06-18 00:53:06 +0100: Using OpenXR runtime: [...]
 ```
 
-The line above shows which OpenXR runtime is set up as active on your system.
-
-If you are trying to use eye tracking, you want to see one of the following values depending on your headset:
-
-- [Meta Quest Pro](../wiki/Meta-Quest-Pro): `Oculus <version>`
-- [Pimax Crystal](../wiki/Pimax-Crystal): `PimaxXR (Unofficial) <version>`
-- [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1): `PimaxXR (Unofficial) <version>`
-- [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903): `Varjo OpenXR Runtime <version>`
-- [Vive Pro Eye](../wiki/Vive-Pro-Eye): `SteamVR/OpenXR <version>`
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition): `Windows Mixed Reality runtime <version>` or `SteamVR/OpenXR <version>`
-
-If you are not seeing the expected value for your headset, click the link above corresponding to your headset for instructions on using eye tracking.
+The line above shows which OpenXR runtime is set up as active on your system. If you are not seeing the expected value for your headset, click the link further below corresponding to your headset for instructions on using eye tracking.
 
 ```
 2023-06-18 00:53:06 +0100: Trying to locate configuration file at 'C:\Program Files\OpenXR-Quad-Views-Foveated\settings.cfg'...
@@ -58,11 +47,14 @@ The blob above can be used to troubleshoot loading and parsing of your configura
 The lines above confirm that eye tracking can be used on your headset. If you do not see that, click the link below corresponding to your headset for instructions on using eye tracking.
 
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [Play For Dream MR](../wiki/Play-For-Dream-MR)
+- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
 
 ```
 2023-06-18 00:53:06 +0100: Recommended peripheral resolution: 1113x1145 (0.400x density)
