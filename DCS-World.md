@@ -23,8 +23,6 @@ For eye tracking support, **you must follow the additional steps specific to you
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 
-If you are using OpenXR Toolkit, **you must follow these additional steps to clear previous settings:** [Clear settings in OpenXR Toolkit](https://github.com/mbucchia/Quad-Views-Foveated/wiki#openxr-toolkit).
-
 Whether you are using eye tracking or fixed foveated rendering mode, **you must follow the additional steps specific to DCS:**
 
 ## Enabling Quad Views (and Eye tracking) in the game's launcher
