@@ -84,24 +84,10 @@ Make sure your eye tracker is calibrated. Try the calibration procedure again. C
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 
-### (Meta Quest Pro) Developer mode is not working properly
+### Incompatibilities with other tools.
 
-```
-2023-06-21 22:57:35 +0700: xrBeginSession: XrResult failure [XR_ERROR_RUNTIME_FAILURE]
-    Origin: OpenXrApi::xrCreateEyeTrackerFB(session, &createInfo, &m_eyeTrackerFB)
-    Source: D:\a\Meta-Foveated\Meta-Foveated\openxr-api-layer\layer.cpp:623
-```
-
-If you are seeing the above in your log file, you are victim of the Oculus Developer mode bug. Make sure you followed the [Prerequisites section](#prerequisites) and enabled Developer mode in both the PC application **and the phone application.**
-
-If the issue persist, please file a bug report to Meta. **It is their bug and it has plagued many users of their headsets for several months now.**.
+Please use [OpenXR-API-Layers-GUI](https://github.com/fredemmott/OpenXR-API-Layers-GUI/releases/latest) to disable other OpenXR API layers.
 
 ### (Meta Quest Pro) Application crashes upon taking off your headset
 
 This is a known issue that seems to affect only certain users. Please try disabling the Turbo Mode (in the [Advanced Configuration](../wiki/Advanced-Configuration) to mitigate the issue.
-
-# Still need help?
-
-You can join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, in the `#foveated-rendering` channel.
-
-**IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
