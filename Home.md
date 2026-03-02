@@ -17,8 +17,6 @@ This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to
 
 **THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.** This software can only be used with applications that implement [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F).
 
-If you are looking for a universal injector, look into [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/) or [vrperfkit](https://github.com/fholger/vrperfkit) (for OpenVR/SteamVR applications).
-
 In technical terms:
 
 This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to be used on platforms that do not typically support those extensions. It composes each quad view projection layer into a stereo projection layer, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
@@ -84,8 +82,7 @@ Both _Quad-Views-Foveated_ and the platform software for Varjo and Somnium provi
 - It allows the peripheral/focus resolutions to be fully customized; 
 - It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki);
 - It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
-- It provides customizable transition (alpha-blending) from the focus region to the peripheral region;
-- It is compatible with [_OpenXR Toolkit_](https://mbucchia.github.io/OpenXR-Toolkit).
+- It provides customizable transition (alpha-blending) from the focus region to the peripheral region.
 
 ### Headsets without Eye Tracking
 
@@ -122,52 +119,17 @@ Other OpenXR tools are supported as well. List of what is known to work or not w
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
-| OpenXR Toolkit | Yes | See [application notes](#openxr-toolkit) below for quirks |
 | OpenKneeboard | Yes | |
 | Hand Tracking Cockpit Clicking | Yes | |
 | OpenXR OBSMirror | Yes | |
-| XRNeckSafer | Not tested | |
+| XRNeckSafer | Yes |  |
 | OpenXR-MotionCompensation | Yes | |
+
+Note that the order of loading of the API layers often matter. Please use [OpenXR-API-Layers-GUI](https://github.com/fredemmott/OpenXR-API-Layers-GUI/releases/latest) to reorganize API layer in a convenient way!
 
 ### DCS World
 
-- DCS World has two modes of operation: the single-threaded mode, and the new experimental multi-threaded mode. Due to a bug in the game with single-threaded mode (cursor renders double), **you must use the multi-threaded (MT) mode**.
-
-  - If you are using DCS OpenBeta, create a shortcut to the `dcs.exe` file under the `bim-mt` folder where DCS is installed.
-
-  ![image](https://user-images.githubusercontent.com/69611560/267233829-0d3b71d9-4905-46f5-bd92-84eaebff389d.png)
-
-  - If you are using DCS Steam Edition - running the executable from the `bin-mt` folder **does not work**, instead you must go to DCS World 'Properties' in Steam, then under 'General', make sure 'Launch options' is set to 'Play MT Preview'. You must then run the game from within your Steam library.
-
-  ![image](https://user-images.githubusercontent.com/69611560/267233300-2316c62e-b3f0-4d9b-a8cf-3997549d3e9d.png)
-
-- Contrary to popular beliefs, you do not need the `--force_OpenXR` launch parameter when using DCS MT.
-
-- In the DCS World settings, you must disable 'VR' -> 'Bloom effect' and 'System' -> 'Lens Effects' as they produced poor visuals when using foveated rendering.
-
-### OpenXR Toolkit
-
-This program is compatible with _OpenXR Toolkit_, however with the current version of _OpenXR Toolkit_ (1.3.2), certain precautions must be taken:
-
-- _Quad-View-Foveated_ must be installed after _OpenXR Toolkit_. This is because the installer program for _OpenXR Toolkit_ has not been updated to recognize _Quad-View-Foveated_. The installer for _Quad-View-Foveated_ will ensure that _Quad-View-Foveated_ and _OpenXR Tookkit_ are loaded in the correct order. **If unsure, uninstall then reinstall _Quad-View-Foveated_ in order to establish the correct loading order.**
-
-- If you previously used _OpenXR Toolkit_, certain settings that you may have enabled can be incompatible with _Quad-View-Foveated_. You must clear the _OpenXR Toolkit_ settings for your application prior to using it with _Quad-View-Foveated_. 
-
-  - In the 'OpenXR Toolkit Compation app' (launched from the desktop or the 'Start Menu'), tick the 'Enable safe mode' option.
-
-  ![image](https://user-images.githubusercontent.com/69611560/254185837-984641fe-f5c8-409a-a4dd-2bbcd12055d7.png)
-
-  - Run your application with _OpenXR Toolkit_ in safe mode. Once the application enters VR, open the _OpenXR Toolkit_ menu, then navigate to the 'Menu' tab, then to 'Restore defaults'. Use the left or right action to trigger the restore, and the left or right action once more to 'Confirm' at the prompt.
-
-  ![image](https://user-images.githubusercontent.com/69611560/254186420-d7361a2d-8060-4e10-b925-19402ef39889.png)
-
-  - In the 'OpenXR Toolkit Compation app' (launched from the desktop or the 'Start Menu'), untick the 'Enable safe mode' option.
-
-- Be mindful of the settings you enable in _OpenXR Toolkit_! Several settings are incompatible and should not be used:
-
-  - 'Foveated Rendering' - You are already doing this through _Quad-Views-Foveated_, and better!.
-  - 'Field of view' override and 'Zoom'.
-  - 'Turbo mode' may only be used if it is not already enabled through _Quad-Views-Foveated_'s configuration.
+See the very specific instructions [[DCS World]].
 
 # Setup
 
@@ -227,10 +189,6 @@ Please refer to [this page](../wiki/Advanced-Configuration) for advanced configu
 # Troubleshooting
 
 Please refer to [this page](../wiki/Troubleshooting) for troubleshooting issues.
-
-You can also join the [OpenXR Toolkit Discord](https://discord.gg/WXFshwMnke) for support, specifically the `#foveated-rendering` channel.
-
-**IF YOU DON'T INCLUDE YOUR LOG FILE AND A CLEAR EXPLANATION OF YOUR ISSUE, YOUR MESSAGE WILL BE IGNORED.**
 
 # Special thanks
 
