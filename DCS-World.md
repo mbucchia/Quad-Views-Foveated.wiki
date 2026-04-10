@@ -15,11 +15,12 @@ For eye tracking support, **you must follow the additional steps specific to you
 - [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e)
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Play For Dream MR](../wiki/Play-For-Dream-MR)
-- [PlayStation VR2](../wiki/PlayStation-VR2)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
+- [Somnium VR1](../wiki/Somnium-VR1)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 
