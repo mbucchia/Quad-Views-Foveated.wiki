@@ -54,7 +54,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Steam Link | Yes | |
 | Meta Quest Pro | SteamVR with Oculus Link | No [1] | |
 | Pico Neo Pro 3/4 | SteamVR OpenXR | No | |
-| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal) | Pimax Play OpenXR | Yes | |
+| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
 | [Pimax Crystal](../wiki/Pimax-Crystal) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | Pimax Crystal Super | PimaxXR | No | PimaxXR is too old and lacks Crystal Super support |
 | [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
@@ -68,7 +68,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | |
 | Samsung Galaxy XR | Galaxy Link | No | |
-| [Somnium VR1](../wiki/Somnium-VR1) | Somnium OpenXR | Yes | |
+| [Somnium VR1](../wiki/Somnium-VR1) | Somnium OpenXR | Yes | You may also use Somnium's own implementation of quad views (included in VR tool) [2] |
 | [Somnium VR1](../wiki/Somnium-VR1) | SteamVR OpenXR | Yes | |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
@@ -78,9 +78,9 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 [1] Support in SteamVR for Oculus would require Oculus to provide a public OVR API to retrieve eye tracking data, which they currently do not offer.
 
-**[2] Why using Quad-Views-Foveated (this project) instead of Varjo's own implementation?**
+**[2] Why using Quad-Views-Foveated (this project) instead of Pimax/Somnium/Varjo's own implementation?**
 
-Both _Quad-Views-Foveated_ and the platform software for Varjo and Somnium provide similar functionality, however _Quad-Views-Foveated_ has advantages over the other implementations:
+Both _Quad-Views-Foveated_ and the platform software for Pimax, Somnium and Varjo provide similar functionality, however _Quad-Views-Foveated_ has advantages over the other implementations:
 - It allows the peripheral/focus resolutions to be fully customized; 
 - It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki);
 - It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
