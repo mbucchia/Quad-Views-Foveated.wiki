@@ -68,6 +68,8 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | |
 | Samsung Galaxy XR | Galaxy Link | No | |
+[ [Somnium VR1](../wiki/Somnium-VR1) | Somnium OpenXR | Yes | |
+[ [Somnium VR1](../wiki/Somnium-VR1) | SteamVR OpenXR | Yes | |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [2] |
@@ -149,15 +151,17 @@ Run the installer and follow the instructions to complete the installation.
 
 Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
+- [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e)
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
-- [Play For Dream MR](../wiki/Play-For-Dream-MR)
-- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
 - [Pimax Crystal](../wiki/Pimax-Crystal)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
+- [Play For Dream MR](../wiki/Play-For-Dream-MR)
+- [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
+- [Somnium VR1](../wiki/Somnium-VR1)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
-- [PlayStation VR2](../wiki/PlayStation-VR2)
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
 
