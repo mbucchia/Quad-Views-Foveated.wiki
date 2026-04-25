@@ -68,9 +68,9 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | |
 | Samsung Galaxy XR | Galaxy Link | No | |
-| [Steam Frame](../wiki/Steam-Frame) | Steam Link | Yes | |
 | [Somnium VR1](../wiki/Somnium-VR1) | Somnium OpenXR | Yes | You may also use Somnium's own implementation of quad views (included in VR tool) [2] |
 | [Somnium VR1](../wiki/Somnium-VR1) | SteamVR OpenXR | Yes | |
+| [Valve Steam Frame](../wiki/Valve-Steam-Frame) | Steam Link | Yes | |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [2] |
@@ -160,8 +160,8 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Play For Dream MR](../wiki/Play-For-Dream-MR)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
-- [Steam Frame](../wiki/Steam-Frame)
 - [Somnium VR1](../wiki/Somnium-VR1)
+- [Valve Steam Frame](../wiki/Valve-Steam-Frame)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 
