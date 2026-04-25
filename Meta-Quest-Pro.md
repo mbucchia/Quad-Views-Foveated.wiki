@@ -44,6 +44,12 @@
 
 # If you use Steam Link
 
+## On the PC
+
+- Open SteamVR Settings, then head to 'Steam Link' and toggle on 'Share eye tracking data to other apps on this PC'.
+
+  ![image](https://github.com/user-attachments/assets/f84eea9f-1ab2-4a95-ae29-694a206a02b7)
+
 ## On the headset
 
 - Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
