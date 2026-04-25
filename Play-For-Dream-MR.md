@@ -7,6 +7,8 @@
 
 # If you use Virtual Desktop...
 
+## On the headset
+
 - Ensure that eye tracking is enabled on your Play For Dream, and you have performed calibration. Go to 'Settings' -> 'Interaction' -> 'Eye Control'. Toggle 'Eye Tracking' on. Return to 'Interaction' and select 'Calibrate Eye & Hand Tracking'.
 
   ![image](https://github.com/user-attachments/assets/dd6ffa40-4951-4d37-98d0-8474ab6a965c)
@@ -20,6 +22,12 @@
   ![image](https://github.com/user-attachments/assets/f3391dc8-9b20-4698-9d0e-58b6cef0e0ec)
 
 # If you use Steam Link
+
+## On the PC
+
+- Open SteamVR Settings, then head to 'Steam Link' and toggle on 'Share eye tracking data to other apps on this PC'.
+
+  ![image](https://github.com/user-attachments/assets/4fbacf89-9b72-4963-a0f6-5134977210ac)
 
 ## On the headset
 
