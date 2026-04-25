@@ -62,12 +62,13 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Pimax 5K/8K (w/ Droolon Pi1) | SteamVR OpenXR | No | |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | SteamVR with Virtual Desktop | Yes | |
-| Play For Dream MR | SteamLink | Yes | |
+| [Play For Dream MR](../wiki/Play-For-Dream-MR) | Steam Link | Yes | |
 | Play For Dream MR | PCVR Stream | No | |
 | [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR OpenXR | Yes | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | |
 | Samsung Galaxy XR | Galaxy Link | No | |
+| [Steam Frame](../wiki/Steam-Frame) | Steam Link | Yes | |
 | [Somnium VR1](../wiki/Somnium-VR1) | Somnium OpenXR | Yes | You may also use Somnium's own implementation of quad views (included in VR tool) [2] |
 | [Somnium VR1](../wiki/Somnium-VR1) | SteamVR OpenXR | Yes | |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
@@ -159,6 +160,7 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Play For Dream MR](../wiki/Play-For-Dream-MR)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
+- [Steam Frame](../wiki/Steam-Frame)
 - [Somnium VR1](../wiki/Somnium-VR1)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
