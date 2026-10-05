@@ -2,7 +2,7 @@
 
 # On the Steam Frame
 
-Open SteamVR Settings, then head to 'General' and make sure 'Eye Tracking' is turned on.
+- Open SteamVR Settings, then head to 'General' and make sure 'Eye Tracking' is turned on.
 
   ![image](https://github.com/user-attachments/assets/3991ab0a-dd00-4d4d-8a2e-24dbf7e60725)
 
