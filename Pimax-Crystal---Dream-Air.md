@@ -4,6 +4,7 @@
 
 - [With Pimax Play OpenXR](#if-you-use-pimax-play-openxr)
 - [With PimaxXR](#if-you-use-pimaxxr)
+- [With Sboys 3 + SteamVR](#if-you-use-sboys3)
 - [With SteamVR](#if-you-use-steamvr-openxr)
 
 # In Pimax Client
@@ -22,6 +23,10 @@
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/78d24c1d-5868-40d5-96b2-ad9a4861ea58)
 
+# If you use Sboys 3...
+
+- You don't need to do anything else.
+
 # If you use SteamVR OpenXR...
 
-- Follow the instructions to install [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki).
+- Follow the instructions to install [Pimax-EyeTracker-SteamVR](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/releases/latest).
