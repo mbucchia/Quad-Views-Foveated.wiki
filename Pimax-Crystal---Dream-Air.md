@@ -4,7 +4,7 @@
 
 - [With Pimax Play OpenXR](#if-you-use-pimax-play-openxr)
 - [With PimaxXR](#if-you-use-pimaxxr)
-- [With Sboys 3 + SteamVR](#if-you-use-sboys3)
+- [With Sboys 3 + SteamVR](#if-you-use-sboys-3)
 - [With SteamVR](#if-you-use-steamvr-openxr)
 
 # In Pimax Client
