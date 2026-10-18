@@ -54,11 +54,11 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Steam Link | Yes | |
 | Meta Quest Pro | SteamVR with Oculus Link | No [1] | |
 | Pico Neo Pro 3/4 | SteamVR OpenXR | No | |
-| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
-| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
-| [Pimax Crystal](../wiki/Pimax-Crystal) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
+| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
+| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
+| [Pimax Crystal](../wiki/Pimax-Crystal---Dream-Air) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | Pimax Crystal Super | PimaxXR | No | PimaxXR is too old and lacks Crystal Super support |
-| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal) | SteamVR OpenXR | Yes | Requires [Pimax-EyeTracker-SteamVR](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/releases/latest) |
+| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | Requires [Pimax-EyeTracker-SteamVR](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/releases/latest) |
 | [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | Pimax 5K/8K (w/ Droolon Pi1) | SteamVR OpenXR | No | |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
@@ -157,7 +157,8 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
 - [PlayStation VR2](../wiki/PlayStation-VR2)
-- [Pimax Crystal](../wiki/Pimax-Crystal)
+- [Pimax Dream Air/ Dream Air SE](../wiki/Pimax-Crystal---Dream-Air)
+- [Pimax Crystal / Crystal Super](../wiki/Pimax-Crystal---Dream-Air)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Play For Dream MR](../wiki/Play-For-Dream-MR)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
