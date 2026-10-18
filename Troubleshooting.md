@@ -46,15 +46,19 @@ The blob above can be used to troubleshoot loading and parsing of your configura
 
 The lines above confirm that eye tracking can be used on your headset. If you do not see that, click the link below corresponding to your headset for instructions on using eye tracking.
 
+- [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e)
+- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
+- [Pimax Dream Air / Dream Air SE](../wiki/Pimax-Crystal---Dream-Air)
+- [Pimax Crystal / Crystal Super](../wiki/Pimax-Crystal---Dream-Air)
+- [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Play For Dream MR](../wiki/Play-For-Dream-MR)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
-- [Pimax Crystal](../wiki/Pimax-Crystal)
-- [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
+- [Somnium VR1](../wiki/Somnium-VR1)
+- [Valve Steam Frame](../wiki/Valve-Steam-Frame)
 - [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
-- [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
-- [PlayStation VR2](../wiki/PlayStation-VR2)
 
 ```
 2023-06-18 00:53:06 +0100: Recommended peripheral resolution: 1113x1145 (0.400x density)
