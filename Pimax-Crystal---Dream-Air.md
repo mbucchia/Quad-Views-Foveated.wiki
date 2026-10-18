@@ -1,4 +1,4 @@
-**In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Pimax Crystal!**
+**In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Pimax Crystal or Pimax Dream Air!**
 
 **THE INSTRUCTIONS BELOW ARE DIFFERENT FOR STEAMVR AND PIMAXXR - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
 
@@ -8,7 +8,7 @@
 
 # In Pimax Client
 
-- Ensure that eye tracking is enabled on your Crystal, and you have performed calibration. These settings can be found in the _Pimax Client_, under 'Device Settings'. In the 'Device' tab, make sure that 'Eye Tracking' is enabled and use the 'Calibration' button to perform the calibration if needed.
+- Ensure that eye tracking is enabled on your headset, and you have performed calibration. These settings can be found in the _Pimax Client_, under 'Device Settings'. In the 'Device' tab, make sure that 'Eye Tracking' is enabled and use the 'Calibration' button to perform the calibration if needed.
 
    ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/8f8d2c53-2eb5-4b4f-b215-2fde7fdcc570)
 
