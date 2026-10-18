@@ -55,11 +55,16 @@ Before installing, check the compatibility tables below for both hardware and ap
 | Meta Quest Pro | SteamVR with Oculus Link | No [1] | |
 | Pico Neo Pro 3/4 | SteamVR OpenXR | No | |
 | [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
+| Pimax Dream Air/Dream Air SE | PimaxXR | No | PimaxXR is too old and lacks Dream Air support |
+| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | Sboys 3 with SteamVR OpenXR | Yes | |
+| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | Requires [Pimax-EyeTracker-SteamVR](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/releases/latest) |
 | [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
 | [Pimax Crystal](../wiki/Pimax-Crystal---Dream-Air) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | Pimax Crystal Super | PimaxXR | No | PimaxXR is too old and lacks Crystal Super support |
+| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | Sboys 3 with SteamVR OpenXR | Yes | |
 | [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | Requires [Pimax-EyeTracker-SteamVR](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/releases/latest) |
 | [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
+| Pimax 5K/8K (w/ Droolon Pi1) | Sboys3 with SteamVR OpenXR | No | |
 | Pimax 5K/8K (w/ Droolon Pi1) | SteamVR OpenXR | No | |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | SteamVR with Virtual Desktop | Yes | |
