@@ -1,31 +1,28 @@
 # Foveated Rendering via Quad Views
 
-> [!WARNING]
-> IF YOU ARE READING THIS IN 2025 OR AFTER - THIS TOOL IS CAUSING ISSUE WITH MODERN UNREAL ENGINE D3D12 GAMES.
-> 
-> There are versions of Unreal Engine that **incorrectly** enable Quad Views without game developer's knowledge. Without the ability to QA their games with Quad Views (because most developers are not aware of what OpenXR Quad Views is), these developers will release games that completely break with Quad-Views-Foveated.
-> 
-> This will manifest with a hang or a black screen, with the log reading (see [[Troubleshooting]]):<br>
->   ```2025-12-06 12:31:32 -0800: Session is using an unsupported graphics API```<br>
->   ```2025-12-06 12:31:32 -0800: xrBeginSession failed with XR_ERROR_VIEW_CONFIGURATION_TYPE_UNSUPPORTED```
-> 
-> Avoid this problems by disabling Quad-Views-Foveated or using the configuration file to `unadvertise` with certain apps (see [[Advanced Configuration]]).
+> [!NOTE]
+> Version 2.0 now supports Direct3D 12 and will release in late December.
 
 In layperson's terms:
 
 This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Steam Frame, Pimax Crystal/Dream Air, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR. If your headset does not embed an eye tracking device, you will be getting Fixed Foveated Rendering instead.
 
-**THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.** This software can only be used with applications that implement [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F).
+**THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.**
 
-In technical terms:
-
-This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering) to be used on platforms that do not typically support those extensions. It composes each quad view projection layer into a stereo projection layer, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
-
-Read more about it: [What is Quad Views rendering?](wiki/What-is-Quad-Views-rendering%3F).
+- This software can only be used with applications that implement quad views rendering with assistance from the OpenXR runtime.
+- Some modern implementations of quad views rendering, like the one in Microsoft Flight Simulator 2024 or iRacing, do not leverage OpenXR helpers, and implement everything in the game engine (and therefore do not leverage this tool).
 
 DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
 
-##### Table of Contents
+## Overview for developers
+
+This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_quad_views) and optionally [`XR_VARJO_foveated_rendering`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_VARJO_foveated_rendering), or with the OpenXR 1.1 [`XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO_WITH_FOVEATED_INSET`](https://registry.khronos.org/OpenXR/specs/1.1/html/xrspec.html#XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO_WITH_FOVEATED_INSET) view configuration, to be used on platforms that do not typically support them. It composes each quad view projection layer into a stereo projection layer, and uses the eye tracking support on the device to make the inner projection views follow the eye gaze.
+
+Read more about it: [What is Quad Views rendering?](wiki/What-is-Quad-Views-rendering%3F).
+
+You may embed this project in your application as an [implicit OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.1/loader.html#implicit-vs-explicit-api-layers).
+
+# Table of Contents
 
 1. [Compatibility](#compatibility)
 1. [Setup](#setup)
@@ -42,6 +39,8 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 ### Headsets with Eye Tracking
 
+<details>
+<summary>Click to expand</summary>
 | Headset | I use... | Support eye tracking? | Notes |
 | --- | --- | --- | --- |
 | [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e) | SteamVR OpenXR | Yes | |
@@ -57,12 +56,12 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
 | Pimax Dream Air/Dream Air SE | PimaxXR | No | PimaxXR is too old and lacks Dream Air support |
 | [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | [Sboys 3](https://github.com/sboys3/CustomHeadsetOpenVR) with SteamVR OpenXR | Yes | |
-| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | Requires [Pimax-EyeTracker-SteamVR](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/releases/latest) |
+| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | |
 | [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
 | [Pimax Crystal](../wiki/Pimax-Crystal---Dream-Air) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | Pimax Crystal Super | PimaxXR | No | PimaxXR is too old and lacks Crystal Super support |
 | [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | [Sboys3](https://github.com/sboys3/CustomHeadsetOpenVR) 3 with SteamVR OpenXR | Yes | |
-| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | Requires [Pimax-EyeTracker-SteamVR](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/releases/latest) |
+| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | |
 | [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
 | Pimax 5K/8K (w/ Droolon Pi1) | [Sboys3](https://github.com/sboys3/CustomHeadsetOpenVR) with SteamVR OpenXR | No | |
 | Pimax 5K/8K (w/ Droolon Pi1) | SteamVR OpenXR | No | |
@@ -78,9 +77,9 @@ Before installing, check the compatibility tables below for both hardware and ap
 | [Somnium VR1](../wiki/Somnium-VR1) | SteamVR OpenXR | Yes | |
 | [Valve Steam Frame](../wiki/Valve-Steam-Frame) | Steam Link | Yes | |
 | [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
-| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [Varjo-EyeTracker-SteamVR](https://github.com/mbucchia/Varjo-EyeTracker-SteamVR/releases/latest) |
 | [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [2] |
-| [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [Varjo-EyeTracker-SteamVR](https://github.com/mbucchia/Varjo-EyeTracker-SteamVR/releases/latest) |
 | [Vive Pro Eye](../wiki/Vive-Pro-Eye) | SteamVR OpenXR | Yes | Requires [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) |
 
 [1] Support in SteamVR for Oculus would require Oculus to provide a public OVR API to retrieve eye tracking data, which they currently do not offer.
@@ -92,9 +91,12 @@ Both _Quad-Views-Foveated_ and the platform software for Pimax, Somnium and Varj
 - It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki);
 - It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
 - It provides customizable transition (alpha-blending) from the focus region to the peripheral region.
+</details>
 
 ### Headsets without Eye Tracking
 
+<details>
+<summary>Click to expand</summary>
 The program will operate **in Fixed Foveated Rendering mode**.
 
 | Headset | Tested? |
@@ -112,33 +114,18 @@ The program will operate **in Fixed Foveated Rendering mode**.
 | Pimax 4K/5K/8K | Yes |
 | Pimax Crystal Light | Yes |
 | Valve Index | Yes | |
+</details>
 
 ## GPU compatibility
 
-This software works with any GPU. Unlike the more traditional foveated rendering techniques based on Variable Rate Shading (VRS) and requiring Nvidia cards, the quad views method works with any GPU.
+This software works with any GPU. Unlike the more traditional foveated rendering techniques based on Variable Rate Shading (VRS) and limited to Nvidia cards for Direct3D 11 games, the quad views method works with any GPU.
 
 ## Application compatibility
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
-| DCS World | Yes | Must use OpenXR; See [application notes](#dcs-world) below for quirks |
-| Pavlov VR | Yes | Nothing special - works out-of-the-box |
-
-Other OpenXR tools are supported as well. List of what is known to work or not work so far:
-
-| Application | Supported? | Notes |
-| --- | --- | --- |
-| OpenKneeboard | Yes | |
-| Hand Tracking Cockpit Clicking | Yes | |
-| OpenXR OBSMirror | Yes | |
-| XRNeckSafer | Yes |  |
-| OpenXR-MotionCompensation | Yes | |
-
-Note that the order of loading of the API layers often matter. Please use [OpenXR-API-Layers-GUI](https://github.com/fredemmott/OpenXR-API-Layers-GUI/releases/latest) to reorganize API layer in a convenient way!
-
-### DCS World
-
-See the very specific instructions [[DCS World]].
+| [[DCS World]] | Yes | |
+| Pavlov VR | Yes | |
 
 # Setup
 
@@ -173,10 +160,6 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
-
-You may watch [Str\]\[kerTV](https://www.youtube.com/@StrIIker-TV)'s tutorial video for a visual walkthrough for Digital Combat Simulator:
-
-  [![Watch the video](https://img.youtube.com/vi/NZVp7Ya1GZM/hqdefault.jpg)](https://youtu.be/NZVp7Ya1GZM)
 
 ## Temporarily disabling
 
