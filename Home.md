@@ -184,7 +184,7 @@ Please refer to [this page](../wiki/Advanced-Configuration) for advanced configu
 
 # Troubleshooting
 
-Please refer to [this page](../wiki/Troubleshooting) for troubleshooting issues.
+The most common issue is incompatibility with other 3rd party tools (OpenXR API layer). Please use [OpenXR-API-Layers-GUI](https://github.com/fredemmott/OpenXR-API-Layers-GUI/releases/latest) to disable other OpenXR API layers and identify the incompatibility.
 
 # Special thanks
 
