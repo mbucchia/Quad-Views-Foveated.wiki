@@ -124,7 +124,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 
 | Application | Supported? | Notes |
 | --- | --- | --- |
-| [[DCS World]] | Yes | |
+| [[DCS World]] | Yes | In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.<br>Disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering. |
 | Pavlov VR | Yes | |
 
 # Setup
