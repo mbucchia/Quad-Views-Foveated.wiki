@@ -20,7 +20,7 @@ This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https:/
 
 Read more about it: [What is Quad Views rendering?](wiki/What-is-Quad-Views-rendering%3F).
 
-You may embed this project in your application as an [implicit OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.1/loader.html#implicit-vs-explicit-api-layers).
+You may embed this project in your application as an [explicit OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.1/loader.html#implicit-vs-explicit-api-layers).
 
 # Table of Contents
 
