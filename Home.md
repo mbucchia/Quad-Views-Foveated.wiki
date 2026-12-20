@@ -129,6 +129,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 | --- | --- |
 | Assetto Corsa EVO | In 'Settings' > 'Video' > 'VR', turn on 'Eye-Tracked Foveated Rendering' and 'Quad Views Rendering'. |
 | [[DCS World]] | In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.<br>Disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering. |
+| Kayak VR: Mirare | Requires launch option `-hmd=openxr` (in the game Properties).
 | Metro: Awakening | Minor issue: non-foveated region is bogus during loading screens. |
 | Of Lies and Rain | |
 | Pavlov VR | |
@@ -138,6 +139,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 | The Midnight Walk | |
 | VAIL | |
 | Wandering in Space VR | |
+| Whitewater VR: Extreme Kayaking Adventure | |
 
 If you find a game using Quad Views and working well, please let us know by filing an [issue](../issues).
 
@@ -149,6 +151,7 @@ For these games, you *may* want to [Disable quad views](#disabling-quad-views), 
 | --- | --- |
 | Alien: Rogue Incursion | Playable: some lighting effects are visible in the foveated/non-foveated transition. |
 | Grimlord | Severe: brightness between the foveated/non-foveated regions is significantly off. |
+| Myst | Playable: brightness between the foveated/non-foveated regions is mildly off. |
 
 If you find a game using Quad Views and having issues, please let us know by filing an [issue](../issues).
 
