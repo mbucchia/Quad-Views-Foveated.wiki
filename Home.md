@@ -137,7 +137,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 | VAIL | |
 | Wandering in Space VR | |
 
-If you find a game using Quad Views and working well, please let us know by filing an [issue](../../issues).
+If you find a game using Quad Views and working well, please let us know by filing an [issue](../issues).
 
 #### Games having issues
 
@@ -148,7 +148,7 @@ For these games, you *may* want to [Disable quad views](#disabling-quad-views), 
 | Alien: Rogue Incursion | Playable: some lighting effects are visible in the foveated/non-foveated transition. |
 | Grimlord | Severe: brightness between the foveated/non-foveated regions is significantly off. |
 
-If you find a game using Quad Views and having issues, please let us know by filing an [issue](../../issues).
+If you find a game using Quad Views and having issues, please let us know by filing an [issue](../issues).
 
 #### Games unplayable
 
@@ -159,7 +159,7 @@ For these games, you will want to [Disable quad views](#disabling-quad-views).
 | EXD - Extra Dimensional | Foveated region is not rendered. |
 | Into The Radius 2 | Geometry culling is incorrect - some objects, parts of meshes, do not appear. |
 
-If you find a game using Quad Views and having issues, please let us know by filing an [issue](../../issues).
+If you find a game using Quad Views and having issues, please let us know by filing an [issue](../issues).
 
 #### Special Notes
 
