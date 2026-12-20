@@ -98,6 +98,7 @@ Both _Quad-Views-Foveated_ and the platform software for Pimax, Somnium and Varj
 
 <details>
 <summary>Click to expand</summary>
+
 The program will operate **in Fixed Foveated Rendering mode**.
 
 | Headset | Tested? |
