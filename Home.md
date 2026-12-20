@@ -1,7 +1,7 @@
 # Foveated Rendering via Quad Views
 
 > [!NOTE]
-> Version 2.0 now supports Direct3D 12 and will release in late December.
+> Version 2.0 now supports Direct3D 12 (no more crashes with Unreal Engine 5 games!) and comes with its own User Interface to manage settings.
 
 In layperson's terms:
 
@@ -126,15 +126,36 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 
 #### Games that work great
 
-| Application | Supported? | Notes |
-| --- | --- | --- |
-| [[DCS World]] | Yes | In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.<br>Disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering. |
-| Pavlov VR | Yes | |
+| Application | Notes |
+| --- | --- |
+| [[DCS World]] | In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.<br>Disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering. |
+| Metro: Awakening | Minor issue: non-foveated region is bogus during loading screens. |
+| Of Lies and Rain | |
+| Pavlov VR | |
+| Riven | |
+| Skydance's BEHEMOTH | |
+| The 7th Guest VR | |
+| The Midnight Walk | |
+| VAIL | |
+| Wandering in Space VR | |
 
 #### Games having issues
 
+For these games, you *may* want to [Disable quad views](#disabling-quad-views), but give them a try first to see whether you can handle the known issue instead.
+
 | Application | Notes |
 | --- | --- |
+| Alien: Rogue Incursion | Playable: some lighting effects are visible in the foveated/non-foveated transition. |
+| Grimlord | Severe: brightness between the foveated/non-foveated regions is significantly off. |
+
+#### Games unplayable
+
+For these games, you will want to [Disable quad views](#disabling-quad-views).
+
+| Application | Notes |
+| --- | --- |
+| EXD - Extra Dimensional | Foveated region is not rendered. |
+| Into The Radius 2 | Geometry culling is incorrect - some objects, parts of meshes, do not appear. |
 
 #### Special Notes
 
@@ -147,15 +168,7 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 
 ## Download & installation
 
-**PLEASE DO NOT HOTLINK TO THE DOWNLOAD LINK BELOW - INSTEAD LINK TO THIS PAGE THAT COMES WITH BOTH THE DOWNLOAD LINK AND ALL THE NECESSARY INSTRUCTIONS! THANK YOU**
-
-**YOU MUST COMPLETE ALL THE STEPS BELOW - IN ADDITION TO INSTALLING THE TOOL, YOU MUST FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR HEADSET AND SPECIFIC TO YOUR APPLICATION (IF ANY)**
-
-**Quick download link:** [Quad-Views-Foveated-1.1.3.msi](https://github.com/mbucchia/Quad-Views-Foveated/releases/download/1.1.3/Quad-Views-Foveated-1.1.3.msi)
-
-Download the latest version from the [Releases page](https://github.com/mbucchia/Quad-Views-Foveated/releases). Find the installer program under **Assets**, file `Quad-Views-Foveated-<version>.msi`.
-
-You might need to install the latest [Visual C++ Redistributable](https://aka.ms/vs/17/release/vc_redist.x64.exe).
+**Quick download link:** [Latest version](https://github.com/mbucchia/Quad-Views-Foveated/releases/latest)
 
 Run the installer and follow the instructions to complete the installation.
 
@@ -181,13 +194,33 @@ Take a look at [additional notes](#application-compatibility) **specific to your
 
 You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Quad-Views-Foveated' from there.
 
-![image](https://user-images.githubusercontent.com/69611560/254175053-70e971ca-5d28-4876-aa92-2abf390270d6.png)
+<img width="800" alt="Add or remove programs" src="https://user-images.githubusercontent.com/69611560/254175053-70e971ca-5d28-4876-aa92-2abf390270d6.png" />
 
-# Configuration
+## Opening the Quad-Views-Foveated user interface
 
-**The default configuration should be sufficient for most users.** You probably do not need to modify the configuration file.
+Open the Start Menu and navigate to 'Quad-Views-Foveated'.
 
-Please refer to [this page](../wiki/Advanced-Configuration) for advanced configuration.
+<img width="800" alt="Start Menu, search Quad-Views-Foveated" src="https://github.com/user-attachments/assets/8ce0594c-7ab3-4b16-a298-c841bf673ab7" />
+
+Here is a quick overview of the User Interface:
+
+(1) The currently running (or previously running) game is listed. It is the **Windows executable name** of the application, sometimes, it can be a little cryptic to decode.
+
+(2) Whether the game is actually leveraging Quad Views for foveated rendering.
+
+(3). Whether eye tracking is available to use dynamic foveated rendering.
+
+Settings can be changed, but most of them **require restarting the game.**.
+
+<img width="800" alt="Overview of the application" src="https://github.com/user-attachments/assets/62929889-ae98-4cef-b977-2abcc948a529" />
+
+When a game is not using Quad Views, the settings will remain disabled.
+
+<img width="800" alt="Application running in Stereo Mode" src="https://github.com/user-attachments/assets/c705a757-2fe0-4ae8-af65-90973b213669" />
+
+# Disabling Quad Views
+
+
 
 # Troubleshooting
 
