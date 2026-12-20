@@ -2,10 +2,9 @@
 
 **THE INSTRUCTIONS BELOW ARE DIFFERENT FOR STEAMVR AND PIMAXXR - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
 
-- [With Pimax Play OpenXR](#if-you-use-pimax-play-openxr)
+- [With Pimax Play OpenXR or Pimax Play SteamVR](#if-you-use-pimax-play-openxr-or-pimax-play-steamvr)
 - [With PimaxXR](#if-you-use-pimaxxr)
 - [With Sboys 3 + SteamVR](#if-you-use-sboys-3)
-- [With SteamVR](#if-you-use-steamvr-openxr)
 
 # In Pimax Client
 
@@ -13,7 +12,7 @@
 
    ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/8f8d2c53-2eb5-4b4f-b215-2fde7fdcc570)
 
-# If you use Pimax Play OpenXR...
+# If you use Pimax Play OpenXR or Pimax Play SteamVR...
 
 - You don't need to do anything else.
 
