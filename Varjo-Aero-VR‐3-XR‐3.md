@@ -23,4 +23,4 @@ If you have been referring to Varjo's [Getting the perfect image quality](https:
 
 # If you use SteamVR OpenXR...
 
-- Follow the instructions to install [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki).
+- Follow the instructions to install [Varjo-EyeTracker-SteamVR](https://github.com/mbucchia/Varjo-EyeTracker-SteamVR/releases/latest).
