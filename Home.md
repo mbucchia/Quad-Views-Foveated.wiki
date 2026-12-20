@@ -26,6 +26,7 @@ You may embed this project in your application as an [explicit OpenXR API layer]
 1. [Compatibility](#compatibility)
 1. [Setup](#setup)
 1. [Troubleshooting](#troubleshooting)
+1. [Understanding the trade-offs of Quad Views](#understanding-the-trade-offs-of-quad-views)
 1. [Special thanks](#special-thanks)
 1. [Donate](#donate)
 
@@ -246,7 +247,7 @@ Additionally, you may completely disable Quad Views system-wide: no code will be
 
 The layer can be re-enabled at any time once the button shows "Enable Layer".
 
-## Understanding the trade-offs of Quad Views
+# Understanding the trade-offs of Quad Views
 
 Like other foveated rendering techniques, Quad Views is only effective at reducing the work done by your GPU. If a game is limited by CPU (meaning that the work it does on the CPU is heavier and takes longer than the work done on the GPU), then foveated rendering will not help with performance.
 
