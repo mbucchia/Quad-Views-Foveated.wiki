@@ -168,6 +168,7 @@ If you find a game using Quad Views and having issues, please let us know by fil
 | --- | --- |
 | Microsoft Flight Simulator 2024 | This game **does not use** OpenXR Quad Views, but instead implement their own flavor in-engine.<br>The Quad-Views-Foveated tool and settings **are not used**. |
 | iRacing | This game **does not use** OpenXR Quad Views, but instead implement their own flavor in-engine.<br>The Quad-Views-Foveated tool and settings **are not used**. |
+| Richard Burns Rally | This game ships its own fork of Quad-Views-Foveated, meaning that you do not need the Quad-Views-Foveated tool. |
 
 # Setup
 
