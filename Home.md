@@ -3,16 +3,15 @@
 > [!NOTE]
 > Version 2.0 now supports Direct3D 12 (no more crashes with Unreal Engine 5 games!) and comes with its own User Interface to manage settings.
 
-In layperson's terms:
-
 This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Steam Frame, Pimax Crystal/Dream Air, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR. If your headset does not embed an eye tracking device, you will be getting Fixed Foveated Rendering instead.
 
 **THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.**
 
-- This software can only be used with applications that implement quad views rendering with assistance from the OpenXR runtime.
-- Some modern implementations of quad views rendering, like the one in Microsoft Flight Simulator 2024 or iRacing, do not leverage OpenXR helpers, and implement everything in the game engine (and therefore do not leverage this tool).
+This software can only be used with applications that implement quad views rendering with assistance from the OpenXR runtime.
 
-DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
+Some modern implementations of quad views rendering, like the one in Microsoft Flight Simulator 2024 or iRacing, do not leverage OpenXR helpers, and implement everything in the game engine (and therefore do not leverage this tool).
+
+> DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
 
 ## Overview for developers
 
@@ -26,7 +25,6 @@ You may embed this project in your application as an [explicit OpenXR API layer]
 
 1. [Compatibility](#compatibility)
 1. [Setup](#setup)
-1. [Configuration](#configuration)
 1. [Troubleshooting](#troubleshooting)
 1. [Special thanks](#special-thanks)
 1. [Donate](#donate)
@@ -220,11 +218,27 @@ When a game is not using Quad Views, the settings will remain disabled.
 
 # Disabling Quad Views
 
+Some games will not render correctly when Quad Views is enabled. Most often, the foveated region will appear as a black square, or there will be significant visual artifacts in the foveated region, or between the foveated and non-foveated region.
 
+<img width="600" alt="Bad rendering with quad views" src="https://github.com/user-attachments/assets/6769863a-5094-4c12-84a9-64874f96466d" /><br>_Image courtesy of Varjo._
+
+You may disable Quad Views for one application at a time from the User Interface:
+
+<img width="800" alt="Disable Quad Views for the current game" src="https://github.com/user-attachments/assets/f01dbbf3-d81c-492a-bda8-b1f49da3726b" />
+
+Upon restarting the game, you can verify that Quad Views is no longer user:
+
+<img width="800" alt="Application is using stereo instead of Quad Views" src="https://github.com/user-attachments/assets/02004b24-11b9-4cc0-afc7-5faf21720c24" />
 
 # Troubleshooting
 
 The most common issue is incompatibility with other 3rd party tools (OpenXR API layer). Please use [OpenXR-API-Layers-GUI](https://github.com/fredemmott/OpenXR-API-Layers-GUI/releases/latest) to disable other OpenXR API layers and identify the incompatibility.
+
+Additionally, you may completely disable Quad Views system-wide: no code will be loaded in your games, which is as effective as completely uninstalling the application.
+
+<img width="800" alt="Disable the layer" src="https://github.com/user-attachments/assets/3061ff80-a486-4ef7-b488-5966b8cae7f9" />
+
+The layer can be re-enable at any time once the button shows "Enable Layer".
 
 # Special thanks
 
