@@ -124,10 +124,24 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 
 ## Application compatibility
 
+#### Games that work great
+
 | Application | Supported? | Notes |
 | --- | --- | --- |
 | [[DCS World]] | Yes | In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.<br>Disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering. |
 | Pavlov VR | Yes | |
+
+#### Games having issues
+
+| Application | Notes |
+| --- | --- |
+
+#### Special Notes
+
+| Application | Notes |
+| --- | --- |
+| Microsoft Flight Simulator 2024 | This game **does not use** OpenXR Quad Views, but instead implement their own flavor in-engine.<br>The Quad-Views-Foveated tool and settings **are not used**. |
+| iRacing | This game **does not use** OpenXR Quad Views, but instead implement their own flavor in-engine.<br>The Quad-Views-Foveated tool and settings **are not used**. |
 
 # Setup
 
