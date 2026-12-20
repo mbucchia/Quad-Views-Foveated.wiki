@@ -20,7 +20,7 @@ This software enables OpenXR apps developed with [`XR_VARJO_quad_views`](https:/
 
 Read more about it: [What is Quad Views rendering?](wiki/What-is-Quad-Views-rendering%3F).
 
-You may embed this project in your application as an [explicit OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.1/loader.html#implicit-vs-explicit-api-layers).
+You may embed this project in your application as an [explicit OpenXR API layer](https://registry.khronos.org/OpenXR/specs/1.1/loader.html#implicit-vs-explicit-api-layers). See [[Developers: Embedding in your project]] for detailed steps.
 
 # Table of Contents
 
@@ -160,15 +160,6 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [Vive Pro Eye](../wiki/Vive-Pro-Eye)
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
-
-## Temporarily disabling
-
-**THESE STEPS WILL WORK EVEN IF YOU ARE NOT USING OPENXR THROUGH STEAMVR!**
-
-You can temporarily disable (without uninstalling) the software. Open _SteamVR_, then in the 'SteamVR Settings', go to the 'OpenXR' tab, then click 'Manage OpenXR API Layers'. Find the 'Emulate quad views foveation support' entry and toggle it off. You may re-enable it at any point by toggling it back on from the same menu.
-
-![image](https://user-images.githubusercontent.com/69611560/254195867-902a77ac-ce21-40c7-8481-39beb6f64297.png)
-![image](https://user-images.githubusercontent.com/69611560/254179855-23a09a9b-47f5-4cc6-ae3d-29c9de5fb118.png)
 
 ## Removal
 
