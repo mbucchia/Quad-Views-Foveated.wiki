@@ -123,13 +123,17 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 
 ## Application compatibility
 
-#### Games that work great
+Let us know about your experience with games not on these lists! Whether the game works great or not, please let us know by filing an [issue](../issues).
+
+### Games that work great
+
+> [!NOTE]
+> These games seem to work great.
 
 | Application | Notes |
 | --- | --- |
 | Assetto Corsa EVO | In 'Settings' > 'Video' > 'VR', turn on 'Eye-Tracked Foveated Rendering' and 'Quad Views Rendering'. |
 | [[DCS World]] | In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.<br>Disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering. |
-| Kayak VR: Mirare | Requires launch option `-hmd=openxr` (in the game Properties).
 | Metro: Awakening | Minor issue: non-foveated region is bogus during loading screens. |
 | Of Lies and Rain | |
 | Pavlov VR | |
@@ -141,11 +145,20 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 | Wandering in Space VR | |
 | Whitewater VR: Extreme Kayaking Adventure | |
 
-If you find a game using Quad Views and working well, please let us know by filing an [issue](../issues).
+### Games that work in non-standard modes
 
-#### Games having issues
+> [!WARNING]
+> These games seem to work great, but require the game to be launched with non-standard options, typically implying that the developer never intended you to run this mode, and have performed no QA in this mode.
 
-For these games, you *may* want to [Disable quad views](#disabling-quad-views), but give them a try first to see whether you can handle the known issue instead.
+| Application | Notes |
+| --- | --- |
+| Kayak VR: Mirage | Requires launch option `-hmd=openxr` (in the game Properties). |
+| Project Wingman | Requires launch option `-vr -hmd=openxr` (in the game Properties). |
+
+### Games having issues
+
+> [!WARNING]
+> For these games, you *may* want to [Disable quad views](#disabling-quad-views), but give them a try first to see whether you can handle the known issue instead.
 
 | Application | Notes |
 | --- | --- |
@@ -153,18 +166,15 @@ For these games, you *may* want to [Disable quad views](#disabling-quad-views), 
 | Grimlord | Severe: brightness between the foveated/non-foveated regions is significantly off. |
 | Myst | Playable: brightness between the foveated/non-foveated regions is mildly off. |
 
-If you find a game using Quad Views and having issues, please let us know by filing an [issue](../issues).
+### Games unplayable
 
-#### Games unplayable
-
-For these games, you will want to [Disable quad views](#disabling-quad-views).
+> [!WARNING]
+> For these games, you will want to [Disable quad views](#disabling-quad-views).
 
 | Application | Notes |
 | --- | --- |
 | EXD - Extra Dimensional | Foveated region is not rendered. |
 | Into The Radius 2 | Geometry culling is incorrect - some objects, parts of meshes, do not appear. |
-
-If you find a game using Quad Views and having issues, please let us know by filing an [issue](../issues).
 
 #### Special Notes
 
