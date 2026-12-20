@@ -208,13 +208,13 @@ Here is a quick overview of the User Interface:
 
 (3). Whether eye tracking is available to use dynamic foveated rendering.
 
-Settings can be changed, but most of them **require restarting the game.**.
+Settings can be changed, but most of them **require restarting the game**.
 
-<img width="800" alt="Overview of the application" src="https://github.com/user-attachments/assets/62929889-ae98-4cef-b977-2abcc948a529" />
+<img width="600" alt="Overview of the application" src="https://github.com/user-attachments/assets/62929889-ae98-4cef-b977-2abcc948a529" />
 
 When a game is not using Quad Views, the settings will remain disabled.
 
-<img width="800" alt="Application running in Stereo Mode" src="https://github.com/user-attachments/assets/c705a757-2fe0-4ae8-af65-90973b213669" />
+<img width="600" alt="Application running in Stereo Mode" src="https://github.com/user-attachments/assets/c705a757-2fe0-4ae8-af65-90973b213669" />
 
 # Disabling Quad Views
 
@@ -224,11 +224,11 @@ Some games will not render correctly when Quad Views is enabled. Most often, the
 
 You may disable Quad Views for one application at a time from the User Interface:
 
-<img width="800" alt="Disable Quad Views for the current game" src="https://github.com/user-attachments/assets/f01dbbf3-d81c-492a-bda8-b1f49da3726b" />
+<img width="600" alt="Disable Quad Views for the current game" src="https://github.com/user-attachments/assets/f01dbbf3-d81c-492a-bda8-b1f49da3726b" />
 
 Upon restarting the game, you can verify that Quad Views is no longer user:
 
-<img width="800" alt="Application is using stereo instead of Quad Views" src="https://github.com/user-attachments/assets/02004b24-11b9-4cc0-afc7-5faf21720c24" />
+<img width="600" alt="Application is using stereo instead of Quad Views" src="https://github.com/user-attachments/assets/02004b24-11b9-4cc0-afc7-5faf21720c24" />
 
 # Troubleshooting
 
@@ -236,9 +236,9 @@ The most common issue is incompatibility with other 3rd party tools (OpenXR API 
 
 Additionally, you may completely disable Quad Views system-wide: no code will be loaded in your games, which is as effective as completely uninstalling the application.
 
-<img width="800" alt="Disable the layer" src="https://github.com/user-attachments/assets/3061ff80-a486-4ef7-b488-5966b8cae7f9" />
+<img width="600" alt="Disable the layer" src="https://github.com/user-attachments/assets/3061ff80-a486-4ef7-b488-5966b8cae7f9" />
 
-The layer can be re-enable at any time once the button shows "Enable Layer".
+The layer can be re-enabled at any time once the button shows "Enable Layer".
 
 # Special thanks
 
