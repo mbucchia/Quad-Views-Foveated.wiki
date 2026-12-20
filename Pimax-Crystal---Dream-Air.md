@@ -25,7 +25,3 @@
 # If you use Sboys 3...
 
 - You don't need to do anything else.
-
-# If you use SteamVR OpenXR...
-
-- Follow the instructions to install [Pimax-EyeTracker-SteamVR](https://github.com/mbucchia/Pimax-EyeTracker-SteamVR/releases/latest).
