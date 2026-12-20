@@ -48,7 +48,7 @@ You may see some [performance measurements](#the-performance) captured will real
 
 There are some limitations to this technique:
 
-- The workload on the CPU may increase as the result of drawing the same geometry twice for the region overlapping the inner and outer views.
+- The workload on the CPU may increase if the game engine naively re-submit the geometry twice for the inner and outer views. This can be alleviated through [view instancing](https://microsoft.github.io/DirectX-Specs/d3d/ViewInstancing.html) (or some of its proprietary forms like [Nvidia Multi-View Rendering](https://developer.nvidia.com/vrworks/graphics/multiview)) or VPRT (Viewport and Render Target) instanced drawing.
 - It is incompatible with several visual effects. Varjo recommends disabling the following effects when doing multi-projection: Automatic/dynamic exposure, Bloom, Vignette, Chromatic aberration, Film grain, Depth of Field, Lens distortion, Motion blur, Panini projection, Screen Space Ambient Occlusion, Screen Space reflection (see [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing)).
 
 # Differences
@@ -110,64 +110,6 @@ With these OpenXR extensions, the application flow now becomes much simpler:
 1. Render the inner views using the projections obtained in 1);
 1. Submit all 4 views at once to the platform.
 
-While Meta has been providing support for some foveated rendering techniques in standalone mode (application running Android on the headset) through the `XR_META_foveation_eye_tracked` extension, they are very far behind on the PCVR front:
-- The Oculus OpenXR runtime does not provide support for these OpenXR extensions;
-- Meta opted to not adopt the universal interface for eye tracking, and is instead using their own interface;
-- The Oculus compositor does not support compositing views with partial FOV ("fovMutable").
-
-This project extends the Oculus OpenXR runtime to expose the quad views and foveated rendering OpenXR extensions just like the Varjo runtime does out-of-the-box.
-
-## Unreal Engine support
-
-The [Varjo Plugin for Unreal Engine](https://developer.varjo.com/docs/unreal/ue5/getting-started-with-unreal5) integrates quad views rendering and foveated rendering, making it very simple to integrate these functionalities in your project:
-
-![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/077bf804-096e-4aa6-8194-391c7ca83f53)<br>
-_Image courtesy of Varjo_
-
-This is the plugin and options that [Pavlov VR](https://www.vankrupt.com/) uses to ship foveated rendering to its users today.
-
-**While it may be counter-intuitive, this support is not specific to Varjo headsets.** Any platform may implement the `XR_VARJO_quad_views` and `XR_VARJO_foveated_rendering` extensions in their OpenXR runtime or add them via 3rd party software (like [_Quad-Views-Foveated_](https://github.com/mbucchia/Quad-Views-Foveated/wiki)) and make applications developed with the Varjo OpenXR plugin work with foveated rendering.
-
-The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views foveated rendering.
-
-## Unity support
-
-Unlike the Varjo plugin for Unreal Engine, the Varjo plugin for Unity does not support OpenXR and cannot leverage OpenXR support for quad views rendering.
-
-However, the base [Unity OpenXR Plugin](https://docs.unity3d.com/Packages/com.unity.xr.openxr@latest/) can do quad views rendering, but that feature is somehow a bit hidden.
-
-After setting up support for OpenXR in your Unity project, create a new project script which instantiates a blank OpenXR feature that requests support for `XR_VARJO_quad_views`. Here is an example of such script:
-
-```cs
-using System;
-using UnityEditor;
-
-#if UNITY_EDITOR
-using UnityEditor.XR.OpenXR.Features;
-#endif
-
-namespace UnityEngine.XR.OpenXR.Features.QuadViews
-{
-    #if UNITY_EDITOR
-    [OpenXRFeature(UiName = "Quad Views",
-        BuildTargetGroups = new []{BuildTargetGroup.Standalone, BuildTargetGroup.WSA},
-        Company = "Unity",
-        Desc = "Enables quad views rendering.",
-        DocumentationLink = "",
-        FeatureId = "com.unity.openxr.features.quadviews",
-        OpenxrExtensionStrings = "XR_VARJO_quad_views",
-        Version = "1")]
-    #endif
-    public class QuadViewsOpenXRFeature : OpenXRFeature
-    {
-    }
-}
-```
-
-You may now go to 'Project Settngs' -> 'XR Plug-in Management' -> 'OpenXR' then under the OpenXR plugin check the new 'Quad Views' feature that the script added.
-
-The developer must be careful with the features and visual effects they use once they enabled quad views foveated rendering. See [Varjo's recommendations](https://developer.varjo.com/docs/get-started/Post-processing) regarding which effects do not play well with quad views foveated rendering.
-
 # This project
 
 ## Motivation
@@ -184,16 +126,16 @@ _Quad-Views-Foveated_ is an [OpenXR API layer](https://registry.khronos.org/Open
 
 The API layer is built on the customizable [_OpenXR-Layer-Template_](https://github.com/mbucchia/OpenXR-Layer-Template) template that accelerates development of experiments and features for OpenXR.
 
-The API layer then implements all functionalities needed by these extensions on top of what the Oculus OpenXR runtime offers. It effectively adds the [`XrViewConfigurationType`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#view_configurations) for quad views rendering (`XR_VIEW_CONFIGURATION_TYPE_PRIMARY_QUAD_VARJO`) and implements all related features for that view configuration, notably:
+The API layer then implements all functionalities needed by these extensions on top of what traditional OpenXR runtimes offers. It effectively adds the [`XrViewConfigurationType`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#view_configurations) for quad views rendering (`XR_VIEW_CONFIGURATION_TYPE_PRIMARY_QUAD_VARJO`) and implements all related features for that view configuration, notably:
 
 - It extends [`xrEnumerateViewConfigurationViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEnumerateViewConfigurationViews) to enumerate the desired resolutions for both sets of views. These resolutions are in turned used by the application to allocate swapchains for the rendering.
-- It sets up eye tracking through the [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) and adapts the "social eye tracking" data to be used to compute the projected eye gaze.
+- It sets up eye tracking through the [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction) and compute the projected eye gaze.
 - It extends [`xrLocateViews()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrLocateViews) to return the projection for all 4 views. It piggybacks on the poses and projections for the `XR_VIEW_CONFIGURATION_TYPE_PRIMARY_STEREO` view configuration, and creates the extra set of projections based on the eye gaze data and user parameters (such as the section of the FOV to render for the inner views).
 - Upon frame submission with [`xrEndFrame()`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#xrEndFrame), it combines the 4 views into a single stereo projection layer, drawing the inner views om top of the outer views.
 
-Due to the lack of support for [`fovMutable`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#_xrviewconfigurationproperties) in the Oculus OpenXR runtime, the API layer must project the inner views into a backbuffer that spans the entire FOV, with the unused regions left transparent. This is done through a simple shader.
+Due to the lack of support for [`fovMutable`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#_xrviewconfigurationproperties) in some OpenXR runtimes (such as the Oculus OpenXR runtime), the API layer must project the inner views into a backbuffer that spans the entire FOV, with the unused regions left transparent. This is done through a simple shader.
 
-Because multiple projection layers may dramatically increase the cost of motion reprojection (ASW) or even disable this capabilities, the API layer draws all views into a single stereo projection layer, rather than submitting two stereo projection layers with the proper alpha-blending configuration.
+Because multiple projection layers may dramatically increase the cost of motion reprojection (Motion Smoothing or ASW) or even disable this capabilities, the API layer draws all views into a single stereo projection layer, rather than submitting two stereo projection layers with the proper alpha-blending configuration.
 
 In addition to these required functionalities, the API layer also implement extra features to improve the experience:
 
@@ -202,16 +144,6 @@ In addition to these required functionalities, the API layer also implement extr
 - [Turbo Mode](https://mbucchia.github.io/OpenXR-Toolkit/other-features.html#turbo-mode), a signature feature from [OpenXR Toolkit](https://mbucchia.github.io/OpenXR-Toolkit/), is integrated. It is not related to foveated rendering, but this tweak to the application frame timing is now very popular and usable with _Quad-Views-Foveated_.
 
 **The end-to-end processing in the API layer to composite the views and apply the various effects is below 200 microseconds on both the CPU and the GPU.** This overhead is basically negligible in comparison to the gains from drawing much less pixels.
-
-## Extensibility
-
-This project currently targets headsets with eye-tracking support via OpenXR, either through the [`XR_EXT_eye_gaze_interaction`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_EXT_eye_gaze_interaction) extension (cross-vendor generalist eye gaze API, supported on Varjo, Pimax and Vive headsets) or the [`XR_FB_eye_tracking_social`](https://registry.khronos.org/OpenXR/specs/1.0/html/xrspec.html#XR_FB_eye_tracking_social) extension (Meta's proprietary extension for social eye tracking, supported on Quest Pro). However the OpenXR quad views/foveated extensions logic, the projection computation and the views composition are all generic and may be used as-is with any OpenXR runtime.
-
-The code to access the eye tracker may be rewritten to support any other eye tracker, the only API to expose to the rest of the API layer is through the `getEyeGaze()` function that returns a unit vector representing the gaze in 3D space, relative to the center of the eyes.
-
-This code, licensed under the very permissive MIT license, can be used to bring the quad views/foveated OpenXR extensions to any device that exposes the headset's eye tracking data on the PC. As a matter of fact, the author has made this project work HP Reverb G2 Omnicept simply by extending the initialization of the eye tracker and the implementation of `getEyeGaze()`, and it took less than 30 minutes to do so.
-
-Note that the API layer only supports Direct3D 11 applications today, but the author may add support for additional graphics API as necessary.
 
 # The case of Digital Combat Simulator (DCS)
 
