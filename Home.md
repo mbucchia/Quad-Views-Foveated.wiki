@@ -246,6 +246,18 @@ Additionally, you may completely disable Quad Views system-wide: no code will be
 
 The layer can be re-enabled at any time once the button shows "Enable Layer".
 
+## Understanding the trade-offs of Quad Views
+
+Like other foveated rendering techniques, Quad Views is only effective at reducing the work done by your GPU. If a game is limited by CPU (meaning that the work it does on the CPU is heavier and takes longer than the work done on the GPU), then foveated rendering will not help with performance.
+
+Additionally, Quad Views will often trade GPU optimizations for increased CPU workload. This means that when using Quad Views, the game will do more work on the CPU than without it. In certain situations, the gains from reduced GPU workload might be offset or cancelled by this added work on the CPU. The game effectively goes from being limited by GPU to being limited by CPU, and no performance gains are recorded (sometimes, a loss of performance is even observed).
+
+This is not inherently an issue with the Quad Views technique, but rather a lack of optimizations in the game engine when drawing the additional views. Games can be optimized for Quad Views: an example is iRacing. While iRacing uses a different flavor of Quad Views that does not use the OpenXR extensions, it also implement true [Multi-View Rendering](https://developer.nvidia.com/vrworks/graphics/multiview), allowing the game to draw the additional views as no CPU cost.
+
+While Quad Views is a great way of doing foveated rendering, it has seen very low adoption by game developers. This means that only a few games properly implement it. Since 2023, we have seen "happy accidents", with developers, primarily using Unreal Engine, unknowingly turning on support for OpenXR Quad Views in their game. In the best case scenario, this is great for users: one more game with foveated rendering! But in many scenarios, the game was never properly designed and tested with Quad Views, and things will break. Most often, the foveated region is just a black void. Often, some post-processing effects or lighting effects are broken, causing severe glitches. For these games, Quad Views support must be disabled in the tool.
+
+Finally, when using Quad Views, most games will not properly display in their mirror window. Unreal Engine, for example, will only display the inner view, which is not suitable for capture and streaming. This is a limitation of the application. Some methods, like OBS Mirror, can still capture the high-fidelity mirror directly from the game VR submission.
+
 # Special thanks
 
 Thanks to my beta testers for helping throughout development and release (in alphabetical order):
