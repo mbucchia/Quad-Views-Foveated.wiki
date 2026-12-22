@@ -142,6 +142,7 @@ Let us know about your experience with games not on these lists! Whether the gam
 | The 7th Guest VR | |
 | The Midnight Walk | |
 | VAIL | |
+| Wanderer: The Fragments of Fate | |
 | Wandering in Space VR | |
 | Whitewater VR: Extreme Kayaking Adventure | |
 
