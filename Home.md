@@ -174,6 +174,7 @@ Let us know about your experience with games not on these lists! Whether the gam
 | Application | Notes |
 | --- | --- |
 | Contractors Showdown: Exfilzone | Blocked by BattlEye. |
+| EA WRC | Foveated region is not rendered. |
 | EXD - Extra Dimensional | Foveated region is not rendered. |
 | Into The Radius 2 | Geometry culling is incorrect - some objects, parts of meshes, do not appear. |
 
