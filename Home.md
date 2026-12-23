@@ -134,6 +134,7 @@ Let us know about your experience with games not on these lists! Whether the gam
 | --- | --- |
 | Assetto Corsa EVO | In 'Settings' > 'Video' > 'VR', turn on 'Eye-Tracked Foveated Rendering' and 'Quad Views Rendering'. |
 | [[DCS World]] | In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.<br>Disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering. |
+| Escape from Hadrian's Wall | |
 | Metro: Awakening | Minor issue: non-foveated region is bogus during loading screens. |
 | Of Lies and Rain | |
 | Pavlov VR | |
