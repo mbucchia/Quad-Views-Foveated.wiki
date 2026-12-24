@@ -3,7 +3,7 @@
 > [!NOTE]
 > Version 2.0 now supports Direct3D 12 (no more crashes with Unreal Engine 5 games!) and comes with its own User Interface to manage settings.
 
-This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Steam Frame, Pimax Crystal/Dream Air, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR. If your headset does not embed an eye tracking device, you will be getting Fixed Foveated Rendering instead.
+This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Steam Frame, Pimax Crystal/Dream Air, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR on Windows. If your headset does not embed an eye tracking device, you will be getting Fixed Foveated Rendering instead.
 
 **THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.**
 
@@ -38,84 +38,30 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 ### Headsets with Eye Tracking
 
-<details>
-<summary>Click to expand</summary>
+Nearly every headset capable of eye tracking is supported:
 
-| Headset | I use... | Support eye tracking? | Notes |
-| --- | --- | --- | --- |
-| [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e) | SteamVR OpenXR | Yes | |
-| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | SteamVR with [Oasis](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | Yes | |
-| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | WMR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
-| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | SteamVR with WMR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus OpenXR | Yes | |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | SteamVR with Virtual Desktop | Yes | |
-| [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Steam Link | Yes | |
-| Meta Quest Pro | SteamVR with Oculus Link | No [1] | |
-| Pico Neo Pro 3/4 | SteamVR OpenXR | No | |
-| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
-| Pimax Dream Air/Dream Air SE | PimaxXR | No | PimaxXR is too old and lacks Dream Air support |
-| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | [Sboys 3](https://github.com/sboys3/CustomHeadsetOpenVR) with SteamVR OpenXR | Yes | |
-| [Pimax Dream Air/Dream Air SE](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | |
-| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | Pimax Play OpenXR | Yes | You may also use Pimax's own implementation of quad views (included in Pimax Play) [2] |
-| [Pimax Crystal](../wiki/Pimax-Crystal---Dream-Air) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
-| Pimax Crystal Super | PimaxXR | No | PimaxXR is too old and lacks Crystal Super support |
-| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | [Sboys3](https://github.com/sboys3/CustomHeadsetOpenVR) 3 with SteamVR OpenXR | Yes | |
-| [Pimax Crystal/Crystal Super](../wiki/Pimax-Crystal---Dream-Air) | SteamVR OpenXR | Yes | |
-| [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1) | [PimaxXR](https://github.com/mbucchia/Pimax-OpenXR/wiki) | Yes | |
-| Pimax 5K/8K (w/ Droolon Pi1) | [Sboys3](https://github.com/sboys3/CustomHeadsetOpenVR) with SteamVR OpenXR | No | |
-| Pimax 5K/8K (w/ Droolon Pi1) | SteamVR OpenXR | No | |
-| [Play For Dream MR](../wiki/Play-For-Dream-MR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
-| [Play For Dream MR](../wiki/Play-For-Dream-MR) | SteamVR with Virtual Desktop | Yes | |
-| [Play For Dream MR](../wiki/Play-For-Dream-MR) | Steam Link | Yes | |
-| Play For Dream MR | PCVR Stream | No | |
-| [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR OpenXR | Yes | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) |
-| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
-| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | |
-| Samsung Galaxy XR | Galaxy Link | No | |
-| [Somnium VR1](../wiki/Somnium-VR1) | Somnium OpenXR | Yes | You may also use Somnium's own implementation of quad views (included in VR tool) [2] |
-| [Somnium VR1](../wiki/Somnium-VR1) | SteamVR OpenXR | Yes | |
-| [Valve Steam Frame](../wiki/Valve-Steam-Frame) | Steam Link | Yes | |
-| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
-| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [Varjo-EyeTracker-SteamVR](https://github.com/mbucchia/Varjo-EyeTracker-SteamVR/releases/latest) |
-| [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [2] |
-| [Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [Varjo-EyeTracker-SteamVR](https://github.com/mbucchia/Varjo-EyeTracker-SteamVR/releases/latest) |
-| [Vive Pro Eye](../wiki/Vive-Pro-Eye) | SteamVR OpenXR | Yes | Requires [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) |
+* Bigscreen Beyond 2e
+* HP Reverb G2 Omnicept
+* HTC Vive Pro Eye
+* HTC Vive Focus Vision
+* Meta Quest Pro
+* Pico 4 Enterprise/Pro
+* Pico Space Pro
+* Pimax Crystal/Crystal Super
+* Pimax Dream Air
+* Play for Dream MR
+* PlayStation VR2 (PSVR2)
+* Samsung Galaxy XR
+* Somnium VR1
+* Valve Steam Frame
+* Varjo Aero
+* Varjo VR-3/XR-3/XR-4
 
-[1] Support in SteamVR for Oculus would require Oculus to provide a public OVR API to retrieve eye tracking data, which they currently do not offer.
-
-**[2] Why using Quad-Views-Foveated (this project) instead of Pimax/Somnium/Varjo's own implementation?**
-
-Both _Quad-Views-Foveated_ and the platform software for Pimax, Somnium and Varjo provide similar functionality, however _Quad-Views-Foveated_ has advantages over the other implementations:
-- It allows the peripheral/focus resolutions to be fully customized; 
-- It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki);
-- It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
-- It provides customizable transition (alpha-blending) from the focus region to the peripheral region.
-</details>
+Where it gets tricky is that many of these headsets can be used through various platform stacks. See a detailed matrix [[Using Eye Tracking]].
 
 ### Headsets without Eye Tracking
 
-<details>
-<summary>Click to expand</summary>
-
-The program will operate **in Fixed Foveated Rendering mode**.
-
-| Headset | Tested? |
-| --- | --- |
-| Bigscreen Beyond | Yes |
-| HP Reverb G2 | Yes |
-| HTC Vive | Yes |
-| HTC Vive Cosmos | Yes |
-| HTC Vive Focus | Yes |
-| HTC Vive Pro | Yes |
-| MeganeX Superlight | Yes |
-| Oculus Quest 2/3 | Yes |
-| Oculus Rift | Yes |
-| Pico Neo 3/4 | Yes |
-| Pimax 4K/5K/8K | Yes |
-| Pimax Crystal Light | Yes |
-| Valve Index | Yes | |
-</details>
+The program will operate **in Fixed Foveated Rendering mode** on headsets without eye tracking. Over the years, it has been confirmed to work on many heasets, such as Bigscreen Beyond, HP Reverb, HTC Vive/Vive Pro, MeganeX Superlight, Oculus Quest 2/3, Oculus Rift, Pico Neo 3/4, Pimax 4K/5K/8K, Pimax Crystal Light, and Valve Index.
 
 ## GPU compatibility
 
