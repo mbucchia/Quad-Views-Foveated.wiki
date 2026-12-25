@@ -4,8 +4,8 @@
 | --- | --- | --- | --- |
 | [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e) | SteamVR OpenXR | Yes | |
 | [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | SteamVR with [Oasis](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | Yes | |
-| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | WMR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
-| [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition) | SteamVR with WMR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| HP Reverb G2 Omnicept Edition | WMR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
+| HP Reverb G2 Omnicept Edition | SteamVR with WMR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
 | [HTC Vive Pro Eye](../wiki/Vive-Pro-Eye) | SteamVR OpenXR | Yes | Requires [Vive Console for SteamVR](https://store.steampowered.com/app/1635730/VIVE_Console_for_SteamVR/) |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | Oculus OpenXR | Yes | |
 | [Meta Quest Pro](../wiki/Meta-Quest-Pro) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
@@ -51,8 +51,8 @@
 **[2] Why using Quad-Views-Foveated (this project) instead of Pimax/Somnium/Varjo's own implementation?**
 
 Both _Quad-Views-Foveated_ and the platform software for Pimax, Somnium and Varjo provide similar functionality, however _Quad-Views-Foveated_ has advantages over the other implementations:
+- It supports more games - _Quad-Views-Foveated_ supports OpenXR 1.1 applications and comes with a unique Unity renderer patched implementation enabling foveated rendering in more games than other implementations.
 - It allows the peripheral/focus resolutions to be fully customized; 
 - It forces applications with quad views rendering but not foveated rendering support to use foveated rendering. This was originally achieved through [_Varjo-Foveated_](https://github.com/mbucchia/Varjo-Foveated/wiki);
 - It provides AMD [Contrast Adaptive Sharpening (CAS)](https://gpuopen.com/fidelityfx-cas/) for the focus region for a crisper image;
-- It provides customizable transition (alpha-blending) from the focus region to the peripheral region.
 </details>
