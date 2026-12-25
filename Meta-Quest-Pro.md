@@ -1,5 +1,15 @@
 **In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Meta Quest Pro!**
 
+# On the headset
+
+- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
+
+  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
+
+
+***
+
+
 **THE INSTRUCTIONS BELOW ARE DIFFERENT FOR OCULUS LINK, VIRTUAL DESKTOP and STEAM LINK - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
 
 - [With Link Cable or Air Link](#if-you-use-link-cable-or-air-link)
@@ -26,17 +36,9 @@
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/f694691f-456c-418f-a722-377d8f6fb4a2)
 
-## On the headset
-
-- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
-
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
-
 # If you use Virtual Desktop...
 
-- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
-
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
+## On the headset
 
 - Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward tracking data'.
 
@@ -49,9 +51,3 @@
 - Open SteamVR Settings, then head to 'Steam Link' and toggle on 'Share eye tracking data to other apps on this PC'.
 
   ![image](https://github.com/user-attachments/assets/f84eea9f-1ab2-4a95-ae29-694a206a02b7)
-
-## On the headset
-
-- Ensure that eye tracking is enabled on your Quest Pro, and you have performed calibration. These settings can be found under 'Settings' -> 'Movement tracking'.
-
-  ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/7f58cd36-b8fe-4490-ac0f-a1aa7a142709)
