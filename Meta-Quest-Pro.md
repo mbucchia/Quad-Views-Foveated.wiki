@@ -13,8 +13,8 @@
 **THE INSTRUCTIONS BELOW ARE DIFFERENT FOR OCULUS LINK, VIRTUAL DESKTOP and STEAM LINK - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
 
 - [With Link Cable or Air Link](#if-you-use-link-cable-or-air-link)
-- [With Virtual Desktop](#if-you-use-virtual-desktop)
 - [With Steam Link](#if-you-use-steam-link)
+- [With Virtual Desktop](#if-you-use-virtual-desktop)
 
 # If you use Link Cable or Air Link...
 
@@ -36,14 +36,6 @@
 
   ![image](https://github.com/mbucchia/Quad-Views-Foveated/assets/69611560/f694691f-456c-418f-a722-377d8f6fb4a2)
 
-# If you use Virtual Desktop...
-
-## On the headset
-
-- Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward tracking data'.
-
-  ![image](https://github.com/user-attachments/assets/f3391dc8-9b20-4698-9d0e-58b6cef0e0ec)
-
 # If you use Steam Link
 
 ## On the PC
@@ -51,3 +43,11 @@
 - Open SteamVR Settings, then head to 'Steam Link' and toggle on 'Share eye tracking data to other apps on this PC'.
 
   ![image](https://github.com/user-attachments/assets/f84eea9f-1ab2-4a95-ae29-694a206a02b7)
+
+# If you use Virtual Desktop...
+
+## On the headset
+
+- Open the _Virtual Desktop_ app and navigate to the 'Streaming' settings. Enable 'Forward tracking data'.
+
+  ![image](https://github.com/user-attachments/assets/f3391dc8-9b20-4698-9d0e-58b6cef0e0ec)
