@@ -151,8 +151,8 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [[HTC Vive Pro Eye]]
 - [[HTC Vive Focus Vision]]
 - [[Meta Quest Pro]]
-- [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro--Pico-Space-Pro)
-- [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro)
+- [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
+- [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
 - [Pimax Dream Air / Dream Air SE](../wiki/Pimax-Crystal-and-Dream-Air)
 - [Pimax Crystal / Crystal Super](../wiki/Pimax-Crystal-and-Dream-Air)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
