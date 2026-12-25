@@ -40,6 +40,7 @@ Before installing, check the compatibility tables below for both hardware and ap
 
 Nearly every headset capable of eye tracking is supported:
 
+* Apple Vision Pro
 * Bigscreen Beyond 2e
 * HP Reverb G2 Omnicept
 * HTC Vive Pro Eye
@@ -144,19 +145,23 @@ Run the installer and follow the instructions to complete the installation.
 
 Follow the additional steps **specific to your headset** in order to enable eye tracking (when applicable):
 
+- [Apple Vision Pro](../wiki/Apple-Vision-Pro)
 - [Bigscreen Beyond 2e](../wiki/Bigscreen-Beyond-2e)
 - [HP Reverb G2 Omnicept Edition](../wiki/HP-Reverb-G2-Omnicept-Edition)
+- [HTC Vive Pro Eye](../wiki/HTC-Vive-Pro-Eye)
+- [HTC Vive Focus Vision](../wiki/HTC-Vive-Focus-Vision)
 - [Meta Quest Pro](../wiki/Meta-Quest-Pro)
-- [PlayStation VR2](../wiki/PlayStation-VR2)
+- [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro--Pico-Space-Pro)
+- [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro)
 - [Pimax Dream Air/ Dream Air SE](../wiki/Pimax-Crystal---Dream-Air)
 - [Pimax Crystal / Crystal Super](../wiki/Pimax-Crystal---Dream-Air)
 - [Pimax 5K/8K (w/ Droolon Pi1)](../wiki/Pimax-5K-8K-with-Droolon-Pi1)
 - [Play For Dream MR](../wiki/Play-For-Dream-MR)
+- [PlayStation VR2](../wiki/PlayStation-VR2)
 - [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR)
 - [Somnium VR1](../wiki/Somnium-VR1)
 - [Valve Steam Frame](../wiki/Valve-Steam-Frame)
-- [Varjo Aero/Varjo VR-3/XR-3](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903)
-- [Vive Pro Eye](../wiki/Vive-Pro-Eye)
+- [Varjo Aero/Varjo VR-3/XR-3/XR-4](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903-XR%E2%80%904)
 
 Take a look at [additional notes](#application-compatibility) **specific to your applications,** such as recommended settings or incompatible settings.
 
