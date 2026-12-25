@@ -48,8 +48,8 @@
 | [[Valve Steam Frame]] | Steam Link | Yes | |
 | [[Valve Steam Frame]] | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [[Valve Steam Frame]] | SteamVR with Virtual Desktop | Yes | |
-| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
-| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903) | SteamVR OpenXR | Yes | Requires [Varjo-EyeTracker-SteamVR](https://github.com/mbucchia/Varjo-EyeTracker-SteamVR/releases/latest) |
+| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903-XR%E2%80%904) | Varjo OpenXR | Yes | You may also use Varjo's own implementation of quad views (included in Varjo Base) [2] |
+| [Varjo Aero](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903-XR%E2%80%904) | SteamVR OpenXR | Yes | Requires [Varjo-EyeTracker-SteamVR](https://github.com/mbucchia/Varjo-EyeTracker-SteamVR/releases/latest) |
 | [Varjo VR-3/XR-3/XR-4](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903-XR%E2%80%904) | Varjo OpenXR | Yes | This implementation does not support Bionic Display: you may instead use Varjo's own implementation of quad views (included in Varjo Base) [2] |
 | [Varjo VR-3/XR-3/XR-4](../wiki/Varjo-Aero-VR%E2%80%903-XR%E2%80%903-XR%E2%80%904) | SteamVR OpenXR | Yes | Requires [Varjo-EyeTracker-SteamVR](https://github.com/mbucchia/Varjo-EyeTracker-SteamVR/releases/latest) |
 
