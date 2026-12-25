@@ -28,7 +28,7 @@ These settings take effect immediately.
 
 | Setting | Description |
 | --- | --- |
-| Disable quad views (requires restart) | Makes the game render in stereo, as if _Quad-Views-Foveated_ was not installed. Use it for games that do not render correctly with quad views. See [Disabling Quad Views](https://github.com/mbucchia/Quad-Views-Foveated/wiki#disabling-quad-views). |
+| Disable quad views (requires restart) | Makes the game render in stereo, as if _Quad-Views-Foveated_ was not installed. Use it for games that do not render correctly with quad views. See [Disabling Quad Views](../wiki#disabling-quad-views). |
 | Enable use of custom Unity Renderer | Applies to all Unity games. Lets _Quad-Views-Foveated_ render the focus region itself in some Unity games that do not otherwise support quad views. On by default. |
 | Reset Defaults | Returns all the settings of the current game to their defaults. |
 | Record to CSV... | Records the frame rate and the CPU and GPU frame times to a file, to compare settings. |
