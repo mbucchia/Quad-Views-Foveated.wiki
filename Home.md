@@ -230,6 +230,8 @@ When a game is not using Quad Views, the settings will remain disabled.
 
 <img width="550" alt="Application running in Stereo Mode" src="https://github.com/user-attachments/assets/c705a757-2fe0-4ae8-af65-90973b213669" />
 
+See [[Settings]] for more details on the various checkboxes, sliders and buttons.
+
 # Disabling Quad Views
 
 Some games will not render correctly when Quad Views is enabled. Most often, the foveated region will appear as a black square, or there will be significant visual artifacts in the foveated region, or between the foveated and non-foveated region.
