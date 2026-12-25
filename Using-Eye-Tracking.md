@@ -2,8 +2,8 @@
 
 | Headset | I use... | Support eye tracking? | Notes |
 | --- | --- | --- | --- |
-| [[Apple Vision Pro]] | KRVR OpenXR | Yes | |
-| [[Apple Vision Pro]] | SteamVR with KRVR | Yes | |
+| [[Apple Vision Pro]] | [KRVR](https://krvr.app/) OpenXR | Yes | |
+| [[Apple Vision Pro]] | SteamVR with [KRVR](https://krvr.app/) | Yes | |
 | [[Bigscreen Beyond 2e]] | SteamVR OpenXR | Yes | |
 | [[HP Reverb G2 Omnicept Edition]] | SteamVR with [Oasis](https://store.steampowered.com/app/3824490/Oasis_Driver_for_Windows_Mixed_Reality/) | Yes | |
 | HP Reverb G2 Omnicept Edition | WMR OpenXR | Yes | Requires [OpenXR-Eye-Trackers](https://github.com/mbucchia/OpenXR-Eye-Trackers/wiki) |
