@@ -3,7 +3,7 @@
 > [!NOTE]
 > Version 2.0 now supports Direct3D 12 (no more crashes with Unreal Engine 5 games!) and comes with its own User Interface to manage settings.
 
-This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Steam Frame, Pimax Crystal/Dream Air, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulation (DCS) and Pavlov VR on Windows. If your headset does not embed an eye tracking device, you will be getting Fixed Foveated Rendering instead.
+This software lets you use Eye-Tracked Foveated Rendering (sometimes referred to as Dynamic Foveated Rendering) with your Steam Frame, Pimax Crystal/Dream Air, Meta Quest Pro, and other headsets supporting eye tracking via OpenXR in games using the [quad views rendering](https://github.com/mbucchia/Quad-Views-Foveated/wiki/What-is-Quad-Views-rendering%3F) technique like Digital Combat Simulator (DCS) and Pavlov VR on Windows. If your headset does not embed an eye tracking device, you will be getting Fixed Foveated Rendering instead.
 
 **THIS IS NOT A UNIVERSAL INJECTOR TO ADD FOVEATED RENDERING TO APPLICATIONS THAT DO NOT IMPLEMENT IT.**
 
@@ -11,7 +11,7 @@ This software can only be used with applications that implement quad views rende
 
 Some modern implementations of quad views rendering, like the one in Microsoft Flight Simulator 2024 or iRacing, do not leverage OpenXR helpers, and implement everything in the game engine (and therefore do not leverage this tool).
 
-> DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risks.
+> DISCLAIMER: This software is distributed as-is, without any warranties or conditions of any kind. Use at your own risk.
 
 ## Overview for developers
 
@@ -62,7 +62,7 @@ Where it gets tricky is that many of these headsets can be used through various 
 
 ### Headsets without Eye Tracking
 
-The program will operate **in Fixed Foveated Rendering mode** on headsets without eye tracking. Over the years, it has been confirmed to work on many heasets, such as Bigscreen Beyond, HP Reverb, HTC Vive/Vive Pro, MeganeX Superlight, Oculus Quest 2/3, Oculus Rift, Pico Neo 3/4, Pimax 4K/5K/8K, Pimax Crystal Light, and Valve Index.
+The program will operate **in Fixed Foveated Rendering mode** on headsets without eye tracking. Over the years, it has been confirmed to work on many headsets, such as Bigscreen Beyond, HP Reverb, HTC Vive/Vive Pro, MeganeX Superlight, Oculus Quest 2/3, Oculus Rift, Pico Neo 3/4, Pimax 4K/5K/8K, Pimax Crystal Light, and Valve Index.
 
 ## GPU compatibility
 
@@ -77,7 +77,7 @@ Let us know about your experience with games not on these lists! Whether the gam
 ### Games that work great
 
 > [!NOTE]
-> Some of games might have _multiple launch options_ in Steam: be sure to pick the option mentioning 'OpenXR' if there is one, or 'SteamVR' otherwise.
+> Some games might have _multiple launch options_ in Steam: be sure to pick the option mentioning 'OpenXR' if there is one, or 'SteamVR' otherwise.
 > 
 > <img width="500" alt="Selecting OpenXR mode" src="https://github.com/user-attachments/assets/cdee5433-e87c-4ccc-9470-a9d98ebb91cf" />
 >
@@ -161,15 +161,15 @@ Let us know about your experience with games not on these lists! Whether the gam
 | Hellsweeper VR | Foveated region is not rendered. |
 | Into The Radius 2 | Geometry culling is incorrect - some objects, parts of meshes, do not appear. |
 | Phasmophobia | Foveated region is not rendered. |
-| Uberlaufer | Foveated region is rendered incorrectly. |
 | Thief VR: Legacy of Shadow| Foveated region is not rendered. |
+| Uberlaufer | Foveated region is rendered incorrectly. |
 
 ### Special Notes
 
 | Application | Notes |
 | --- | --- |
-| Microsoft Flight Simulator 2024 | This game **does not use** OpenXR Quad Views, but instead implement their own flavor in-engine.<br>The Quad-Views-Foveated tool and settings **are not used**. |
-| iRacing | This game **does not use** OpenXR Quad Views, but instead implement their own flavor in-engine.<br>The Quad-Views-Foveated tool and settings **are not used**. |
+| Microsoft Flight Simulator 2024 | This game **does not use** OpenXR Quad Views, but instead implements their own flavor in-engine.<br>The Quad-Views-Foveated tool and settings **are not used**. |
+| iRacing | This game **does not use** OpenXR Quad Views, but instead implements their own flavor in-engine.<br>The Quad-Views-Foveated tool and settings **are not used**. |
 | Richard Burns Rally | This game ships its own fork of Quad-Views-Foveated, meaning that you do not need the Quad-Views-Foveated tool. |
 
 # Setup
@@ -220,7 +220,7 @@ Here is a quick overview of the User Interface:
 
 (2) Whether the game is actually leveraging Quad Views for foveated rendering.
 
-(3). Whether eye tracking is available to use dynamic foveated rendering.
+(3) Whether eye tracking is available to use dynamic foveated rendering.
 
 Settings can be changed, but most of them **require restarting the game**.
 
@@ -240,7 +240,7 @@ You may disable Quad Views for one application at a time from the User Interface
 
 <img width="550" alt="Disable Quad Views for the current game" src="https://github.com/user-attachments/assets/f01dbbf3-d81c-492a-bda8-b1f49da3726b" />
 
-Upon restarting the game, you can verify that Quad Views is no longer user:
+Upon restarting the game, you can verify that Quad Views is no longer used:
 
 <img width="550" alt="Application is using stereo instead of Quad Views" src="https://github.com/user-attachments/assets/02004b24-11b9-4cc0-afc7-5faf21720c24" />
 
@@ -260,7 +260,7 @@ Like other foveated rendering techniques, Quad Views is only effective at reduci
 
 Additionally, Quad Views will often trade GPU optimizations for increased CPU workload. This means that when using Quad Views, the game will do more work on the CPU than without it. In certain situations, the gains from reduced GPU workload might be offset or cancelled by this added work on the CPU. The game effectively goes from being limited by GPU to being limited by CPU, and no performance gains are recorded (sometimes, a loss of performance is even observed).
 
-This is not inherently an issue with the Quad Views technique, but rather a lack of optimizations in the game engine when drawing the additional views. Games can be optimized for Quad Views: an example is iRacing. While iRacing uses a different flavor of Quad Views that does not use the OpenXR extensions, it also implement true [Multi-View Rendering](https://developer.nvidia.com/vrworks/graphics/multiview), allowing the game to draw the additional views as no CPU cost.
+This is not inherently an issue with the Quad Views technique, but rather a lack of optimizations in the game engine when drawing the additional views. Games can be optimized for Quad Views: an example is iRacing. While iRacing uses a different flavor of Quad Views that does not use the OpenXR extensions, it also implement true [Multi-View Rendering](https://developer.nvidia.com/vrworks/graphics/multiview), allowing the game to draw the additional views at no CPU cost.
 
 While Quad Views is a great way of doing foveated rendering, it has seen very low adoption by game developers. This means that only a few games properly implement it. Since 2023, we have seen "happy accidents", with developers, primarily using Unreal Engine, unknowingly turning on support for OpenXR Quad Views in their game. In the best case scenario, this is great for users: one more game with foveated rendering! But in many scenarios, the game was never properly designed and tested with Quad Views, and things will break. Most often, the foveated region is just a black void. Often, some post-processing effects or lighting effects are broken, causing severe glitches. For these games, Quad Views support must be disabled in the tool.
 
