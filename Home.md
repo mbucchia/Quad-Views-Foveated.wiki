@@ -80,16 +80,38 @@ Let us know about your experience with games not on these lists! Whether the gam
 | Application | Notes |
 | --- | --- |
 | Assetto Corsa EVO | In 'Settings' > 'Video' > 'VR', turn on 'Eye-Tracked Foveated Rendering' and 'Quad Views Rendering'. |
+| Arken Age | |
+| Beat Saber | |
+| BONELAB | |
 | [[DCS World]] | In the DCS World Launcher, under Settings, scroll to the bottom and toggle 'Use Quad Views'.<br>Disable 'Bloom effect' and 'Lens Effects' as they produced poor visuals when using foveated rendering. |
+| Dead Hook | |
+| Dungeons of Eternity | |
 | Escape from Hadrian's Wall | |
+| EVERSLAUGHT | |
+| G-Rebels | Minor issue: brightness between the foveated/non-foveated regions is slightly off. |
+| Green Hell VR | |
+| HARD BULLET | |
+| I Am Cat | |
+| Into Black | |
+| Iron Rebellion | |
+| Irreversible | |
 | Metro: Awakening | Minor issue: non-foveated region is bogus during loading screens. |
 | Of Lies and Rain | |
 | Pavlov VR | |
+| Pistol Whip | Minor issue: brightness between the foveated/non-foveated regions is slightly off. |
+| Reach | |
 | Riven | |
 | Skydance's BEHEMOTH | |
+| Spin Rhythm XD | Minor issue: brightness between the foveated/non-foveated regions is slightly off. |
+| theBlu | |
 | The 7th Guest VR | |
+| The Light Brigade | |
 | The Midnight Walk | |
+| Titan Isles | |
+| Underdogs | |
 | VAIL | |
+| VTOL VR | |
+| Walkabout Mini Golf | |
 | Wanderer: The Fragments of Fate | |
 | Wandering in Space VR | |
 | Whitewater VR: Extreme Kayaking Adventure | |
@@ -125,7 +147,12 @@ Let us know about your experience with games not on these lists! Whether the gam
 | Contractors Showdown: Exfilzone | Blocked by BattlEye. |
 | EA WRC | Foveated region is not rendered. |
 | EXD - Extra Dimensional | Foveated region is not rendered. |
+| Ghost Town | Foveated region is not rendered. |
+| Hellsweeper VR | Foveated region is not rendered. |
 | Into The Radius 2 | Geometry culling is incorrect - some objects, parts of meshes, do not appear. |
+| Phasmophobia | Foveated region is not rendered. |
+| Uberlaufer | Foveated region is rendered incorrectly. |
+| Thief VR: Legacy of Shadow| Foveated region is not rendered. |
 
 ### Special Notes
 
