@@ -2,6 +2,7 @@
 - [Compatibility](https://github.com/mbucchia/Quad-Views-Foveated/wiki#compatibility)
 - [Games](https://github.com/mbucchia/Quad-Views-Foveated/wiki#application-compatibility)
 - [Setup](https://github.com/mbucchia/Quad-Views-Foveated/wiki#setup)
+- [Settings](https://github.com/mbucchia/Quad-Views-Foveated/wiki/Settings)
 - [Disabling Quad Views](https://github.com/mbucchia/Quad-Views-Foveated/wiki#disabling-quad-views)
 - [Troubleshooting](https://github.com/mbucchia/Quad-Views-Foveated/wiki#troubleshooting)
 
