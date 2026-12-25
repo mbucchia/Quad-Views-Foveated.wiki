@@ -70,12 +70,19 @@ This software works with any GPU. Unlike the more traditional foveated rendering
 
 ## Application compatibility
 
+This list is not exhaustive!
+
 Let us know about your experience with games not on these lists! Whether the game works great or not, please let us know by filing an [issue](../issues).
 
 ### Games that work great
 
 > [!NOTE]
-> These games seem to work great.
+> Some of games might have _multiple launch options_ in Steam: be sure to pick the option mentioning 'OpenXR' if there is one, or 'SteamVR' otherwise.
+> 
+> <img width="500" alt="Selecting OpenXR mode" src="https://github.com/user-attachments/assets/cdee5433-e87c-4ccc-9470-a9d98ebb91cf" />
+>
+> In case of doubt, you can also open the game 'Properties', and look under 'Launch Options'.
+
 
 | Application | Notes |
 | --- | --- |
@@ -119,7 +126,10 @@ Let us know about your experience with games not on these lists! Whether the gam
 ### Games that work in non-standard modes
 
 > [!WARNING]
-> These games seem to work great, but require the game to be launched with non-standard options, typically implying that the developer never intended you to run this mode, and have performed no QA in this mode.
+> These games seem to work great, but require the game to be launched with non-standard options (typically from game `Properties` in Steam, or by creating a shortcut in Windows File Explorer). This usually implies that the developer never intended you to run this mode, and have performed no QA in this mode.
+>
+> <img width="700" alt="Setting Launch Options" src="https://github.com/user-attachments/assets/651af637-5229-4db1-8dfa-bbf0221972e9" />
+
 
 | Application | Notes |
 | --- | --- |
@@ -196,13 +206,13 @@ Take a look at [additional notes](#application-compatibility) **specific to your
 
 You can use 'Add or remove programs' (available from the Start Menu) and uninstall 'OpenXR-Quad-Views-Foveated' from there.
 
-<img width="800" alt="Add or remove programs" src="https://user-images.githubusercontent.com/69611560/254175053-70e971ca-5d28-4876-aa92-2abf390270d6.png" />
+<img width="650" alt="Add or remove programs" src="https://user-images.githubusercontent.com/69611560/254175053-70e971ca-5d28-4876-aa92-2abf390270d6.png" />
 
 ## Opening the Quad-Views-Foveated user interface
 
 Open the Start Menu and navigate to 'Quad-Views-Foveated'.
 
-<img width="800" alt="Start Menu, search Quad-Views-Foveated" src="https://github.com/user-attachments/assets/8ce0594c-7ab3-4b16-a298-c841bf673ab7" />
+<img width="650" alt="Start Menu, search Quad-Views-Foveated" src="https://github.com/user-attachments/assets/8ce0594c-7ab3-4b16-a298-c841bf673ab7" />
 
 Here is a quick overview of the User Interface:
 
@@ -214,25 +224,25 @@ Here is a quick overview of the User Interface:
 
 Settings can be changed, but most of them **require restarting the game**.
 
-<img width="600" alt="Overview of the application" src="https://github.com/user-attachments/assets/62929889-ae98-4cef-b977-2abcc948a529" />
+<img width="550" alt="Overview of the application" src="https://github.com/user-attachments/assets/62929889-ae98-4cef-b977-2abcc948a529" />
 
 When a game is not using Quad Views, the settings will remain disabled.
 
-<img width="600" alt="Application running in Stereo Mode" src="https://github.com/user-attachments/assets/c705a757-2fe0-4ae8-af65-90973b213669" />
+<img width="550" alt="Application running in Stereo Mode" src="https://github.com/user-attachments/assets/c705a757-2fe0-4ae8-af65-90973b213669" />
 
 # Disabling Quad Views
 
 Some games will not render correctly when Quad Views is enabled. Most often, the foveated region will appear as a black square, or there will be significant visual artifacts in the foveated region, or between the foveated and non-foveated region.
 
-<img width="600" alt="Bad rendering with quad views" src="https://github.com/user-attachments/assets/6769863a-5094-4c12-84a9-64874f96466d" /><br>_Image courtesy of Varjo._
+<img width="550" alt="Bad rendering with quad views" src="https://github.com/user-attachments/assets/6769863a-5094-4c12-84a9-64874f96466d" /><br>_Image courtesy of Varjo._
 
 You may disable Quad Views for one application at a time from the User Interface:
 
-<img width="600" alt="Disable Quad Views for the current game" src="https://github.com/user-attachments/assets/f01dbbf3-d81c-492a-bda8-b1f49da3726b" />
+<img width="550" alt="Disable Quad Views for the current game" src="https://github.com/user-attachments/assets/f01dbbf3-d81c-492a-bda8-b1f49da3726b" />
 
 Upon restarting the game, you can verify that Quad Views is no longer user:
 
-<img width="600" alt="Application is using stereo instead of Quad Views" src="https://github.com/user-attachments/assets/02004b24-11b9-4cc0-afc7-5faf21720c24" />
+<img width="550" alt="Application is using stereo instead of Quad Views" src="https://github.com/user-attachments/assets/02004b24-11b9-4cc0-afc7-5faf21720c24" />
 
 # Troubleshooting
 
@@ -240,7 +250,7 @@ The most common issue is incompatibility with other 3rd party tools (OpenXR API 
 
 Additionally, you may completely disable Quad Views system-wide: no code will be loaded in your games, which is as effective as completely uninstalling the application.
 
-<img width="600" alt="Disable the layer" src="https://github.com/user-attachments/assets/3061ff80-a486-4ef7-b488-5966b8cae7f9" />
+<img width="550" alt="Disable the layer" src="https://github.com/user-attachments/assets/3061ff80-a486-4ef7-b488-5966b8cae7f9" />
 
 The layer can be re-enabled at any time once the button shows "Enable Layer".
 
