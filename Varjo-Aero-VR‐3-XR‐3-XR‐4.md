@@ -1,13 +1,17 @@
-**In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Varjo Aero/VR-3/XR-3!**
+**In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your Varjo Aero/VR-3/XR-3/XR-4!**
+
+# Important note about settings
+
+If you have been referring to Varjo's [Getting the perfect image quality](https://varjo.com/use-center/get-to-know-your-headset/getting-the-perfect-image-quality/#resolution-quality) page in order to understand the various resolution settings in Varjo Base, please beware that the values from table 1), 2), 4) and 5) "running a Varjo native application with foveated rendering" and "running a Varjo native application in quad view mode (fixed foveation)" **are not applicable.** When using _Quad-Views-Foveated_'s implementation of quad views rendering, Varjo Base will "see" your application running in Stereo mode, and therefore use the resolution settings from table 3).
+
+
+***
+
 
 **THE INSTRUCTIONS BELOW ARE DIFFERENT FOR VARJO OPENXR AND STEAMVR - FOLLOW THE INSTRUCTIONS SPECIFIC TO YOUR USAGE**
 
 - [With Varjo OpenXR](#if-you-use-varjo-openxr)
 - [With SteamVR](#if-you-use-steamvr-openxr)
-
-# Important note about settings
-
-If you have been referring to Varjo's [Getting the perfect image quality](https://varjo.com/use-center/get-to-know-your-headset/getting-the-perfect-image-quality/#resolution-quality) page in order to understand the various resolution settings in Varjo Base, please beware that the values from table 1), 2), 4) and 5) "running a Varjo native application with foveated rendering" and "running a Varjo native application in quad view mode (fixed foveation)" **are not applicable.** When using _Quad-Views-Foveated_'s implementation of quad views rendering, Varjo Base will "see" your application running in Stereo mode, and therefore use the resolution settings from table 3).
 
 # If you use Varjo OpenXR...
 
