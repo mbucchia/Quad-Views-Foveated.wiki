@@ -35,7 +35,7 @@
 | [Play For Dream MR](../wiki/Play-For-Dream-MR) | SteamVR with Virtual Desktop | Yes | |
 | Play For Dream MR | PCVR Stream | No | |
 | [PlayStation VR2](../wiki/PlayStation-VR2) | SteamVR OpenXR | Yes | Requires [PSVR2 Toolkit](https://github.com/BnuuySolutions/PSVR2Toolkit/tree/main) |
-| [Samsung Galaxy XR] | Steam Link | Yes | |
+| [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | Steam Link | Yes | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | [VirtualDesktopXR (VDXR)](https://github.com/mbucchia/VirtualDesktop-OpenXR/wiki) | Yes | |
 | [Samsung Galaxy XR](../wiki/Samsung-Galaxy-XR) | SteamVR with Virtual Desktop | Yes | |
 | Samsung Galaxy XR | Galaxy Link | No | |
