@@ -32,4 +32,4 @@
 
 **Developers**
 - [Embedding in your project](https://github.com/mbucchia/Quad-Views-Foveated/wiki/Developers:-Embedding-in-your-project)
-- [Capturing debug traces](https://github.com/mbucchia/Quad-Views-Foveated/wiki/zzz-Capturing-debug-traces)
+- [Capturing debug traces](https://github.com/mbucchia/Quad-Views-Foveated/wiki/Capturing-debug-traces)
