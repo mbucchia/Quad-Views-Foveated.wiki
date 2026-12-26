@@ -43,8 +43,9 @@ Nearly every headset capable of eye tracking is supported:
 * Apple Vision Pro
 * Bigscreen Beyond 2e
 * HP Reverb G2 Omnicept
-* HTC Vive Pro Eye
 * HTC Vive Focus Vision
+* HTC Vive Pro Eye
+* HTC Vive XR Elite
 * Meta Quest Pro
 * Pico 4 Enterprise/Pro
 * Pico Space Pro
@@ -185,8 +186,9 @@ Follow the additional steps **specific to your headset** in order to enable eye 
 - [[Apple Vision Pro]]
 - [[Bigscreen Beyond 2e]]
 - [[HP Reverb G2 Omnicept Edition]]
+- [HTC Vive Focus Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
 - [[HTC Vive Pro Eye]]
-- [[HTC Vive Focus Vision]]
+- [HTC Vive XR Elite Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
 - [[Meta Quest Pro]]
 - [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
 - [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
