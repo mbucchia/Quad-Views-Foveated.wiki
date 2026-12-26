@@ -1,13 +1,13 @@
-**[Home](https://github.com/mbucchia/Quad-Views-Foveated/wiki)**
-- [Compatibility](https://github.com/mbucchia/Quad-Views-Foveated/wiki#compatibility)
-- [Games](https://github.com/mbucchia/Quad-Views-Foveated/wiki#application-compatibility)
-- [Setup](https://github.com/mbucchia/Quad-Views-Foveated/wiki#setup)
+**[Home](../wiki)**
+- [Compatibility](../wiki#compatibility)
+- [Games](../wiki#application-compatibility)
+- [Setup](../wiki#setup)
 - [[Settings]]
-- [Disabling Quad Views](https://github.com/mbucchia/Quad-Views-Foveated/wiki#disabling-quad-views)
-- [Troubleshooting](https://github.com/mbucchia/Quad-Views-Foveated/wiki#troubleshooting)
+- [Disabling Quad Views](../wiki#disabling-quad-views)
+- [Troubleshooting](../wiki#troubleshooting)
 
 **Eye tracking setup**
-- [Supported headsets and runtimes](https://github.com/mbucchia/Quad-Views-Foveated/wiki/Using-Eye-Tracking)
+- [Supported headsets and runtimes](../wiki/Using-Eye-Tracking)
 - [[Apple Vision Pro]]
 - [[Bigscreen Beyond 2e]]
 - [[HP Reverb G2 Omnicept Edition]]
@@ -30,8 +30,8 @@
 
 **Learn more**
 - [[What is Quad Views rendering?]]
-- [Trade-offs of Quad Views](https://github.com/mbucchia/Quad-Views-Foveated/wiki#understanding-the-trade-offs-of-quad-views)
+- [Trade-offs of Quad Views](../wiki#understanding-the-trade-offs-of-quad-views)
 
 **Developers**
-- [Embedding in your project](https://github.com/mbucchia/Quad-Views-Foveated/wiki/Developers:-Embedding-in-your-project)
+- [Embedding in your project](../wiki/Developers:-Embedding-in-your-project)
 - [[Capturing debug traces]]
