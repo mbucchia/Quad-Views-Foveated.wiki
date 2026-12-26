@@ -1,4 +1,4 @@
-**In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your HTC Vive Focus Vision!**
+**In addition to [downloading and installing](../wiki/#download--installation) the _Quad-Views-Foveated_ program on your PC, you must complete all of the steps below in order to use eye tracking with your HTC Vive Focus 3, HTC Vive Focus Vision or HTC Vive Elite XR!**
 
 # On the headset
 
