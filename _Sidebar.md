@@ -10,9 +10,9 @@
 - [Supported headsets and runtimes](https://github.com/mbucchia/Quad-Views-Foveated/wiki/Using-Eye-Tracking)
 - [[Apple Vision Pro]]
 - [[Bigscreen Beyond 2e]]
-- [[HP Reverb G2 Omnicept]]
+- [[HP Reverb G2 Omnicept Edition]]
 - [HTC Vive Focus Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
-- [HTC Vive Pro Eye]]
+- [[HTC Vive Pro Eye]]
 - [HTC Vive XR Elite Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
 - [[Meta Quest Pro]]
 - [Pico 4 Enterprise/Pro, Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico%E2%80%90Space%E2%80%90Pro)
