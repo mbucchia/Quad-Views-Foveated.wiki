@@ -15,8 +15,9 @@ For eye tracking support, **you must follow the additional steps specific to you
 - [[Apple Vision Pro]]
 - [[Bigscreen Beyond 2e]]
 - [[HP Reverb G2 Omnicept Edition]]
+- [HTC Vive Focus Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
 - [[HTC Vive Pro Eye]]
-- [[HTC Vive Focus Vision]]
+- [HTC Vive XR Elite Vision](../wiki/HTC-Vive-Focus-Vision-or-XR-Elite)
 - [[Meta Quest Pro]]
 - [Pico 4 Enterprise/Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
 - [Pico Space Pro](../wiki/Pico-4-Enterprise---Pro-and-Pico‐Space‐Pro)
